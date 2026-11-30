@@ -90,6 +90,16 @@
     "number": 81
   },
   {
+    "id": "nhl:5216884",
+    "name": "Adam Jiricek",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "St. Louis Blues",
+    "teamAbbr": "STL",
+    "position": "D",
+    "number": 36
+  },
+  {
     "id": "nhl:5073306",
     "name": "Adam Klapka",
     "conference": "West",
@@ -688,6 +698,16 @@
     "teamAbbr": "FLA",
     "position": "C",
     "number": 15
+  },
+  {
+    "id": "nhl:5216879",
+    "name": "Anton Silaev",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New Jersey Devils",
+    "teamAbbr": "NJ",
+    "position": "D",
+    "number": 52
   },
   {
     "id": "nhl:4565258",
@@ -1710,6 +1730,16 @@
     "number": 91
   },
   {
+    "id": "nhl:4894702",
+    "name": "Cole Reinhardt",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Vancouver Canucks",
+    "teamAbbr": "VAN",
+    "position": "LW",
+    "number": 29
+  },
+  {
     "id": "nhl:4845286",
     "name": "Cole Schwindt",
     "conference": "East",
@@ -1898,6 +1928,16 @@
     "teamAbbr": "TB",
     "position": "C",
     "number": 94
+  },
+  {
+    "id": "nhl:3149827",
+    "name": "Conor Sheary",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Buffalo Sabres",
+    "teamAbbr": "BUF",
+    "position": "LW",
+    "number": 43
   },
   {
     "id": "nhl:4233868",
@@ -2248,6 +2288,16 @@
     "teamAbbr": "STL",
     "position": "C",
     "number": 65
+  },
+  {
+    "id": "nhl:5172333",
+    "name": "Djibril Toure",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Ottawa Senators",
+    "teamAbbr": "OTT",
+    "position": "D",
+    "number": 76
   },
   {
     "id": "nhl:5149158",
@@ -2770,6 +2820,16 @@
     "number": 9
   },
   {
+    "id": "nhl:4272674",
+    "name": "Filip Gustavsson",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Minnesota Wild",
+    "teamAbbr": "MIN",
+    "position": "G",
+    "number": 32
+  },
+  {
     "id": "nhl:4588331",
     "name": "Filip Hallander",
     "conference": "West",
@@ -2908,16 +2968,6 @@
     "teamAbbr": "FLA",
     "position": "RW",
     "number": 21
-  },
-  {
-    "id": "nhl:5136614",
-    "name": "Gavin Brindley",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Colorado Avalanche",
-    "teamAbbr": "COL",
-    "position": "C",
-    "number": 54
   },
   {
     "id": "nhl:5342529",
@@ -3128,6 +3178,16 @@
     "teamAbbr": "NYI",
     "position": "G",
     "number": 30
+  },
+  {
+    "id": "nhl:5080179",
+    "name": "Isaac Howard",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Edmonton Oilers",
+    "teamAbbr": "EDM",
+    "position": "LW",
+    "number": 53
   },
   {
     "id": "nhl:4352775",
@@ -3348,6 +3408,16 @@
     "teamAbbr": "ANA",
     "position": "D",
     "number": 2
+  },
+  {
+    "id": "nhl:4197014",
+    "name": "Jacob Bryson",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Detroit Red Wings",
+    "teamAbbr": "DET",
+    "position": "D",
+    "number": 78
   },
   {
     "id": "nhl:5188437",
@@ -4340,16 +4410,6 @@
     "number": 74
   },
   {
-    "id": "nhl:4867883",
-    "name": "Juuso Parssinen",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New York Rangers",
-    "teamAbbr": "NYR",
-    "position": "C",
-    "number": 71
-  },
-  {
     "id": "nhl:4233611",
     "name": "Juuso Valimaki",
     "conference": "East",
@@ -4640,6 +4700,16 @@
     "number": 21
   },
   {
+    "id": "nhl:4697787",
+    "name": "Landon Slaggert",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Chicago Blackhawks",
+    "teamAbbr": "CHI",
+    "position": "LW",
+    "number": 84
+  },
+  {
     "id": "nhl:5080230",
     "name": "Lane Hutson",
     "conference": "East",
@@ -4838,6 +4908,16 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 46
+  },
+  {
+    "id": "nhl:5188591",
+    "name": "Luca Cagnoni",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "San Jose Sharks",
+    "teamAbbr": "SJ",
+    "position": "D",
+    "number": 42
   },
   {
     "id": "nhl:5080211",
@@ -5580,26 +5660,6 @@
     "number": 30
   },
   {
-    "id": "nhl:4270247",
-    "name": "Michael Eyssimont",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Boston Bruins",
-    "teamAbbr": "BOS",
-    "position": "C",
-    "number": 81
-  },
-  {
-    "id": "nhl:5104210",
-    "name": "Michael Fisher",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "San Jose Sharks",
-    "teamAbbr": "SJ",
-    "position": "D",
-    "number": 43
-  },
-  {
     "id": "nhl:4331604",
     "name": "Michael Kesselring",
     "conference": "West",
@@ -5838,16 +5898,6 @@
     "teamAbbr": "COL",
     "position": "C",
     "number": 29
-  },
-  {
-    "id": "nhl:3067860",
-    "name": "Nathan Walker",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "LW",
-    "number": 26
   },
   {
     "id": "nhl:5349",
@@ -6118,6 +6168,16 @@
     "teamAbbr": "BOS",
     "position": "D",
     "number": 91
+  },
+  {
+    "id": "nhl:5080225",
+    "name": "Nikke Kokko",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Seattle Kraken",
+    "teamAbbr": "SEA",
+    "position": "G",
+    "number": 39
   },
   {
     "id": "nhl:3942354",
@@ -7798,16 +7858,6 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 46
-  },
-  {
-    "id": "nhl:5302584",
-    "name": "Trey Taylor",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Dallas Stars",
-    "teamAbbr": "DAL",
-    "position": "D",
-    "number": 27
   },
   {
     "id": "nhl:3042020",
