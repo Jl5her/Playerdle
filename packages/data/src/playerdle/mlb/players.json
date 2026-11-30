@@ -11,6 +11,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:36201",
+    "name": "A.J. Puk",
+    "conference": "NL",
+    "division": "East",
+    "team": "Washington Nationals",
+    "teamAbbr": "WSH",
+    "position": "RP",
+    "number": 33,
+    "league": "NL"
+  },
+  {
     "id": "mlb:41325",
     "name": "Aaron Ashby",
     "conference": "NL",
@@ -154,6 +165,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:40917",
+    "name": "Adrian Morejon",
+    "conference": "AL",
+    "division": "East",
+    "team": "Toronto Blue Jays",
+    "teamAbbr": "TOR",
+    "position": "RP",
+    "number": 50,
+    "league": "AL"
+  },
+  {
     "id": "mlb:5132014",
     "name": "Agustin Ramirez",
     "conference": "NL",
@@ -228,6 +250,17 @@
     "teamAbbr": "MIN",
     "position": "RF",
     "number": 18,
+    "league": "AL"
+  },
+  {
+    "id": "mlb:41169",
+    "name": "Alec Bohm",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Kansas City Royals",
+    "teamAbbr": "KC",
+    "position": "3B",
+    "number": 8,
     "league": "AL"
   },
   {
@@ -693,6 +726,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:33750",
+    "name": "Antonio Senzatela",
+    "conference": "NL",
+    "division": "Central",
+    "team": "Milwaukee Brewers",
+    "teamAbbr": "MIL",
+    "position": "RP",
+    "number": 49,
+    "league": "NL"
+  },
+  {
     "id": "mlb:5134366",
     "name": "Antwone Kelly",
     "conference": "NL",
@@ -799,19 +843,8 @@
     "team": "Chicago Cubs",
     "teamAbbr": "CHC",
     "position": "3B",
-    "number": 83,
+    "number": 18,
     "league": "NL"
-  },
-  {
-    "id": "mlb:4917779",
-    "name": "Beau Brieske",
-    "conference": "AL",
-    "division": "Central",
-    "team": "Detroit Tigers",
-    "teamAbbr": "DET",
-    "position": "RP",
-    "number": 4,
-    "league": "AL"
   },
   {
     "id": "mlb:4683369",
@@ -1096,7 +1129,7 @@
     "team": "Minnesota Twins",
     "teamAbbr": "MIN",
     "position": "SP",
-    "number": 28,
+    "number": 99,
     "league": "AL"
   },
   {
@@ -1404,7 +1437,7 @@
     "team": "Chicago Cubs",
     "teamAbbr": "CHC",
     "position": "RP",
-    "number": 90,
+    "number": 61,
     "league": "NL"
   },
   {
@@ -1540,6 +1573,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:36023",
+    "name": "Brent Suter",
+    "conference": "AL",
+    "division": "East",
+    "team": "New York Yankees",
+    "teamAbbr": "NYY",
+    "position": "RP",
+    "number": 39,
+    "league": "AL"
+  },
+  {
     "id": "mlb:42462",
     "name": "Brenton Doyle",
     "conference": "AL",
@@ -1580,7 +1624,7 @@
     "team": "Detroit Tigers",
     "teamAbbr": "DET",
     "position": "LF",
-    "number": 34,
+    "number": 17,
     "league": "AL"
   },
   {
@@ -2037,13 +2081,13 @@
   {
     "id": "mlb:32440",
     "name": "Caleb Thielbar",
-    "conference": "NL",
+    "conference": "AL",
     "division": "Central",
-    "team": "Chicago Cubs",
-    "teamAbbr": "CHC",
+    "team": "Kansas City Royals",
+    "teamAbbr": "KC",
     "position": "RP",
-    "number": 24,
-    "league": "NL"
+    "number": 56,
+    "league": "AL"
   },
   {
     "id": "mlb:3978173",
@@ -2387,6 +2431,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:35578",
+    "name": "Cedric Mullins",
+    "conference": "AL",
+    "division": "West",
+    "team": "Texas Rangers",
+    "teamAbbr": "TEX",
+    "position": "CF",
+    "number": 31,
+    "league": "AL"
+  },
+  {
     "id": "mlb:5271881",
     "name": "Cesar Perdomo",
     "conference": "NL",
@@ -2515,7 +2570,7 @@
     "team": "Colorado Rockies",
     "teamAbbr": "COL",
     "position": "RP",
-    "number": 52,
+    "number": 53,
     "league": "NL"
   },
   {
@@ -2658,7 +2713,7 @@
     "team": "Tampa Bay Rays",
     "teamAbbr": "TB",
     "position": "SS",
-    "number": 50,
+    "number": 40,
     "league": "AL"
   },
   {
@@ -2858,6 +2913,17 @@
     "position": "CF",
     "number": 16,
     "league": "NL"
+  },
+  {
+    "id": "mlb:41054",
+    "name": "Cole Ragans",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Kansas City Royals",
+    "teamAbbr": "KC",
+    "position": "SP",
+    "number": 55,
+    "league": "AL"
   },
   {
     "id": "mlb:3983841",
@@ -3344,6 +3410,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:40502",
+    "name": "Darwinzon Hernandez",
+    "conference": "NL",
+    "division": "East",
+    "team": "New York Mets",
+    "teamAbbr": "NYM",
+    "position": "RP",
+    "number": 63,
+    "league": "NL"
+  },
+  {
     "id": "mlb:38303",
     "name": "David Bednar",
     "conference": "AL",
@@ -3396,6 +3473,17 @@
     "teamAbbr": "SD",
     "position": "RP",
     "number": 66,
+    "league": "NL"
+  },
+  {
+    "id": "mlb:40921",
+    "name": "David Peterson",
+    "conference": "NL",
+    "division": "West",
+    "team": "Colorado Rockies",
+    "teamAbbr": "COL",
+    "position": "SP",
+    "number": 24,
     "league": "NL"
   },
   {
@@ -4334,6 +4422,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:33773",
+    "name": "Foster Griffin",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Cleveland Guardians",
+    "teamAbbr": "CLE",
+    "position": "SP",
+    "number": 22,
+    "league": "AL"
+  },
+  {
     "id": "mlb:36581",
     "name": "Framber Valdez",
     "conference": "AL",
@@ -4400,6 +4499,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:39825",
+    "name": "Freddy Peralta",
+    "conference": "AL",
+    "division": "East",
+    "team": "Baltimore Orioles",
+    "teamAbbr": "BAL",
+    "position": "SP",
+    "number": 51,
+    "league": "AL"
+  },
+  {
     "id": "mlb:40327",
     "name": "Gabe Speier",
     "conference": "AL",
@@ -4429,7 +4539,7 @@
     "team": "Colorado Rockies",
     "teamAbbr": "COL",
     "position": "SP",
-    "number": 43,
+    "number": 45,
     "league": "NL"
   },
   {
@@ -4552,6 +4662,17 @@
     "position": "RP",
     "number": 22,
     "league": "AL"
+  },
+  {
+    "id": "mlb:31095",
+    "name": "Gary Sanchez",
+    "conference": "NL",
+    "division": "East",
+    "team": "Miami Marlins",
+    "teamAbbr": "MIA",
+    "position": "C",
+    "number": 99,
+    "league": "NL"
   },
   {
     "id": "mlb:5205875",
@@ -4884,6 +5005,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:4089862",
+    "name": "Ha-Seong Kim",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Detroit Tigers",
+    "teamAbbr": "DET",
+    "position": "SS",
+    "number": 7,
+    "league": "AL"
+  },
+  {
     "id": "mlb:5023126",
     "name": "Hagen Smith",
     "conference": "AL",
@@ -5019,11 +5151,11 @@
     "id": "mlb:4418683",
     "name": "Henry Davis",
     "conference": "NL",
-    "division": "Central",
-    "team": "Pittsburgh Pirates",
-    "teamAbbr": "PIT",
+    "division": "West",
+    "team": "Arizona Diamondbacks",
+    "teamAbbr": "ARI",
     "position": "C",
-    "number": 32,
+    "number": 22,
     "league": "NL"
   },
   {
@@ -5304,13 +5436,13 @@
   {
     "id": "mlb:4418616",
     "name": "Jack Anderson",
-    "conference": "NL",
-    "division": "East",
-    "team": "New York Mets",
-    "teamAbbr": "NYM",
+    "conference": "AL",
+    "division": "West",
+    "team": "Seattle Mariners",
+    "teamAbbr": "SEA",
     "position": "RP",
     "number": 30,
-    "league": "NL"
+    "league": "AL"
   },
   {
     "id": "mlb:4636878",
@@ -5507,7 +5639,7 @@
     "team": "Pittsburgh Pirates",
     "teamAbbr": "PIT",
     "position": "SS",
-    "number": 26,
+    "number": 7,
     "league": "NL"
   },
   {
@@ -5848,7 +5980,7 @@
     "team": "New York Mets",
     "teamAbbr": "NYM",
     "position": "1B",
-    "number": 29,
+    "number": 33,
     "league": "NL"
   },
   {
@@ -5951,6 +6083,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:41433",
+    "name": "Jazz Chisholm Jr.",
+    "conference": "AL",
+    "division": "East",
+    "team": "Toronto Blue Jays",
+    "teamAbbr": "TOR",
+    "position": "2B",
+    "number": 3,
+    "league": "AL"
+  },
+  {
     "id": "mlb:5332994",
     "name": "Jedixson Paez",
     "conference": "AL",
@@ -5991,7 +6134,7 @@
     "team": "Minnesota Twins",
     "teamAbbr": "MIN",
     "position": "RP",
-    "number": 24,
+    "number": 23,
     "league": "AL"
   },
   {
@@ -6299,7 +6442,7 @@
     "team": "Arizona Diamondbacks",
     "teamAbbr": "ARI",
     "position": "SP",
-    "number": 29,
+    "number": 50,
     "league": "NL"
   },
   {
@@ -6345,6 +6488,17 @@
     "position": "RF",
     "number": 16,
     "league": "AL"
+  },
+  {
+    "id": "mlb:40456",
+    "name": "JoJo Romero",
+    "conference": "NL",
+    "division": "West",
+    "team": "San Diego Padres",
+    "teamAbbr": "SD",
+    "position": "RP",
+    "number": 33,
+    "league": "NL"
   },
   {
     "id": "mlb:5136760",
@@ -6421,6 +6575,17 @@
     "teamAbbr": "CHW",
     "position": "RP",
     "number": 48,
+    "league": "AL"
+  },
+  {
+    "id": "mlb:39807",
+    "name": "Jonathan Loaisiga",
+    "conference": "AL",
+    "division": "East",
+    "team": "New York Yankees",
+    "teamAbbr": "NYY",
+    "position": "RP",
+    "number": 43,
     "league": "AL"
   },
   {
@@ -6721,17 +6886,6 @@
     "league": "AL"
   },
   {
-    "id": "mlb:42105",
-    "name": "Jose Tena",
-    "conference": "AL",
-    "division": "Central",
-    "team": "Cleveland Guardians",
-    "teamAbbr": "CLE",
-    "position": "DH",
-    "number": 8,
-    "league": "AL"
-  },
-  {
     "id": "mlb:35268",
     "name": "Jose Trevino",
     "conference": "NL",
@@ -7027,6 +7181,17 @@
     "position": "3B",
     "number": 13,
     "league": "AL"
+  },
+  {
+    "id": "mlb:31117",
+    "name": "Jurickson Profar",
+    "conference": "NL",
+    "division": "East",
+    "team": "Atlanta Braves",
+    "teamAbbr": "ATL",
+    "position": "LF",
+    "number": 17,
+    "league": "NL"
   },
   {
     "id": "mlb:42735",
@@ -7337,6 +7502,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:41432",
+    "name": "Kevin Ginkel",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Minnesota Twins",
+    "teamAbbr": "MIN",
+    "position": "RP",
+    "number": 55,
+    "league": "AL"
+  },
+  {
     "id": "mlb:5001153",
     "name": "Kevin Kelly",
     "conference": "AL",
@@ -7434,6 +7610,17 @@
     "position": "DH",
     "number": 23,
     "league": "NL"
+  },
+  {
+    "id": "mlb:41201",
+    "name": "Kris Bubic",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Cleveland Guardians",
+    "teamAbbr": "CLE",
+    "position": "SP",
+    "number": 34,
+    "league": "AL"
   },
   {
     "id": "mlb:5201569",
@@ -7887,6 +8074,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:5201985",
+    "name": "Luinder Avila",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Kansas City Royals",
+    "teamAbbr": "KC",
+    "position": "SP",
+    "number": 58,
+    "league": "AL"
+  },
+  {
     "id": "mlb:40521",
     "name": "Luis Campusano",
     "conference": "NL",
@@ -7940,6 +8138,17 @@
     "position": "RP",
     "number": 72,
     "league": "NL"
+  },
+  {
+    "id": "mlb:40626",
+    "name": "Luis Gil",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Detroit Tigers",
+    "teamAbbr": "DET",
+    "position": "SP",
+    "number": 81,
+    "league": "AL"
   },
   {
     "id": "mlb:5273850",
@@ -8006,6 +8215,17 @@
     "position": "RP",
     "number": 43,
     "league": "NL"
+  },
+  {
+    "id": "mlb:39631",
+    "name": "Luis Robert Jr.",
+    "conference": "AL",
+    "division": "East",
+    "team": "Baltimore Orioles",
+    "teamAbbr": "BAL",
+    "position": "CF",
+    "number": 88,
+    "league": "AL"
   },
   {
     "id": "mlb:33263",
@@ -8158,7 +8378,7 @@
     "team": "Minnesota Twins",
     "teamAbbr": "MIN",
     "position": "RP",
-    "number": 54,
+    "number": 51,
     "league": "AL"
   },
   {
@@ -8423,6 +8643,17 @@
     "teamAbbr": "MIL",
     "position": "C",
     "number": 81,
+    "league": "NL"
+  },
+  {
+    "id": "mlb:35304",
+    "name": "Mauricio Dubon",
+    "conference": "NL",
+    "division": "East",
+    "team": "Atlanta Braves",
+    "teamAbbr": "ATL",
+    "position": "LF",
+    "number": 14,
     "league": "NL"
   },
   {
@@ -8855,17 +9086,6 @@
     "league": "NL"
   },
   {
-    "id": "mlb:4987645",
-    "name": "Mitch Spence",
-    "conference": "AL",
-    "division": "Central",
-    "team": "Kansas City Royals",
-    "teamAbbr": "KC",
-    "position": "RP",
-    "number": 54,
-    "league": "AL"
-  },
-  {
     "id": "mlb:4683356",
     "name": "Mitchell Parker",
     "conference": "NL",
@@ -9071,7 +9291,7 @@
     "team": "Boston Red Sox",
     "teamAbbr": "BOS",
     "position": "C",
-    "number": 40,
+    "number": 25,
     "league": "AL"
   },
   {
@@ -9127,6 +9347,17 @@
     "teamAbbr": "KC",
     "position": "3B",
     "number": 12,
+    "league": "AL"
+  },
+  {
+    "id": "mlb:33372",
+    "name": "Nick Martinez",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Chicago White Sox",
+    "teamAbbr": "CHW",
+    "position": "SP",
+    "number": 28,
     "league": "AL"
   },
   {
@@ -9405,6 +9636,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:40975",
+    "name": "Patrick Sandoval",
+    "conference": "NL",
+    "division": "West",
+    "team": "Colorado Rockies",
+    "teamAbbr": "COL",
+    "position": "SP",
+    "number": 43,
+    "league": "NL"
+  },
+  {
     "id": "mlb:4927620",
     "name": "Paul Gervase",
     "conference": "NL",
@@ -9413,6 +9655,17 @@
     "teamAbbr": "LAD",
     "position": "RP",
     "number": 65,
+    "league": "NL"
+  },
+  {
+    "id": "mlb:31027",
+    "name": "Paul Goldschmidt",
+    "conference": "NL",
+    "division": "East",
+    "team": "New York Mets",
+    "teamAbbr": "NYM",
+    "position": "1B",
+    "number": 43,
     "league": "NL"
   },
   {
@@ -9467,7 +9720,7 @@
     "team": "Chicago Cubs",
     "teamAbbr": "CHC",
     "position": "2B",
-    "number": 75,
+    "number": 20,
     "league": "NL"
   },
   {
@@ -10149,7 +10402,7 @@
     "team": "Los Angeles Dodgers",
     "teamAbbr": "LAD",
     "position": "1B",
-    "number": 23,
+    "number": 27,
     "league": "NL"
   },
   {
@@ -10857,6 +11110,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:4307825",
+    "name": "Spencer Strider",
+    "conference": "NL",
+    "division": "East",
+    "team": "Atlanta Braves",
+    "teamAbbr": "ATL",
+    "position": "SP",
+    "number": 99,
+    "league": "NL"
+  },
+  {
     "id": "mlb:4424286",
     "name": "Spencer Torkelson",
     "conference": "AL",
@@ -10865,6 +11129,17 @@
     "teamAbbr": "DET",
     "position": "1B",
     "number": 20,
+    "league": "AL"
+  },
+  {
+    "id": "mlb:5190073",
+    "name": "Stephen Kolek",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Kansas City Royals",
+    "teamAbbr": "KC",
+    "position": "SP",
+    "number": 32,
     "league": "AL"
   },
   {
@@ -10877,6 +11152,17 @@
     "position": "RF",
     "number": 30,
     "league": "NL"
+  },
+  {
+    "id": "mlb:5002931",
+    "name": "Steven Cruz",
+    "conference": "AL",
+    "division": "Central",
+    "team": "Kansas City Royals",
+    "teamAbbr": "KC",
+    "position": "RP",
+    "number": 64,
+    "league": "AL"
   },
   {
     "id": "mlb:41996",
@@ -11132,6 +11418,17 @@
     "league": "AL"
   },
   {
+    "id": "mlb:37005",
+    "name": "Tim Hill",
+    "conference": "AL",
+    "division": "East",
+    "team": "New York Yankees",
+    "teamAbbr": "NYY",
+    "position": "RP",
+    "number": 41,
+    "league": "AL"
+  },
+  {
     "id": "mlb:35773",
     "name": "Tim Mayza",
     "conference": "NL",
@@ -11146,9 +11443,9 @@
     "id": "mlb:4345192",
     "name": "Tim Tawa",
     "conference": "NL",
-    "division": "West",
-    "team": "Arizona Diamondbacks",
-    "teamAbbr": "ARI",
+    "division": "Central",
+    "team": "Pittsburgh Pirates",
+    "teamAbbr": "PIT",
     "position": "1B",
     "number": 13,
     "league": "NL"
@@ -11330,6 +11627,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:39640",
+    "name": "Trevor Rogers",
+    "conference": "NL",
+    "division": "Central",
+    "team": "Chicago Cubs",
+    "teamAbbr": "CHC",
+    "position": "SP",
+    "number": 28,
+    "league": "NL"
+  },
+  {
     "id": "mlb:32150",
     "name": "Trevor Story",
     "conference": "AL",
@@ -11429,17 +11737,6 @@
     "league": "AL"
   },
   {
-    "id": "mlb:42692",
-    "name": "Tsung-Che Cheng",
-    "conference": "AL",
-    "division": "Central",
-    "team": "Detroit Tigers",
-    "teamAbbr": "DET",
-    "position": "SS",
-    "number": 39,
-    "league": "AL"
-  },
-  {
     "id": "mlb:5207758",
     "name": "Turner Hill",
     "conference": "NL",
@@ -11471,17 +11768,6 @@
     "position": "RP",
     "number": 36,
     "league": "AL"
-  },
-  {
-    "id": "mlb:4414183",
-    "name": "Tyler Black",
-    "conference": "NL",
-    "division": "Central",
-    "team": "Milwaukee Brewers",
-    "teamAbbr": "MIL",
-    "position": "DH",
-    "number": 7,
-    "league": "NL"
   },
   {
     "id": "mlb:42487",
@@ -11561,6 +11847,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:34973",
+    "name": "Tyler Mahle",
+    "conference": "NL",
+    "division": "East",
+    "team": "Atlanta Braves",
+    "teamAbbr": "ATL",
+    "position": "SP",
+    "number": 54,
+    "league": "NL"
+  },
+  {
     "id": "mlb:34168",
     "name": "Tyler O'Neill",
     "conference": "AL",
@@ -11625,6 +11922,17 @@
     "position": "LF",
     "number": 21,
     "league": "AL"
+  },
+  {
+    "id": "mlb:34975",
+    "name": "Tyler Stephenson",
+    "conference": "NL",
+    "division": "Central",
+    "team": "Cincinnati Reds",
+    "teamAbbr": "CIN",
+    "position": "C",
+    "number": 37,
+    "league": "NL"
   },
   {
     "id": "mlb:4151063",
@@ -12254,6 +12562,17 @@
     "league": "NL"
   },
   {
+    "id": "mlb:32055",
+    "name": "Yu Darvish",
+    "conference": "NL",
+    "division": "West",
+    "team": "San Diego Padres",
+    "teamAbbr": "SD",
+    "position": "SP",
+    "number": 11,
+    "league": "NL"
+  },
+  {
     "id": "mlb:4142414",
     "name": "Yuki Matsui",
     "conference": "NL",
@@ -12273,17 +12592,6 @@
     "teamAbbr": "SF",
     "position": "SP",
     "number": 87,
-    "league": "NL"
-  },
-  {
-    "id": "mlb:5272107",
-    "name": "Yunior Tur",
-    "conference": "NL",
-    "division": "East",
-    "team": "New York Mets",
-    "teamAbbr": "NYM",
-    "position": "RP",
-    "number": 70,
     "league": "NL"
   },
   {
