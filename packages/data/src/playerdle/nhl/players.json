@@ -550,16 +550,6 @@
     "number": 24
   },
   {
-    "id": "nhl:5077308",
-    "name": "Andrei Kuzmenko",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Pittsburgh Penguins",
-    "teamAbbr": "PIT",
-    "position": "LW",
-    "number": 62
-  },
-  {
     "id": "nhl:4352683",
     "name": "Andrei Svechnikov",
     "conference": "East",
@@ -960,16 +950,6 @@
     "number": 59
   },
   {
-    "id": "nhl:5216877",
-    "name": "Berkly Catton",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Seattle Kraken",
-    "teamAbbr": "SEA",
-    "position": "C",
-    "number": 27
-  },
-  {
     "id": "nhl:2563026",
     "name": "Blake Coleman",
     "conference": "West",
@@ -1008,16 +988,6 @@
     "teamAbbr": "MIN",
     "position": "RW",
     "number": 10
-  },
-  {
-    "id": "nhl:5048894",
-    "name": "Bobby McMann",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Seattle Kraken",
-    "teamAbbr": "SEA",
-    "position": "C",
-    "number": 74
   },
   {
     "id": "nhl:3939856",
@@ -1258,6 +1228,16 @@
     "teamAbbr": "COL",
     "position": "D",
     "number": 84
+  },
+  {
+    "id": "nhl:4697654",
+    "name": "Brett Berard",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Montreal Canadiens",
+    "teamAbbr": "MTL",
+    "position": "LW",
+    "number": 37
   },
   {
     "id": "nhl:4024989",
@@ -2150,16 +2130,6 @@
     "number": 5
   },
   {
-    "id": "nhl:3114778",
-    "name": "David Pastrnak",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Boston Bruins",
-    "teamAbbr": "BOS",
-    "position": "RW",
-    "number": 88
-  },
-  {
     "id": "nhl:3792",
     "name": "David Perron",
     "conference": "West",
@@ -2168,6 +2138,16 @@
     "teamAbbr": "DAL",
     "position": "LW",
     "number": 16
+  },
+  {
+    "id": "nhl:5149157",
+    "name": "David Reinbacher",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Montreal Canadiens",
+    "teamAbbr": "MTL",
+    "position": "D",
+    "number": 64
   },
   {
     "id": "nhl:5103533",
@@ -2288,16 +2268,6 @@
     "teamAbbr": "STL",
     "position": "C",
     "number": 65
-  },
-  {
-    "id": "nhl:5172333",
-    "name": "Djibril Toure",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Ottawa Senators",
-    "teamAbbr": "OTT",
-    "position": "D",
-    "number": 76
   },
   {
     "id": "nhl:5149158",
@@ -2550,16 +2520,6 @@
     "number": 59
   },
   {
-    "id": "nhl:3041994",
-    "name": "Elias Lindholm",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Boston Bruins",
-    "teamAbbr": "BOS",
-    "position": "C",
-    "number": 28
-  },
-  {
     "id": "nhl:5238086",
     "name": "Elias N. Pettersson",
     "conference": "West",
@@ -2798,16 +2758,6 @@
     "teamAbbr": "COL",
     "position": "C",
     "number": 9
-  },
-  {
-    "id": "nhl:4233643",
-    "name": "Filip Chytil",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Vancouver Canucks",
-    "teamAbbr": "VAN",
-    "position": "C",
-    "number": 77
   },
   {
     "id": "nhl:2968772",
@@ -3457,7 +3407,7 @@
     "team": "Vancouver Canucks",
     "teamAbbr": "VAN",
     "position": "C",
-    "number": 26
+    "number": 62
   },
   {
     "id": "nhl:2976839",
@@ -3478,6 +3428,16 @@
     "teamAbbr": "COL",
     "position": "C",
     "number": 71
+  },
+  {
+    "id": "nhl:5080204",
+    "name": "Jagger Firkus",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Seattle Kraken",
+    "teamAbbr": "SEA",
+    "position": "RW",
+    "number": 57
   },
   {
     "id": "nhl:5111",
@@ -3600,16 +3560,6 @@
     "number": 96
   },
   {
-    "id": "nhl:4024950",
-    "name": "Jakob Chychrun",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Washington Capitals",
-    "teamAbbr": "WSH",
-    "position": "D",
-    "number": 6
-  },
-  {
     "id": "nhl:4697686",
     "name": "Jakub Dobes",
     "conference": "East",
@@ -3668,6 +3618,16 @@
     "teamAbbr": "VAN",
     "position": "D",
     "number": 4
+  },
+  {
+    "id": "nhl:5080217",
+    "name": "Jani Nyman",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Seattle Kraken",
+    "teamAbbr": "SEA",
+    "position": "RW",
+    "number": 38
   },
   {
     "id": "nhl:3114777",
@@ -4370,6 +4330,16 @@
     "number": 72
   },
   {
+    "id": "nhl:5763",
+    "name": "Justin Holl",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Washington Capitals",
+    "teamAbbr": "WSH",
+    "position": "D",
+    "number": 4
+  },
+  {
     "id": "nhl:5229176",
     "name": "Justin Hryckowian",
     "conference": "West",
@@ -4618,6 +4588,16 @@
     "teamAbbr": "LA",
     "position": "D",
     "number": 78
+  },
+  {
+    "id": "nhl:5188544",
+    "name": "Kirill Kudryavtsev",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Vancouver Canucks",
+    "teamAbbr": "VAN",
+    "position": "D",
+    "number": 59
   },
   {
     "id": "nhl:4587996",
@@ -5770,16 +5750,6 @@
     "number": 44
   },
   {
-    "id": "nhl:4024868",
-    "name": "Mikhail Sergachev",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Utah Mammoth",
-    "teamAbbr": "UTA",
-    "position": "D",
-    "number": 98
-  },
-  {
     "id": "nhl:3899938",
     "name": "Mikko Rantanen",
     "conference": "West",
@@ -6788,6 +6758,16 @@
     "teamAbbr": "OTT",
     "position": "C",
     "number": 71
+  },
+  {
+    "id": "nhl:4697689",
+    "name": "Riley Duran",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
+    "position": "C",
+    "number": 62
   },
   {
     "id": "nhl:4024985",
@@ -7968,6 +7948,16 @@
     "teamAbbr": "DAL",
     "position": "D",
     "number": 57
+  },
+  {
+    "id": "nhl:5526",
+    "name": "Tyler Pitlick",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Minnesota Wild",
+    "teamAbbr": "MIN",
+    "position": "C",
+    "number": 19
   },
   {
     "id": "nhl:5430",
