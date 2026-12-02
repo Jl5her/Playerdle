@@ -42,20 +42,6 @@
     "str": 51
   },
   {
-    "id": "nfl:4239934",
-    "name": "AJ Dillon",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Carolina Panthers",
-    "teamAbbr": "CAR",
-    "position": "RB",
-    "number": 28,
-    "ovr": 74,
-    "spd": 87,
-    "awr": 73,
-    "str": 85
-  },
-  {
     "id": "nfl:4360078",
     "name": "Alec Pierce",
     "conference": "AFC",
@@ -1148,6 +1134,20 @@
     "str": 75
   },
   {
+    "id": "nfl:4372561",
+    "name": "Isaac Guerendo",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "San Francisco 49ers",
+    "teamAbbr": "SF",
+    "position": "RB",
+    "number": 31,
+    "ovr": 72,
+    "spd": 92,
+    "awr": 72,
+    "str": 71
+  },
+  {
     "id": "nfl:4361050",
     "name": "Isaiah Likely",
     "conference": "NFC",
@@ -1398,20 +1398,6 @@
     "spd": 74,
     "awr": 89,
     "str": 64
-  },
-  {
-    "id": "nfl:3886598",
-    "name": "Jauan Jennings",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Minnesota Vikings",
-    "teamAbbr": "MIN",
-    "position": "WR",
-    "number": 14,
-    "ovr": 81,
-    "spd": 88,
-    "awr": 92,
-    "str": 78
   },
   {
     "id": "nfl:4361579",
@@ -2448,6 +2434,20 @@
     "spd": 95,
     "awr": 67,
     "str": 61
+  },
+  {
+    "id": "nfl:4360939",
+    "name": "Rashod Bateman",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Baltimore Ravens",
+    "teamAbbr": "BAL",
+    "position": "WR",
+    "number": 7,
+    "ovr": 77,
+    "spd": 90,
+    "awr": 76,
+    "str": 60
   },
   {
     "id": "nfl:4429501",
