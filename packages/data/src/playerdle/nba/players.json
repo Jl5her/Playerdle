@@ -1254,11 +1254,12 @@
     "id": "nba:3907497",
     "name": "Dejounte Murray",
     "conference": "West",
-    "division": "Southwest",
-    "team": "New Orleans Pelicans",
-    "teamAbbr": "NO",
+    "division": "Pacific",
+    "team": "Phoenix Suns",
+    "teamAbbr": "PHX",
     "position": "G",
-    "number": 5
+    "number": 5,
+    "numberBackfilled": true
   },
   {
     "id": "nba:3978",
@@ -2094,11 +2095,12 @@
     "id": "nba:4437244",
     "name": "Jalen Green",
     "conference": "West",
-    "division": "Pacific",
-    "team": "Phoenix Suns",
-    "teamAbbr": "PHX",
+    "division": "Southwest",
+    "team": "New Orleans Pelicans",
+    "teamAbbr": "NO",
     "position": "G",
-    "number": 4
+    "number": 4,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4701230",
