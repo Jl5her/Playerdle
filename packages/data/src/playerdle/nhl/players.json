@@ -1230,16 +1230,6 @@
     "number": 84
   },
   {
-    "id": "nhl:4697654",
-    "name": "Brett Berard",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Montreal Canadiens",
-    "teamAbbr": "MTL",
-    "position": "LW",
-    "number": 37
-  },
-  {
     "id": "nhl:4024989",
     "name": "Brett Howden",
     "conference": "West",
@@ -1348,16 +1338,6 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 82
-  },
-  {
-    "id": "nhl:4220707",
-    "name": "Calle Rosen",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "D",
-    "number": 43
   },
   {
     "id": "nhl:5149210",
@@ -1668,16 +1648,6 @@
     "teamAbbr": "WSH",
     "position": "D",
     "number": 44
-  },
-  {
-    "id": "nhl:5188341",
-    "name": "Cole Knuble",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Philadelphia Flyers",
-    "teamAbbr": "PHI",
-    "position": "RW",
-    "number": 54
   },
   {
     "id": "nhl:4419679",
@@ -4580,16 +4550,6 @@
     "number": 97
   },
   {
-    "id": "nhl:5188566",
-    "name": "Kirill Kirsanov",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Los Angeles Kings",
-    "teamAbbr": "LA",
-    "position": "D",
-    "number": 78
-  },
-  {
     "id": "nhl:5188544",
     "name": "Kirill Kudryavtsev",
     "conference": "West",
@@ -5900,6 +5860,16 @@
     "number": 26
   },
   {
+    "id": "nhl:4588746",
+    "name": "Nick Abruzzese",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "C",
+    "number": 26
+  },
+  {
     "id": "nhl:5828",
     "name": "Nick Bjugstad",
     "conference": "West",
@@ -6858,6 +6828,16 @@
     "teamAbbr": "PIT",
     "position": "RW",
     "number": 2
+  },
+  {
+    "id": "nhl:5080206",
+    "name": "Ryan Chesley",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Washington Capitals",
+    "teamAbbr": "WSH",
+    "position": "D",
+    "number": 22
   },
   {
     "id": "nhl:3115033",
