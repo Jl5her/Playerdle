@@ -410,6 +410,16 @@
     "number": 17
   },
   {
+    "id": "nhl:4697388",
+    "name": "Alexander Holtz",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Vegas Golden Knights",
+    "teamAbbr": "VGK",
+    "position": "RW",
+    "number": 10
+  },
+  {
     "id": "nhl:3069394",
     "name": "Alexander Kerfoot",
     "conference": "West",
@@ -648,6 +658,16 @@
     "teamAbbr": "TOR",
     "position": "G",
     "number": 41
+  },
+  {
+    "id": "nhl:3042283",
+    "name": "Anton Blidh",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New York Rangers",
+    "teamAbbr": "NYR",
+    "position": "LW",
+    "number": 25
   },
   {
     "id": "nhl:3036851",
@@ -1648,6 +1668,16 @@
     "teamAbbr": "WSH",
     "position": "D",
     "number": 44
+  },
+  {
+    "id": "nhl:5188341",
+    "name": "Cole Knuble",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Philadelphia Flyers",
+    "teamAbbr": "PHI",
+    "position": "RW",
+    "number": 54
   },
   {
     "id": "nhl:4419679",
@@ -3148,6 +3178,16 @@
     "teamAbbr": "MTL",
     "position": "RW",
     "number": 93
+  },
+  {
+    "id": "nhl:5103714",
+    "name": "Ivan Ivan",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
+    "position": "C",
+    "number": 49
   },
   {
     "id": "nhl:5080168",
@@ -4670,16 +4710,6 @@
     "number": 20
   },
   {
-    "id": "nhl:3026526",
-    "name": "Laurent Brossoit",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Anaheim Ducks",
-    "teamAbbr": "ANA",
-    "position": "G",
-    "number": 31
-  },
-  {
     "id": "nhl:3899951",
     "name": "Lawson Crouse",
     "conference": "West",
@@ -5856,16 +5886,6 @@
     "division": "Pacific Division",
     "team": "Vegas Golden Knights",
     "teamAbbr": "VGK",
-    "position": "C",
-    "number": 26
-  },
-  {
-    "id": "nhl:4588746",
-    "name": "Nick Abruzzese",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Tampa Bay Lightning",
-    "teamAbbr": "TB",
     "position": "C",
     "number": 26
   },
@@ -7718,6 +7738,16 @@
     "teamAbbr": "VGK",
     "position": "C",
     "number": 48
+  },
+  {
+    "id": "nhl:5302596",
+    "name": "Tomas Lavoie",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Utah Mammoth",
+    "teamAbbr": "UTA",
+    "position": "D",
+    "number": 75
   },
   {
     "id": "nhl:3942061",
