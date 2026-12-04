@@ -120,12 +120,12 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 85,
-    "gp": 7,
-    "fppg": 1.9,
-    "tgtPerGame": 0.9,
+    "gp": 8,
+    "fppg": 1.7,
+    "tgtPerGame": 0.8,
     "recPerGame": 0.4,
-    "ydsPerGame": 8.4,
-    "tdPerGame": 0.14
+    "ydsPerGame": 7.4,
+    "tdPerGame": 0.13
   },
   {
     "id": "nfl:4429684",
@@ -376,12 +376,12 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 24,
-    "gp": 11,
+    "gp": 12,
     "fppg": 12.4,
     "tgtPerGame": 2.2,
     "recPerGame": 1.4,
-    "ydsPerGame": 79.1,
-    "tdPerGame": 0.64
+    "ydsPerGame": 81.7,
+    "tdPerGame": 0.58
   },
   {
     "id": "nfl:4362018",
@@ -1056,6 +1056,22 @@
     "tdPerGame": 1.27
   },
   {
+    "id": "nfl:4605951",
+    "name": "CJ Daniels",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Los Angeles Rams",
+    "teamAbbr": "LAR",
+    "position": "WR",
+    "number": 6,
+    "gp": 6,
+    "fppg": 0.5,
+    "tgtPerGame": 0.7,
+    "recPerGame": 0.2,
+    "ydsPerGame": 3.7,
+    "tdPerGame": 0
+  },
+  {
     "id": "nfl:5081999",
     "name": "CJ Donaldson",
     "conference": "NFC",
@@ -1096,12 +1112,12 @@
     "teamAbbr": "LAR",
     "position": "TE",
     "number": 84,
-    "gp": 9,
-    "fppg": 3.3,
-    "tgtPerGame": 3,
-    "recPerGame": 2.4,
-    "ydsPerGame": 14,
-    "tdPerGame": 0.11
+    "gp": 10,
+    "fppg": 3.5,
+    "tgtPerGame": 3.1,
+    "recPerGame": 2.6,
+    "ydsPerGame": 15.5,
+    "tdPerGame": 0.1
   },
   {
     "id": "nfl:4258595",
@@ -1208,12 +1224,12 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 13,
-    "gp": 11,
+    "gp": 12,
     "fppg": 2.5,
-    "tgtPerGame": 1.7,
-    "recPerGame": 0.9,
-    "ydsPerGame": 15.4,
-    "tdPerGame": 0.09
+    "tgtPerGame": 1.9,
+    "recPerGame": 1,
+    "ydsPerGame": 15.3,
+    "tdPerGame": 0.08
   },
   {
     "id": "nfl:4259545",
@@ -2008,12 +2024,12 @@
     "teamAbbr": "KC",
     "position": "RB",
     "number": 10,
-    "gp": 11,
-    "fppg": 11.4,
+    "gp": 12,
+    "fppg": 10.9,
     "tgtPerGame": 2.8,
-    "recPerGame": 2.5,
-    "ydsPerGame": 68.9,
-    "tdPerGame": 0.55
+    "recPerGame": 2.6,
+    "ydsPerGame": 65.7,
+    "tdPerGame": 0.5
   },
   {
     "id": "nfl:2975863",
@@ -2632,11 +2648,11 @@
     "teamAbbr": "KC",
     "position": "TE",
     "number": 88,
-    "gp": 11,
+    "gp": 12,
     "fppg": 0.5,
     "tgtPerGame": 0.6,
-    "recPerGame": 0.4,
-    "ydsPerGame": 3.5,
+    "recPerGame": 0.3,
+    "ydsPerGame": 3.2,
     "tdPerGame": 0
   },
   {
@@ -3192,12 +3208,12 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 12,
-    "gp": 12,
-    "fppg": 6.8,
-    "tgtPerGame": 5.9,
-    "recPerGame": 3.5,
-    "ydsPerGame": 40.5,
-    "tdPerGame": 0.17
+    "gp": 13,
+    "fppg": 7.2,
+    "tgtPerGame": 6.2,
+    "recPerGame": 3.8,
+    "ydsPerGame": 44,
+    "tdPerGame": 0.15
   },
   {
     "id": "nfl:4360086",
@@ -3544,12 +3560,12 @@
     "teamAbbr": "KC",
     "position": "RB",
     "number": 9,
-    "gp": 8,
-    "fppg": 22.9,
-    "tgtPerGame": 4.5,
-    "recPerGame": 3.3,
-    "ydsPerGame": 130.5,
-    "tdPerGame": 1.38
+    "gp": 9,
+    "fppg": 22.3,
+    "tgtPerGame": 4.3,
+    "recPerGame": 3.2,
+    "ydsPerGame": 127.1,
+    "tdPerGame": 1.33
   },
   {
     "id": "nfl:4371733",
@@ -3672,12 +3688,12 @@
     "teamAbbr": "LAR",
     "position": "WR",
     "number": 4,
-    "gp": 11,
+    "gp": 12,
     "fppg": 4.2,
-    "tgtPerGame": 2.9,
-    "recPerGame": 1.6,
-    "ydsPerGame": 28.4,
-    "tdPerGame": 0.09
+    "tgtPerGame": 3,
+    "recPerGame": 1.8,
+    "ydsPerGame": 28.8,
+    "tdPerGame": 0.08
   },
   {
     "id": "nfl:4608686",
@@ -3736,12 +3752,12 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 23,
-    "gp": 11,
-    "fppg": 14.5,
-    "tgtPerGame": 5.1,
-    "recPerGame": 3.8,
-    "ydsPerGame": 86.2,
-    "tdPerGame": 0.73
+    "gp": 12,
+    "fppg": 13.5,
+    "tgtPerGame": 4.8,
+    "recPerGame": 3.6,
+    "ydsPerGame": 80.3,
+    "tdPerGame": 0.67
   },
   {
     "id": "nfl:4612826",
@@ -4152,12 +4168,12 @@
     "teamAbbr": "LAR",
     "position": "TE",
     "number": 86,
-    "gp": 8,
-    "fppg": 0,
-    "tgtPerGame": 0,
-    "recPerGame": 0,
-    "ydsPerGame": 0,
-    "tdPerGame": 0
+    "gp": 9,
+    "fppg": 0.9,
+    "tgtPerGame": 0.2,
+    "recPerGame": 0.1,
+    "ydsPerGame": 1.8,
+    "tdPerGame": 0.11
   },
   {
     "id": "nfl:4429086",
@@ -4456,12 +4472,12 @@
     "teamAbbr": "KC",
     "position": "TE",
     "number": 83,
-    "gp": 11,
-    "fppg": 3.7,
-    "tgtPerGame": 2.5,
+    "gp": 12,
+    "fppg": 3.6,
+    "tgtPerGame": 2.6,
     "recPerGame": 2,
     "ydsPerGame": 21.3,
-    "tdPerGame": 0.09
+    "tdPerGame": 0.08
   },
   {
     "id": "nfl:3917914",
@@ -4728,12 +4744,12 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 4,
-    "gp": 9,
-    "fppg": 8.4,
-    "tgtPerGame": 5.4,
+    "gp": 10,
+    "fppg": 8.3,
+    "tgtPerGame": 5.6,
     "recPerGame": 4.2,
-    "ydsPerGame": 49.6,
-    "tdPerGame": 0.22
+    "ydsPerGame": 49.8,
+    "tdPerGame": 0.2
   },
   {
     "id": "nfl:4690013",
@@ -5448,12 +5464,12 @@
     "teamAbbr": "KC",
     "position": "TE",
     "number": 87,
-    "gp": 11,
-    "fppg": 10.8,
-    "tgtPerGame": 5.8,
-    "recPerGame": 4.1,
-    "ydsPerGame": 59.8,
-    "tdPerGame": 0.45
+    "gp": 12,
+    "fppg": 10.3,
+    "tgtPerGame": 5.9,
+    "recPerGame": 4,
+    "ydsPerGame": 56,
+    "tdPerGame": 0.42
   },
   {
     "id": "nfl:4428718",
@@ -5608,11 +5624,11 @@
     "teamAbbr": "LAR",
     "position": "WR",
     "number": 8,
-    "gp": 8,
+    "gp": 9,
     "fppg": 2.1,
-    "tgtPerGame": 1.9,
+    "tgtPerGame": 1.8,
     "recPerGame": 1,
-    "ydsPerGame": 16.3,
+    "ydsPerGame": 15.7,
     "tdPerGame": 0
   },
   {
@@ -5736,12 +5752,12 @@
     "teamAbbr": "LAR",
     "position": "TE",
     "number": 89,
-    "gp": 11,
-    "fppg": 5.1,
-    "tgtPerGame": 4.2,
-    "recPerGame": 2.9,
-    "ydsPerGame": 28.9,
-    "tdPerGame": 0.18
+    "gp": 12,
+    "fppg": 5,
+    "tgtPerGame": 4.1,
+    "recPerGame": 2.8,
+    "ydsPerGame": 29.3,
+    "tdPerGame": 0.17
   },
   {
     "id": "nfl:4431459",
@@ -5888,6 +5904,22 @@
     "tdPerGame": 0.27
   },
   {
+    "id": "nfl:4386544",
+    "name": "Xavier Smith",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Los Angeles Rams",
+    "teamAbbr": "LAR",
+    "position": "WR",
+    "number": 14,
+    "gp": 6,
+    "fppg": 2.2,
+    "tgtPerGame": 0.8,
+    "recPerGame": 0.5,
+    "ydsPerGame": 9.7,
+    "tdPerGame": 0.17
+  },
+  {
     "id": "nfl:4683062",
     "name": "Xavier Worthy",
     "conference": "AFC",
@@ -5896,12 +5928,12 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 1,
-    "gp": 11,
-    "fppg": 5.6,
-    "tgtPerGame": 5.2,
+    "gp": 12,
+    "fppg": 5.7,
+    "tgtPerGame": 5.1,
     "recPerGame": 3.2,
-    "ydsPerGame": 28.7,
-    "tdPerGame": 0.18
+    "ydsPerGame": 30.9,
+    "tdPerGame": 0.17
   },
   {
     "id": "nfl:4870612",

@@ -330,6 +330,16 @@
     "number": 6
   },
   {
+    "id": "nfl:4239934",
+    "name": "AJ Dillon",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "RB",
+    "number": 34
+  },
+  {
     "id": "nfl:4429053",
     "name": "AJ Henning",
     "conference": "AFC",
@@ -1930,6 +1940,26 @@
     "number": 75
   },
   {
+    "id": "nfl:5151810",
+    "name": "Bishop Fitzgerald",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Pittsburgh Steelers",
+    "teamAbbr": "PIT",
+    "position": "S",
+    "number": 39
+  },
+  {
+    "id": "nfl:4429111",
+    "name": "BJ Ojulari",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Jacksonville Jaguars",
+    "teamAbbr": "JAX",
+    "position": "LB",
+    "number": 51
+  },
+  {
     "id": "nfl:3930270",
     "name": "Blake Brandel",
     "conference": "NFC",
@@ -2100,6 +2130,16 @@
     "number": 58
   },
   {
+    "id": "nfl:14979",
+    "name": "Bobby Wagner",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Detroit Lions",
+    "teamAbbr": "DET",
+    "position": "LB",
+    "number": 52
+  },
+  {
     "id": "nfl:4240754",
     "name": "Boye Mafe",
     "conference": "AFC",
@@ -2188,6 +2228,16 @@
     "teamAbbr": "SEA",
     "position": "FB",
     "number": 38
+  },
+  {
+    "id": "nfl:4431424",
+    "name": "Bradyn Swinson",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "LB",
+    "number": 41
   },
   {
     "id": "nfl:4685247",
@@ -2839,6 +2889,16 @@
     "teamAbbr": "KC",
     "position": "DT",
     "number": 94
+  },
+  {
+    "id": "nfl:4427985",
+    "name": "Bub Means",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "WR",
+    "number": 32
   },
   {
     "id": "nfl:4596448",
@@ -3619,6 +3679,16 @@
     "teamAbbr": "MIN",
     "position": "QB",
     "number": 11
+  },
+  {
+    "id": "nfl:4362260",
+    "name": "Carter Bradley",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Jacksonville Jaguars",
+    "teamAbbr": "JAX",
+    "position": "QB",
+    "number": 10
   },
   {
     "id": "nfl:5155825",
@@ -5061,6 +5131,16 @@
     "number": 14
   },
   {
+    "id": "nfl:4421446",
+    "name": "Craig Reynolds",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Tampa Bay Buccaneers",
+    "teamAbbr": "TB",
+    "position": "RB",
+    "number": 30
+  },
+  {
     "id": "nfl:4428930",
     "name": "Craig Woodson",
     "conference": "AFC",
@@ -6122,6 +6202,16 @@
     "number": 55
   },
   {
+    "id": "nfl:4428763",
+    "name": "Dayton Wade",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Minnesota Vikings",
+    "teamAbbr": "MIN",
+    "position": "WR",
+    "number": 89
+  },
+  {
     "id": "nfl:4429160",
     "name": "De'Von Achane",
     "conference": "AFC",
@@ -6140,6 +6230,16 @@
     "teamAbbr": "SF",
     "position": "WR",
     "number": 7
+  },
+  {
+    "id": "nfl:4426921",
+    "name": "Dean Clark",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "S",
+    "number": 48
   },
   {
     "id": "nfl:5082269",
@@ -9383,6 +9483,16 @@
     "number": 18
   },
   {
+    "id": "nfl:3122797",
+    "name": "Isaac Yiadom",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Chicago Bears",
+    "teamAbbr": "CHI",
+    "position": "CB",
+    "number": 16
+  },
+  {
     "id": "nfl:5084939",
     "name": "Isaiah Adams",
     "conference": "NFC",
@@ -9631,6 +9741,16 @@
     "teamAbbr": "BAL",
     "position": "WR",
     "number": 6
+  },
+  {
+    "id": "nfl:4240059",
+    "name": "Ja'Marcus Ingram",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Houston Texans",
+    "teamAbbr": "HOU",
+    "position": "CB",
+    "number": 20
   },
   {
     "id": "nfl:4567416",
@@ -10001,6 +10121,16 @@
     "teamAbbr": "CIN",
     "position": "C",
     "number": 69
+  },
+  {
+    "id": "nfl:3925443",
+    "name": "Jacob Bobenmoyer",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Seattle Seahawks",
+    "teamAbbr": "SEA",
+    "position": "LS",
+    "number": 46
   },
   {
     "id": "nfl:4575665",
@@ -10412,16 +10542,6 @@
     "teamAbbr": "MIN",
     "position": "LB",
     "number": 41
-  },
-  {
-    "id": "nfl:4243322",
-    "name": "Jake Haener",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "New York Giants",
-    "teamAbbr": "NYG",
-    "position": "QB",
-    "number": 13
   },
   {
     "id": "nfl:4033812",
@@ -10882,6 +11002,16 @@
     "teamAbbr": "LAC",
     "position": "DT",
     "number": 99
+  },
+  {
+    "id": "nfl:4379412",
+    "name": "Jamaree Salyer",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "G",
+    "number": 63
   },
   {
     "id": "nfl:2969939",
@@ -11534,6 +11664,16 @@
     "number": 34
   },
   {
+    "id": "nfl:4685279",
+    "name": "Jaydon Blue",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "RB",
+    "number": 30
+  },
+  {
     "id": "nfl:4566154",
     "name": "Jaylahn Tuimoloau",
     "conference": "AFC",
@@ -12072,6 +12212,16 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 82
+  },
+  {
+    "id": "nfl:4046165",
+    "name": "Jimmy Morrissey",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Detroit Lions",
+    "teamAbbr": "DET",
+    "position": "C",
+    "number": 67
   },
   {
     "id": "nfl:4896353",
@@ -13424,6 +13574,16 @@
     "number": 83
   },
   {
+    "id": "nfl:4360590",
+    "name": "Juanyeh Thomas",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Dallas Cowboys",
+    "teamAbbr": "DAL",
+    "position": "S",
+    "number": 43
+  },
+  {
     "id": "nfl:4869533",
     "name": "Jude Bowry",
     "conference": "AFC",
@@ -13682,6 +13842,16 @@
     "teamAbbr": "LV",
     "position": "G",
     "number": 77
+  },
+  {
+    "id": "nfl:4361426",
+    "name": "Justin Shorter",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "WR",
+    "number": 39
   },
   {
     "id": "nfl:3915777",
@@ -14221,8 +14391,7 @@
     "team": "Arizona Cardinals",
     "teamAbbr": "ARI",
     "position": "WR",
-    "number": 12,
-    "numberBackfilled": true
+    "number": 81
   },
   {
     "id": "nfl:4575003",
@@ -16516,6 +16685,16 @@
     "number": 89
   },
   {
+    "id": "nfl:4428223",
+    "name": "Mark Perry",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Seattle Seahawks",
+    "teamAbbr": "SEA",
+    "position": "S",
+    "number": 34
+  },
+  {
     "id": "nfl:4431346",
     "name": "Mark Redman",
     "conference": "NFC",
@@ -17647,6 +17826,16 @@
     "number": 81
   },
   {
+    "id": "nfl:4567403",
+    "name": "Mohamoud Diabate",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Green Bay Packers",
+    "teamAbbr": "GB",
+    "position": "LB",
+    "number": 48
+  },
+  {
     "id": "nfl:4432731",
     "name": "Moliki Matavao",
     "conference": "NFC",
@@ -17777,16 +17966,6 @@
     "number": 26
   },
   {
-    "id": "nfl:4429000",
-    "name": "Myles Hinton",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Cincinnati Bengals",
-    "teamAbbr": "CIN",
-    "position": "OT",
-    "number": 77
-  },
-  {
     "id": "nfl:4676889",
     "name": "Myles Montgomery",
     "conference": "AFC",
@@ -17905,6 +18084,16 @@
     "teamAbbr": "LAR",
     "position": "LB",
     "number": 53
+  },
+  {
+    "id": "nfl:4574142",
+    "name": "Nate Lynn",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New York Jets",
+    "teamAbbr": "NYJ",
+    "position": "DE",
+    "number": 92
   },
   {
     "id": "nfl:4428656",
@@ -18199,12 +18388,12 @@
   {
     "id": "nfl:3059989",
     "name": "Nick Mullens",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Jacksonville Jaguars",
-    "teamAbbr": "JAX",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Seattle Seahawks",
+    "teamAbbr": "SEA",
     "position": "QB",
-    "number": 14
+    "number": 17
   },
   {
     "id": "nfl:4249624",
@@ -19067,6 +19256,16 @@
     "number": 36
   },
   {
+    "id": "nfl:2579604",
+    "name": "Phillip Dorsett II",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "WR",
+    "number": 39
+  },
+  {
     "id": "nfl:4249836",
     "name": "Pierre Strong Jr.",
     "conference": "NFC",
@@ -19727,6 +19926,16 @@
     "number": 35
   },
   {
+    "id": "nfl:4613029",
+    "name": "Riley Wilson",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "LB",
+    "number": 53
+  },
+  {
     "id": "nfl:4245185",
     "name": "Riq Woolen",
     "conference": "NFC",
@@ -19955,6 +20164,16 @@
     "teamAbbr": "NE",
     "position": "WR",
     "number": 87
+  },
+  {
+    "id": "nfl:4372063",
+    "name": "Ronnie Bell",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "WR",
+    "number": 37
   },
   {
     "id": "nfl:3859006",
