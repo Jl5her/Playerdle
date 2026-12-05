@@ -440,6 +440,16 @@
     "number": 21
   },
   {
+    "id": "nhl:4024861",
+    "name": "Alexander Nylander",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Calgary Flames",
+    "teamAbbr": "CGY",
+    "position": "LW",
+    "number": 93
+  },
+  {
     "id": "nhl:4587854",
     "name": "Alexander Romanov",
     "conference": "East",
@@ -870,16 +880,6 @@
     "number": 85
   },
   {
-    "id": "nhl:5188613",
-    "name": "Aydar Suniev",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Calgary Flames",
-    "teamAbbr": "CGY",
-    "position": "LW",
-    "number": 61
-  },
-  {
     "id": "nhl:3069411",
     "name": "Barclay Goodrow",
     "conference": "West",
@@ -938,16 +938,6 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 71
-  },
-  {
-    "id": "nhl:4270546",
-    "name": "Ben Jones",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Calgary Flames",
-    "teamAbbr": "CGY",
-    "position": "C",
-    "number": 18
   },
   {
     "id": "nhl:5291947",
@@ -2420,6 +2410,16 @@
     "number": 2
   },
   {
+    "id": "nhl:5188491",
+    "name": "Dylan Duke",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "LW",
+    "number": 53
+  },
+  {
     "id": "nhl:4697705",
     "name": "Dylan Garand",
     "conference": "East",
@@ -2608,16 +2608,6 @@
     "teamAbbr": "DET",
     "position": "C",
     "number": 58
-  },
-  {
-    "id": "nhl:5188651",
-    "name": "Eric Pohlkamp",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "San Jose Sharks",
-    "teamAbbr": "SJ",
-    "position": "D",
-    "number": 48
   },
   {
     "id": "nhl:4319879",
@@ -3092,10 +3082,10 @@
   {
     "id": "nhl:4342107",
     "name": "Ilya Lyubushkin",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Nashville Predators",
-    "teamAbbr": "NSH",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
     "position": "D",
     "number": 46
   },
@@ -3178,16 +3168,6 @@
     "teamAbbr": "MTL",
     "position": "RW",
     "number": 93
-  },
-  {
-    "id": "nhl:5103714",
-    "name": "Ivan Ivan",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Boston Bruins",
-    "teamAbbr": "BOS",
-    "position": "C",
-    "number": 49
   },
   {
     "id": "nhl:5080168",
@@ -3370,16 +3350,6 @@
     "number": 2
   },
   {
-    "id": "nhl:4197014",
-    "name": "Jacob Bryson",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Detroit Red Wings",
-    "teamAbbr": "DET",
-    "position": "D",
-    "number": 78
-  },
-  {
     "id": "nhl:5188437",
     "name": "Jacob Fowler",
     "conference": "East",
@@ -3530,16 +3500,6 @@
     "number": 63
   },
   {
-    "id": "nhl:5302595",
-    "name": "Jake O'Brien",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Seattle Kraken",
-    "teamAbbr": "SEA",
-    "position": "C",
-    "number": 44
-  },
-  {
     "id": "nhl:4196914",
     "name": "Jake Oettinger",
     "conference": "West",
@@ -3568,6 +3528,16 @@
     "teamAbbr": "EDM",
     "position": "D",
     "number": 96
+  },
+  {
+    "id": "nhl:4565247",
+    "name": "Jakob Pelletier",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "LW",
+    "number": 11
   },
   {
     "id": "nhl:4697686",
@@ -3780,16 +3750,6 @@
     "number": 70
   },
   {
-    "id": "nhl:4268771",
-    "name": "Jesper Bratt",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "LW",
-    "number": 63
-  },
-  {
     "id": "nhl:4874737",
     "name": "Jesper Wallstedt",
     "conference": "West",
@@ -3998,16 +3958,6 @@
     "teamAbbr": "TOR",
     "position": "C",
     "number": 91
-  },
-  {
-    "id": "nhl:4587933",
-    "name": "Johnathan Kovacevic",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "D",
-    "number": 8
   },
   {
     "id": "nhl:4233890",
@@ -6194,8 +6144,8 @@
     "name": "Nino Niederreiter",
     "conference": "West",
     "division": "Central Division",
-    "team": "Winnipeg Jets",
-    "teamAbbr": "WPG",
+    "team": "Nashville Predators",
+    "teamAbbr": "NSH",
     "position": "RW",
     "number": 62
   },
@@ -6818,6 +6768,16 @@
     "teamAbbr": "DAL",
     "position": "C",
     "number": 24
+  },
+  {
+    "id": "nhl:4697718",
+    "name": "Rory Kerins",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Calgary Flames",
+    "teamAbbr": "CGY",
+    "position": "C",
+    "number": 6
   },
   {
     "id": "nhl:4392471",
@@ -8138,16 +8098,6 @@
     "teamAbbr": "WPG",
     "position": "C",
     "number": 61
-  },
-  {
-    "id": "nhl:5275403",
-    "name": "Viking Gustafsson Nyberg",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Minnesota Wild",
-    "teamAbbr": "MIN",
-    "position": "D",
-    "number": 6
   },
   {
     "id": "nhl:3120307",

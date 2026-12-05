@@ -120,12 +120,12 @@
     "teamAbbr": "SEA",
     "position": "D",
     "number": 6,
-    "gp": 26,
+    "gp": 27,
     "goals": 0,
     "assists": 3,
     "points": 3,
     "sog": 24,
-    "toiPerGame": 20.9
+    "toiPerGame": 20.7
   },
   {
     "id": "nhl:2563066",
@@ -152,11 +152,11 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 3,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
     "assists": 2,
     "points": 4,
-    "sog": 35,
+    "sog": 39,
     "toiPerGame": 20.2
   },
   {
@@ -248,11 +248,11 @@
     "teamAbbr": "ANA",
     "position": "LW",
     "number": 17,
-    "gp": 29,
+    "gp": 30,
     "goals": 5,
-    "assists": 7,
-    "points": 12,
-    "sog": 40,
+    "assists": 9,
+    "points": 14,
+    "sog": 41,
     "toiPerGame": 16.6
   },
   {
@@ -328,11 +328,11 @@
     "teamAbbr": "CHI",
     "position": "D",
     "number": 72,
-    "gp": 29,
+    "gp": 30,
     "goals": 0,
     "assists": 6,
     "points": 6,
-    "sog": 31,
+    "sog": 33,
     "toiPerGame": 22.3
   },
   {
@@ -350,6 +350,22 @@
     "points": 9,
     "sog": 22,
     "toiPerGame": 15.8
+  },
+  {
+    "id": "nhl:3042017",
+    "name": "Alexander Wennberg",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "San Jose Sharks",
+    "teamAbbr": "SJ",
+    "position": "C",
+    "number": 21,
+    "gp": 20,
+    "goals": 3,
+    "assists": 6,
+    "points": 9,
+    "sog": 38,
+    "toiPerGame": 19.6
   },
   {
     "id": "nhl:3942064",
@@ -584,12 +600,12 @@
     "teamAbbr": "CHI",
     "position": "C",
     "number": 16,
-    "gp": 28,
+    "gp": 29,
     "goals": 5,
     "assists": 9,
     "points": 14,
-    "sog": 47,
-    "toiPerGame": 16.4
+    "sog": 48,
+    "toiPerGame": 16.3
   },
   {
     "id": "nhl:5188582",
@@ -728,12 +744,12 @@
     "teamAbbr": "CHI",
     "position": "D",
     "number": 55,
-    "gp": 29,
+    "gp": 30,
     "goals": 1,
     "assists": 2,
     "points": 3,
-    "sog": 34,
-    "toiPerGame": 19.8
+    "sog": 35,
+    "toiPerGame": 19.9
   },
   {
     "id": "nhl:4024123",
@@ -752,22 +768,6 @@
     "toiPerGame": 20.8
   },
   {
-    "id": "nhl:5188613",
-    "name": "Aydar Suniev",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Calgary Flames",
-    "teamAbbr": "CGY",
-    "position": "LW",
-    "number": 61,
-    "gp": 26,
-    "goals": 4,
-    "assists": 4,
-    "points": 8,
-    "sog": 43,
-    "toiPerGame": 12.6
-  },
-  {
     "id": "nhl:3069411",
     "name": "Barclay Goodrow",
     "conference": "West",
@@ -776,12 +776,12 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 23,
-    "gp": 30,
+    "gp": 31,
     "goals": 0,
     "assists": 2,
     "points": 2,
-    "sog": 19,
-    "toiPerGame": 11.6
+    "sog": 20,
+    "toiPerGame": 11.5
   },
   {
     "id": "nhl:4352699",
@@ -808,7 +808,7 @@
     "teamAbbr": "BUF",
     "position": "LW",
     "number": 29,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
     "assists": 2,
     "points": 4,
@@ -824,11 +824,11 @@
     "teamAbbr": "ANA",
     "position": "RW",
     "number": 45,
-    "gp": 25,
-    "goals": 14,
+    "gp": 26,
+    "goals": 15,
     "assists": 17,
-    "points": 31,
-    "sog": 59,
+    "points": 32,
+    "sog": 63,
     "toiPerGame": 20.4
   },
   {
@@ -856,12 +856,12 @@
     "teamAbbr": "SEA",
     "position": "C",
     "number": 59,
-    "gp": 24,
+    "gp": 25,
     "goals": 2,
     "assists": 6,
     "points": 8,
     "sog": 20,
-    "toiPerGame": 12.3
+    "toiPerGame": 12.4
   },
   {
     "id": "nhl:2563026",
@@ -904,11 +904,11 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 14,
-    "gp": 28,
+    "gp": 29,
     "goals": 9,
-    "assists": 14,
-    "points": 23,
-    "sog": 81,
+    "assists": 15,
+    "points": 24,
+    "sog": 82,
     "toiPerGame": 20.8
   },
   {
@@ -956,7 +956,7 @@
     "goals": 0,
     "assists": 2,
     "points": 2,
-    "sog": 40,
+    "sog": 41,
     "toiPerGame": 18.1
   },
   {
@@ -1016,7 +1016,7 @@
     "teamAbbr": "STL",
     "position": "D",
     "number": 25,
-    "gp": 25,
+    "gp": 26,
     "goals": 1,
     "assists": 3,
     "points": 4,
@@ -1064,11 +1064,11 @@
     "teamAbbr": "SEA",
     "position": "D",
     "number": 62,
-    "gp": 25,
-    "goals": 5,
-    "assists": 14,
-    "points": 19,
-    "sog": 47,
+    "gp": 26,
+    "goals": 6,
+    "assists": 15,
+    "points": 21,
+    "sog": 49,
     "toiPerGame": 24.4
   },
   {
@@ -1128,11 +1128,11 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 10,
-    "gp": 28,
+    "gp": 29,
     "goals": 7,
     "assists": 13,
     "points": 20,
-    "sog": 40,
+    "sog": 43,
     "toiPerGame": 16.4
   },
   {
@@ -1240,11 +1240,11 @@
     "teamAbbr": "VAN",
     "position": "RW",
     "number": 6,
-    "gp": 30,
+    "gp": 31,
     "goals": 8,
-    "assists": 21,
-    "points": 29,
-    "sog": 52,
+    "assists": 22,
+    "points": 30,
+    "sog": 55,
     "toiPerGame": 19.8
   },
   {
@@ -1288,11 +1288,11 @@
     "teamAbbr": "STL",
     "position": "D",
     "number": 17,
-    "gp": 28,
+    "gp": 29,
     "goals": 0,
     "assists": 6,
     "points": 6,
-    "sog": 24,
+    "sog": 27,
     "toiPerGame": 20.6
   },
   {
@@ -1320,7 +1320,7 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 53,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
     "assists": 4,
     "points": 6,
@@ -1352,12 +1352,12 @@
     "teamAbbr": "SEA",
     "position": "C",
     "number": 9,
-    "gp": 26,
-    "goals": 2,
-    "assists": 12,
-    "points": 14,
-    "sog": 21,
-    "toiPerGame": 18
+    "gp": 27,
+    "goals": 3,
+    "assists": 13,
+    "points": 16,
+    "sog": 23,
+    "toiPerGame": 18.1
   },
   {
     "id": "nhl:4588175",
@@ -1468,7 +1468,7 @@
     "goals": 3,
     "assists": 5,
     "points": 8,
-    "sog": 34,
+    "sog": 35,
     "toiPerGame": 12.2
   },
   {
@@ -1544,11 +1544,11 @@
     "teamAbbr": "CHI",
     "position": "RW",
     "number": 22,
-    "gp": 29,
+    "gp": 30,
     "goals": 3,
     "assists": 4,
     "points": 7,
-    "sog": 30,
+    "sog": 32,
     "toiPerGame": 14.2
   },
   {
@@ -1560,11 +1560,11 @@
     "teamAbbr": "SJ",
     "position": "RW",
     "number": 51,
-    "gp": 29,
+    "gp": 30,
     "goals": 3,
     "assists": 5,
     "points": 8,
-    "sog": 32,
+    "sog": 33,
     "toiPerGame": 15.8
   },
   {
@@ -1580,7 +1580,7 @@
     "goals": 6,
     "assists": 2,
     "points": 8,
-    "sog": 44,
+    "sog": 43,
     "toiPerGame": 14
   },
   {
@@ -1592,11 +1592,11 @@
     "teamAbbr": "STL",
     "position": "D",
     "number": 55,
-    "gp": 26,
+    "gp": 27,
     "goals": 1,
     "assists": 6,
     "points": 7,
-    "sog": 35,
+    "sog": 37,
     "toiPerGame": 20.7
   },
   {
@@ -1672,12 +1672,12 @@
     "teamAbbr": "STL",
     "position": "LW",
     "number": 77,
-    "gp": 25,
+    "gp": 26,
     "goals": 3,
     "assists": 8,
     "points": 11,
-    "sog": 34,
-    "toiPerGame": 15.2
+    "sog": 35,
+    "toiPerGame": 15.1
   },
   {
     "id": "nhl:2562618",
@@ -1736,11 +1736,11 @@
     "teamAbbr": "ANA",
     "position": "LW",
     "number": 61,
-    "gp": 28,
-    "goals": 24,
-    "assists": 9,
-    "points": 33,
-    "sog": 117,
+    "gp": 29,
+    "goals": 25,
+    "assists": 10,
+    "points": 35,
+    "sog": 124,
     "toiPerGame": 18.9
   },
   {
@@ -1816,12 +1816,12 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 25,
-    "gp": 30,
+    "gp": 31,
     "goals": 1,
-    "assists": 2,
-    "points": 3,
-    "sog": 47,
-    "toiPerGame": 21.3
+    "assists": 3,
+    "points": 4,
+    "sog": 50,
+    "toiPerGame": 21.4
   },
   {
     "id": "nhl:3149843",
@@ -1960,12 +1960,12 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 9,
-    "gp": 31,
+    "gp": 32,
     "goals": 3,
     "assists": 15,
     "points": 18,
-    "sog": 33,
-    "toiPerGame": 17.7
+    "sog": 36,
+    "toiPerGame": 17.6
   },
   {
     "id": "nhl:2562605",
@@ -2024,12 +2024,12 @@
     "teamAbbr": "ANA",
     "position": "D",
     "number": 14,
-    "gp": 21,
-    "goals": 0,
+    "gp": 22,
+    "goals": 1,
     "assists": 6,
-    "points": 6,
-    "sog": 23,
-    "toiPerGame": 18
+    "points": 7,
+    "sog": 24,
+    "toiPerGame": 18.2
   },
   {
     "id": "nhl:4712146",
@@ -2040,12 +2040,12 @@
     "teamAbbr": "VAN",
     "position": "LW",
     "number": 18,
-    "gp": 30,
+    "gp": 31,
     "goals": 3,
     "assists": 3,
     "points": 6,
-    "sog": 39,
-    "toiPerGame": 15.3
+    "sog": 40,
+    "toiPerGame": 15.4
   },
   {
     "id": "nhl:4063606",
@@ -2120,12 +2120,12 @@
     "teamAbbr": "STL",
     "position": "LW",
     "number": 81,
-    "gp": 28,
+    "gp": 29,
     "goals": 9,
     "assists": 13,
     "points": 22,
-    "sog": 66,
-    "toiPerGame": 17.6
+    "sog": 71,
+    "toiPerGame": 17.5
   },
   {
     "id": "nhl:4233878",
@@ -2216,12 +2216,12 @@
     "teamAbbr": "VAN",
     "position": "C",
     "number": 40,
-    "gp": 29,
+    "gp": 30,
     "goals": 3,
     "assists": 1,
     "points": 4,
     "sog": 30,
-    "toiPerGame": 18.1
+    "toiPerGame": 18
   },
   {
     "id": "nhl:4697447",
@@ -2232,12 +2232,12 @@
     "teamAbbr": "NYI",
     "position": "LW",
     "number": 51,
-    "gp": 28,
-    "goals": 3,
+    "gp": 29,
+    "goals": 4,
     "assists": 8,
-    "points": 11,
-    "sog": 35,
-    "toiPerGame": 15.3
+    "points": 12,
+    "sog": 36,
+    "toiPerGame": 15.2
   },
   {
     "id": "nhl:5188599",
@@ -2440,11 +2440,11 @@
     "teamAbbr": "VAN",
     "position": "D",
     "number": 17,
-    "gp": 30,
+    "gp": 31,
     "goals": 2,
-    "assists": 17,
-    "points": 19,
-    "sog": 45,
+    "assists": 18,
+    "points": 20,
+    "sog": 46,
     "toiPerGame": 27.2
   },
   {
@@ -2456,11 +2456,11 @@
     "teamAbbr": "CHI",
     "position": "C",
     "number": 91,
-    "gp": 27,
+    "gp": 28,
     "goals": 12,
     "assists": 5,
     "points": 17,
-    "sog": 52,
+    "sog": 53,
     "toiPerGame": 18.3
   },
   {
@@ -2488,11 +2488,11 @@
     "teamAbbr": "SEA",
     "position": "C",
     "number": 89,
-    "gp": 26,
+    "gp": 27,
     "goals": 8,
-    "assists": 6,
-    "points": 14,
-    "sog": 27,
+    "assists": 7,
+    "points": 15,
+    "sog": 28,
     "toiPerGame": 16.3
   },
   {
@@ -2616,12 +2616,12 @@
     "teamAbbr": "CHI",
     "position": "D",
     "number": 28,
-    "gp": 29,
+    "gp": 30,
     "goals": 0,
     "assists": 1,
     "points": 1,
     "sog": 20,
-    "toiPerGame": 20
+    "toiPerGame": 19.9
   },
   {
     "id": "nhl:4422415",
@@ -2680,12 +2680,12 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 41,
-    "gp": 31,
+    "gp": 32,
     "goals": 9,
-    "assists": 12,
-    "points": 21,
+    "assists": 13,
+    "points": 22,
     "sog": 49,
-    "toiPerGame": 17
+    "toiPerGame": 16.9
   },
   {
     "id": "nhl:3041995",
@@ -2808,12 +2808,12 @@
     "teamAbbr": "BUF",
     "position": "RW",
     "number": 22,
-    "gp": 28,
+    "gp": 29,
     "goals": 14,
-    "assists": 12,
-    "points": 26,
+    "assists": 14,
+    "points": 28,
     "sog": 84,
-    "toiPerGame": 18.8
+    "toiPerGame": 18.7
   },
   {
     "id": "nhl:3904098",
@@ -2856,12 +2856,12 @@
     "teamAbbr": "ANA",
     "position": "D",
     "number": 2,
-    "gp": 29,
+    "gp": 30,
     "goals": 1,
-    "assists": 28,
-    "points": 29,
+    "assists": 30,
+    "points": 31,
     "sog": 26,
-    "toiPerGame": 26.4
+    "toiPerGame": 26.2
   },
   {
     "id": "nhl:2976839",
@@ -2872,12 +2872,12 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 65,
-    "gp": 27,
+    "gp": 28,
     "goals": 2,
     "assists": 9,
     "points": 11,
     "sog": 42,
-    "toiPerGame": 22
+    "toiPerGame": 21.9
   },
   {
     "id": "nhl:5835",
@@ -2920,11 +2920,11 @@
     "teamAbbr": "VAN",
     "position": "LW",
     "number": 74,
-    "gp": 28,
+    "gp": 29,
     "goals": 9,
-    "assists": 7,
-    "points": 16,
-    "sog": 67,
+    "assists": 8,
+    "points": 17,
+    "sog": 68,
     "toiPerGame": 16.9
   },
   {
@@ -2984,12 +2984,12 @@
     "teamAbbr": "STL",
     "position": "LW",
     "number": 63,
-    "gp": 28,
+    "gp": 29,
     "goals": 6,
     "assists": 16,
     "points": 22,
-    "sog": 45,
-    "toiPerGame": 16.1
+    "sog": 47,
+    "toiPerGame": 16.2
   },
   {
     "id": "nhl:4697386",
@@ -3064,12 +3064,12 @@
     "teamAbbr": "VAN",
     "position": "D",
     "number": 4,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
-    "assists": 6,
-    "points": 8,
+    "assists": 7,
+    "points": 9,
     "sog": 18,
-    "toiPerGame": 17.2
+    "toiPerGame": 17.4
   },
   {
     "id": "nhl:5079",
@@ -3120,6 +3120,22 @@
     "toiPerGame": 19.9
   },
   {
+    "id": "nhl:2593315",
+    "name": "Jason Zucker",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Buffalo Sabres",
+    "teamAbbr": "BUF",
+    "position": "LW",
+    "number": 17,
+    "gp": 20,
+    "goals": 2,
+    "assists": 4,
+    "points": 6,
+    "sog": 27,
+    "toiPerGame": 12.3
+  },
+  {
     "id": "nhl:4565269",
     "name": "Jayden Struble",
     "conference": "West",
@@ -3144,11 +3160,11 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 44,
-    "gp": 25,
+    "gp": 26,
     "goals": 2,
     "assists": 8,
     "points": 10,
-    "sog": 31,
+    "sog": 32,
     "toiPerGame": 15.5
   },
   {
@@ -3160,12 +3176,12 @@
     "teamAbbr": "ANA",
     "position": "LW",
     "number": 39,
-    "gp": 28,
+    "gp": 29,
     "goals": 4,
     "assists": 4,
     "points": 8,
-    "sog": 42,
-    "toiPerGame": 10.7
+    "sog": 43,
+    "toiPerGame": 10.8
   },
   {
     "id": "nhl:3904185",
@@ -3200,22 +3216,6 @@
     "toiPerGame": 11.4
   },
   {
-    "id": "nhl:4268771",
-    "name": "Jesper Bratt",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "LW",
-    "number": 63,
-    "gp": 28,
-    "goals": 4,
-    "assists": 20,
-    "points": 24,
-    "sog": 57,
-    "toiPerGame": 17
-  },
-  {
     "id": "nhl:4352692",
     "name": "Jesperi Kotkaniemi",
     "conference": "East",
@@ -3240,12 +3240,12 @@
     "teamAbbr": "STL",
     "position": "RW",
     "number": 21,
-    "gp": 25,
-    "goals": 14,
-    "assists": 7,
-    "points": 21,
-    "sog": 56,
-    "toiPerGame": 17.9
+    "gp": 26,
+    "goals": 16,
+    "assists": 8,
+    "points": 24,
+    "sog": 61,
+    "toiPerGame": 18
   },
   {
     "id": "nhl:5080176",
@@ -3256,12 +3256,12 @@
     "teamAbbr": "BUF",
     "position": "C",
     "number": 20,
-    "gp": 20,
+    "gp": 21,
     "goals": 6,
-    "assists": 5,
-    "points": 11,
-    "sog": 37,
-    "toiPerGame": 14.9
+    "assists": 6,
+    "points": 12,
+    "sog": 38,
+    "toiPerGame": 15.1
   },
   {
     "id": "nhl:4874929",
@@ -3448,7 +3448,7 @@
     "teamAbbr": "STL",
     "position": "RW",
     "number": 29,
-    "gp": 25,
+    "gp": 26,
     "goals": 5,
     "assists": 7,
     "points": 12,
@@ -3480,11 +3480,11 @@
     "teamAbbr": "VAN",
     "position": "RW",
     "number": 88,
-    "gp": 30,
-    "goals": 7,
-    "assists": 12,
-    "points": 19,
-    "sog": 50,
+    "gp": 31,
+    "goals": 9,
+    "assists": 13,
+    "points": 22,
+    "sog": 52,
     "toiPerGame": 15.5
   },
   {
@@ -3512,11 +3512,11 @@
     "teamAbbr": "SEA",
     "position": "RW",
     "number": 7,
-    "gp": 26,
+    "gp": 27,
     "goals": 10,
-    "assists": 8,
-    "points": 18,
-    "sog": 55,
+    "assists": 9,
+    "points": 19,
+    "sog": 56,
     "toiPerGame": 16.5
   },
   {
@@ -3528,12 +3528,12 @@
     "teamAbbr": "CHI",
     "position": "LW",
     "number": 12,
-    "gp": 21,
+    "gp": 22,
     "goals": 1,
     "assists": 2,
     "points": 3,
     "sog": 23,
-    "toiPerGame": 12.8
+    "toiPerGame": 12.7
   },
   {
     "id": "nhl:4062251",
@@ -3608,7 +3608,7 @@
     "teamAbbr": "BUF",
     "position": "RW",
     "number": 91,
-    "gp": 28,
+    "gp": 29,
     "goals": 5,
     "assists": 5,
     "points": 10,
@@ -3624,12 +3624,12 @@
     "teamAbbr": "ANA",
     "position": "RW",
     "number": 28,
-    "gp": 27,
-    "goals": 5,
+    "gp": 28,
+    "goals": 6,
     "assists": 7,
-    "points": 12,
-    "sog": 33,
-    "toiPerGame": 14.6
+    "points": 13,
+    "sog": 34,
+    "toiPerGame": 14.5
   },
   {
     "id": "nhl:4915349",
@@ -3656,7 +3656,7 @@
     "teamAbbr": "STL",
     "position": "D",
     "number": 72,
-    "gp": 25,
+    "gp": 26,
     "goals": 4,
     "assists": 11,
     "points": 15,
@@ -3736,12 +3736,12 @@
     "teamAbbr": "SEA",
     "position": "RW",
     "number": 84,
-    "gp": 26,
+    "gp": 27,
     "goals": 6,
     "assists": 12,
     "points": 18,
     "sog": 32,
-    "toiPerGame": 14.8
+    "toiPerGame": 15
   },
   {
     "id": "nhl:4565264",
@@ -3864,11 +3864,11 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 44,
-    "gp": 23,
+    "gp": 24,
     "goals": 2,
     "assists": 6,
     "points": 8,
-    "sog": 40,
+    "sog": 41,
     "toiPerGame": 15.7
   },
   {
@@ -4008,10 +4008,10 @@
     "teamAbbr": "ANA",
     "position": "C",
     "number": 91,
-    "gp": 24,
+    "gp": 25,
     "goals": 7,
-    "assists": 22,
-    "points": 29,
+    "assists": 23,
+    "points": 30,
     "sog": 41,
     "toiPerGame": 19.8
   },
@@ -4040,12 +4040,12 @@
     "teamAbbr": "VAN",
     "position": "LW",
     "number": 92,
-    "gp": 29,
-    "goals": 7,
-    "assists": 5,
-    "points": 12,
-    "sog": 50,
-    "toiPerGame": 14.4
+    "gp": 30,
+    "goals": 8,
+    "assists": 6,
+    "points": 14,
+    "sog": 54,
+    "toiPerGame": 14.5
   },
   {
     "id": "nhl:4587713",
@@ -4056,12 +4056,12 @@
     "teamAbbr": "VAN",
     "position": "C",
     "number": 94,
-    "gp": 30,
+    "gp": 31,
     "goals": 6,
     "assists": 6,
     "points": 12,
-    "sog": 54,
-    "toiPerGame": 14.6
+    "sog": 56,
+    "toiPerGame": 14.5
   },
   {
     "id": "nhl:5080143",
@@ -4104,12 +4104,12 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 8,
-    "gp": 26,
+    "gp": 27,
     "goals": 1,
-    "assists": 5,
-    "points": 6,
-    "sog": 20,
-    "toiPerGame": 20.9
+    "assists": 6,
+    "points": 7,
+    "sog": 21,
+    "toiPerGame": 20.6
   },
   {
     "id": "nhl:4697681",
@@ -4120,11 +4120,11 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 46,
-    "gp": 22,
+    "gp": 23,
     "goals": 0,
-    "assists": 1,
-    "points": 1,
-    "sog": 17,
+    "assists": 2,
+    "points": 2,
+    "sog": 19,
     "toiPerGame": 12.4
   },
   {
@@ -4200,12 +4200,12 @@
     "teamAbbr": "SEA",
     "position": "RW",
     "number": 11,
-    "gp": 25,
+    "gp": 26,
     "goals": 7,
     "assists": 10,
     "points": 17,
     "sog": 44,
-    "toiPerGame": 15.8
+    "toiPerGame": 16
   },
   {
     "id": "nhl:5206628",
@@ -4216,11 +4216,11 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 71,
-    "gp": 29,
-    "goals": 14,
+    "gp": 30,
+    "goals": 15,
     "assists": 24,
-    "points": 38,
-    "sog": 116,
+    "points": 39,
+    "sog": 119,
     "toiPerGame": 22.6
   },
   {
@@ -4264,12 +4264,12 @@
     "teamAbbr": "VAN",
     "position": "C",
     "number": 23,
-    "gp": 28,
-    "goals": 6,
+    "gp": 29,
+    "goals": 7,
     "assists": 5,
-    "points": 11,
-    "sog": 49,
-    "toiPerGame": 16.1
+    "points": 12,
+    "sog": 52,
+    "toiPerGame": 16.2
   },
   {
     "id": "nhl:3114995",
@@ -4440,12 +4440,12 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 27,
-    "gp": 31,
-    "goals": 7,
+    "gp": 32,
+    "goals": 9,
     "assists": 8,
-    "points": 15,
-    "sog": 56,
-    "toiPerGame": 16.3
+    "points": 17,
+    "sog": 60,
+    "toiPerGame": 16.2
   },
   {
     "id": "nhl:4874718",
@@ -4456,11 +4456,11 @@
     "teamAbbr": "STL",
     "position": "C",
     "number": 83,
-    "gp": 28,
+    "gp": 29,
     "goals": 9,
     "assists": 6,
     "points": 15,
-    "sog": 63,
+    "sog": 65,
     "toiPerGame": 15.8
   },
   {
@@ -4494,6 +4494,22 @@
     "points": 6,
     "sog": 36,
     "toiPerGame": 15.3
+  },
+  {
+    "id": "nhl:4587580",
+    "name": "Matias Maccelli",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New York Islanders",
+    "teamAbbr": "NYI",
+    "position": "LW",
+    "number": 63,
+    "gp": 20,
+    "goals": 3,
+    "assists": 11,
+    "points": 14,
+    "sog": 32,
+    "toiPerGame": 15
   },
   {
     "id": "nhl:4565233",
@@ -4600,12 +4616,12 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 48,
-    "gp": 28,
+    "gp": 29,
     "goals": 9,
     "assists": 17,
     "points": 26,
-    "sog": 91,
-    "toiPerGame": 26.7
+    "sog": 97,
+    "toiPerGame": 26.8
   },
   {
     "id": "nhl:4024854",
@@ -4632,12 +4648,12 @@
     "teamAbbr": "SEA",
     "position": "RW",
     "number": 71,
-    "gp": 26,
-    "goals": 2,
-    "assists": 6,
-    "points": 8,
-    "sog": 36,
-    "toiPerGame": 13.5
+    "gp": 27,
+    "goals": 3,
+    "assists": 7,
+    "points": 10,
+    "sog": 37,
+    "toiPerGame": 13.6
   },
   {
     "id": "nhl:2558631",
@@ -4652,7 +4668,7 @@
     "goals": 3,
     "assists": 11,
     "points": 14,
-    "sog": 38,
+    "sog": 39,
     "toiPerGame": 20.7
   },
   {
@@ -4680,12 +4696,12 @@
     "teamAbbr": "SEA",
     "position": "C",
     "number": 10,
-    "gp": 26,
+    "gp": 27,
     "goals": 7,
     "assists": 11,
     "points": 18,
-    "sog": 50,
-    "toiPerGame": 18.4
+    "sog": 53,
+    "toiPerGame": 18.5
   },
   {
     "id": "nhl:5216897",
@@ -4792,12 +4808,12 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 7,
-    "gp": 30,
+    "gp": 31,
     "goals": 0,
-    "assists": 5,
-    "points": 5,
-    "sog": 41,
-    "toiPerGame": 18.9
+    "assists": 6,
+    "points": 6,
+    "sog": 43,
+    "toiPerGame": 19
   },
   {
     "id": "nhl:3042048",
@@ -4824,11 +4840,11 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 77,
-    "gp": 31,
+    "gp": 32,
     "goals": 6,
     "assists": 10,
     "points": 16,
-    "sog": 47,
+    "sog": 48,
     "toiPerGame": 15
   },
   {
@@ -4888,11 +4904,11 @@
     "teamAbbr": "ANA",
     "position": "C",
     "number": 64,
-    "gp": 28,
-    "goals": 8,
-    "assists": 25,
-    "points": 33,
-    "sog": 57,
+    "gp": 29,
+    "goals": 9,
+    "assists": 26,
+    "points": 35,
+    "sog": 58,
     "toiPerGame": 20.9
   },
   {
@@ -5020,7 +5036,7 @@
     "goals": 1,
     "assists": 15,
     "points": 16,
-    "sog": 51,
+    "sog": 52,
     "toiPerGame": 25.8
   },
   {
@@ -5208,7 +5224,7 @@
     "teamAbbr": "ANA",
     "position": "C",
     "number": 13,
-    "gp": 27,
+    "gp": 28,
     "goals": 5,
     "assists": 2,
     "points": 7,
@@ -5432,12 +5448,12 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 8,
-    "gp": 27,
+    "gp": 28,
     "goals": 3,
-    "assists": 5,
-    "points": 8,
-    "sog": 38,
-    "toiPerGame": 17.8
+    "assists": 6,
+    "points": 9,
+    "sog": 39,
+    "toiPerGame": 17.7
   },
   {
     "id": "nhl:3042095",
@@ -5512,12 +5528,12 @@
     "teamAbbr": "CHI",
     "position": "C",
     "number": 11,
-    "gp": 28,
+    "gp": 29,
     "goals": 3,
     "assists": 5,
     "points": 8,
-    "sog": 39,
-    "toiPerGame": 12.6
+    "sog": 40,
+    "toiPerGame": 12.7
   },
   {
     "id": "nhl:2590389",
@@ -5528,12 +5544,12 @@
     "teamAbbr": "NYI",
     "position": "LW",
     "number": 81,
-    "gp": 28,
+    "gp": 29,
     "goals": 4,
     "assists": 3,
     "points": 7,
-    "sog": 30,
-    "toiPerGame": 13.3
+    "sog": 31,
+    "toiPerGame": 13.4
   },
   {
     "id": "nhl:5206840",
@@ -5560,12 +5576,12 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 25,
-    "gp": 28,
-    "goals": 3,
-    "assists": 15,
-    "points": 18,
-    "sog": 31,
-    "toiPerGame": 25
+    "gp": 29,
+    "goals": 4,
+    "assists": 17,
+    "points": 21,
+    "sog": 33,
+    "toiPerGame": 24.9
   },
   {
     "id": "nhl:4392072",
@@ -5624,11 +5640,11 @@
     "teamAbbr": "VAN",
     "position": "LW",
     "number": 47,
-    "gp": 29,
+    "gp": 30,
     "goals": 5,
     "assists": 5,
     "points": 10,
-    "sog": 21,
+    "sog": 24,
     "toiPerGame": 14.1
   },
   {
@@ -5672,12 +5688,12 @@
     "teamAbbr": "ANA",
     "position": "D",
     "number": 98,
-    "gp": 25,
+    "gp": 26,
     "goals": 3,
     "assists": 8,
     "points": 11,
-    "sog": 27,
-    "toiPerGame": 18.5
+    "sog": 30,
+    "toiPerGame": 18.6
   },
   {
     "id": "nhl:3899949",
@@ -5704,11 +5720,11 @@
     "teamAbbr": "BUF",
     "position": "C",
     "number": 19,
-    "gp": 28,
+    "gp": 29,
     "goals": 1,
     "assists": 12,
     "points": 13,
-    "sog": 19,
+    "sog": 20,
     "toiPerGame": 14.8
   },
   {
@@ -5720,11 +5736,11 @@
     "teamAbbr": "STL",
     "position": "D",
     "number": 6,
-    "gp": 28,
+    "gp": 29,
     "goals": 8,
-    "assists": 12,
-    "points": 20,
-    "sog": 58,
+    "assists": 13,
+    "points": 21,
+    "sog": 59,
     "toiPerGame": 25
   },
   {
@@ -5768,11 +5784,11 @@
     "teamAbbr": "STL",
     "position": "C",
     "number": 22,
-    "gp": 28,
-    "goals": 5,
+    "gp": 29,
+    "goals": 6,
     "assists": 5,
-    "points": 10,
-    "sog": 33,
+    "points": 11,
+    "sog": 35,
     "toiPerGame": 13.8
   },
   {
@@ -5896,11 +5912,11 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 26,
-    "gp": 25,
-    "goals": 6,
+    "gp": 26,
+    "goals": 7,
     "assists": 14,
-    "points": 20,
-    "sog": 62,
+    "points": 21,
+    "sog": 63,
     "toiPerGame": 24.7
   },
   {
@@ -5960,11 +5976,11 @@
     "teamAbbr": "STL",
     "position": "C",
     "number": 18,
-    "gp": 28,
+    "gp": 29,
     "goals": 6,
-    "assists": 22,
-    "points": 28,
-    "sog": 37,
+    "assists": 24,
+    "points": 30,
+    "sog": 40,
     "toiPerGame": 20.3
   },
   {
@@ -6008,11 +6024,11 @@
     "teamAbbr": "CHI",
     "position": "RW",
     "number": 80,
-    "gp": 29,
+    "gp": 30,
     "goals": 15,
     "assists": 7,
     "points": 22,
-    "sog": 48,
+    "sog": 50,
     "toiPerGame": 18.2
   },
   {
@@ -6056,12 +6072,12 @@
     "teamAbbr": "CHI",
     "position": "C",
     "number": 8,
-    "gp": 29,
+    "gp": 30,
     "goals": 4,
     "assists": 5,
     "points": 9,
     "sog": 33,
-    "toiPerGame": 12.7
+    "toiPerGame": 12.8
   },
   {
     "id": "nhl:5080227",
@@ -6136,12 +6152,12 @@
     "teamAbbr": "BUF",
     "position": "C",
     "number": 71,
-    "gp": 24,
+    "gp": 25,
     "goals": 2,
     "assists": 5,
     "points": 7,
     "sog": 24,
-    "toiPerGame": 14.8
+    "toiPerGame": 14.7
   },
   {
     "id": "nhl:5208",
@@ -6200,12 +6216,12 @@
     "teamAbbr": "SEA",
     "position": "C",
     "number": 26,
-    "gp": 26,
+    "gp": 27,
     "goals": 4,
     "assists": 4,
     "points": 8,
-    "sog": 36,
-    "toiPerGame": 13.4
+    "sog": 38,
+    "toiPerGame": 13.5
   },
   {
     "id": "nhl:4874864",
@@ -6216,11 +6232,11 @@
     "teamAbbr": "SEA",
     "position": "D",
     "number": 41,
-    "gp": 26,
+    "gp": 27,
     "goals": 5,
     "assists": 4,
     "points": 9,
-    "sog": 20,
+    "sog": 21,
     "toiPerGame": 22.4
   },
   {
@@ -6248,11 +6264,11 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 6,
-    "gp": 27,
+    "gp": 28,
     "goals": 1,
-    "assists": 3,
-    "points": 4,
-    "sog": 23,
+    "assists": 4,
+    "points": 5,
+    "sog": 26,
     "toiPerGame": 18.8
   },
   {
@@ -6296,12 +6312,12 @@
     "teamAbbr": "CHI",
     "position": "D",
     "number": 6,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
     "assists": 17,
     "points": 19,
-    "sog": 42,
-    "toiPerGame": 19.2
+    "sog": 45,
+    "toiPerGame": 19.4
   },
   {
     "id": "nhl:4024998",
@@ -6568,12 +6584,12 @@
     "teamAbbr": "NYI",
     "position": "RW",
     "number": 92,
-    "gp": 28,
+    "gp": 29,
     "goals": 11,
     "assists": 11,
     "points": 22,
-    "sog": 46,
-    "toiPerGame": 18.1
+    "sog": 47,
+    "toiPerGame": 18
   },
   {
     "id": "nhl:4915344",
@@ -6648,11 +6664,11 @@
     "teamAbbr": "BUF",
     "position": "C",
     "number": 72,
-    "gp": 28,
+    "gp": 29,
     "goals": 17,
     "assists": 15,
     "points": 32,
-    "sog": 102,
+    "sog": 103,
     "toiPerGame": 19.8
   },
   {
@@ -6696,12 +6712,12 @@
     "teamAbbr": "CHI",
     "position": "C",
     "number": 86,
-    "gp": 25,
+    "gp": 26,
     "goals": 4,
     "assists": 8,
     "points": 12,
     "sog": 20,
-    "toiPerGame": 15
+    "toiPerGame": 14.9
   },
   {
     "id": "nhl:3900219",
@@ -6760,11 +6776,11 @@
     "teamAbbr": "ANA",
     "position": "C",
     "number": 42,
-    "gp": 29,
+    "gp": 30,
     "goals": 4,
     "assists": 5,
     "points": 9,
-    "sog": 26,
+    "sog": 27,
     "toiPerGame": 14.9
   },
   {
@@ -6808,12 +6824,12 @@
     "teamAbbr": "VAN",
     "position": "D",
     "number": 5,
-    "gp": 26,
+    "gp": 27,
     "goals": 0,
     "assists": 4,
     "points": 4,
-    "sog": 22,
-    "toiPerGame": 19.9
+    "sog": 24,
+    "toiPerGame": 20
   },
   {
     "id": "nhl:2970615",
@@ -6844,7 +6860,7 @@
     "goals": 11,
     "assists": 13,
     "points": 24,
-    "sog": 75,
+    "sog": 74,
     "toiPerGame": 15.8
   },
   {
@@ -6856,12 +6872,12 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 77,
-    "gp": 28,
+    "gp": 29,
     "goals": 3,
     "assists": 6,
     "points": 9,
-    "sog": 38,
-    "toiPerGame": 18.1
+    "sog": 40,
+    "toiPerGame": 18.2
   },
   {
     "id": "nhl:3900169",
@@ -6952,12 +6968,12 @@
     "teamAbbr": "ANA",
     "position": "D",
     "number": 67,
-    "gp": 29,
+    "gp": 30,
     "goals": 5,
-    "assists": 13,
-    "points": 18,
+    "assists": 15,
+    "points": 20,
     "sog": 44,
-    "toiPerGame": 20.6
+    "toiPerGame": 20.5
   },
   {
     "id": "nhl:3096102",
@@ -6984,12 +7000,12 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 10,
-    "gp": 23,
+    "gp": 24,
     "goals": 0,
     "assists": 3,
     "points": 3,
     "sog": 22,
-    "toiPerGame": 13.2
+    "toiPerGame": 13
   },
   {
     "id": "nhl:4587566",
@@ -7020,7 +7036,7 @@
     "goals": 8,
     "assists": 8,
     "points": 16,
-    "sog": 55,
+    "sog": 56,
     "toiPerGame": 17.2
   },
   {
@@ -7032,12 +7048,12 @@
     "teamAbbr": "CHI",
     "position": "LW",
     "number": 59,
-    "gp": 25,
+    "gp": 26,
     "goals": 6,
     "assists": 8,
     "points": 14,
-    "sog": 35,
-    "toiPerGame": 16.9
+    "sog": 37,
+    "toiPerGame": 17.1
   },
   {
     "id": "nhl:4697448",
@@ -7052,7 +7068,7 @@
     "goals": 2,
     "assists": 5,
     "points": 7,
-    "sog": 35,
+    "sog": 34,
     "toiPerGame": 18.1
   },
   {
@@ -7096,11 +7112,11 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 73,
-    "gp": 31,
+    "gp": 32,
     "goals": 7,
     "assists": 10,
     "points": 17,
-    "sog": 60,
+    "sog": 61,
     "toiPerGame": 13
   },
   {
@@ -7160,11 +7176,11 @@
     "teamAbbr": "NYI",
     "position": "RW",
     "number": 38,
-    "gp": 28,
+    "gp": 29,
     "goals": 8,
     "assists": 5,
     "points": 13,
-    "sog": 37,
+    "sog": 38,
     "toiPerGame": 14.7
   },
   {
@@ -7240,12 +7256,12 @@
     "teamAbbr": "SEA",
     "position": "D",
     "number": 29,
-    "gp": 26,
+    "gp": 27,
     "goals": 5,
     "assists": 10,
     "points": 15,
     "sog": 53,
-    "toiPerGame": 22.6
+    "toiPerGame": 22.4
   },
   {
     "id": "nhl:2563036",
@@ -7288,12 +7304,12 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 2,
-    "gp": 31,
+    "gp": 32,
     "goals": 9,
     "assists": 12,
     "points": 21,
-    "sog": 70,
-    "toiPerGame": 18.9
+    "sog": 71,
+    "toiPerGame": 18.8
   },
   {
     "id": "nhl:3042054",
@@ -7416,11 +7432,11 @@
     "teamAbbr": "BUF",
     "position": "LW",
     "number": 6,
-    "gp": 26,
-    "goals": 6,
-    "assists": 18,
-    "points": 24,
-    "sog": 63,
+    "gp": 27,
+    "goals": 8,
+    "assists": 20,
+    "points": 28,
+    "sog": 66,
     "toiPerGame": 20.3
   },
   {
@@ -7438,6 +7454,22 @@
     "points": 4,
     "sog": 25,
     "toiPerGame": 15.4
+  },
+  {
+    "id": "nhl:4419696",
+    "name": "Zach Metsa",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Buffalo Sabres",
+    "teamAbbr": "BUF",
+    "position": "D",
+    "number": 73,
+    "gp": 20,
+    "goals": 0,
+    "assists": 3,
+    "points": 3,
+    "sog": 13,
+    "toiPerGame": 13
   },
   {
     "id": "nhl:3899972",
