@@ -9093,16 +9093,6 @@
     "number": 15
   },
   {
-    "id": "nfl:15718",
-    "name": "Greg Van Roten",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New England Patriots",
-    "teamAbbr": "NE",
-    "position": "G",
-    "number": 70
-  },
-  {
     "id": "nfl:4693346",
     "name": "Grey Zabel",
     "conference": "NFC",
@@ -15105,16 +15095,6 @@
     "number": 28
   },
   {
-    "id": "nfl:4567410",
-    "name": "Kingsley Eguakun",
-    "conference": "NFC",
-    "division": "NFC West",
-    "team": "Arizona Cardinals",
-    "teamAbbr": "ARI",
-    "position": "C",
-    "number": 64
-  },
-  {
     "id": "nfl:4362840",
     "name": "Kingsley Enagbare",
     "conference": "AFC",
@@ -19263,7 +19243,7 @@
     "team": "Arizona Cardinals",
     "teamAbbr": "ARI",
     "position": "WR",
-    "number": 39
+    "number": 23
   },
   {
     "id": "nfl:4249836",
@@ -19333,7 +19313,8 @@
     "team": "Chicago Bears",
     "teamAbbr": "CHI",
     "position": "TE",
-    "number": 80
+    "number": 80,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4360378",
@@ -19804,16 +19785,6 @@
     "teamAbbr": "NE",
     "position": "RB",
     "number": 38
-  },
-  {
-    "id": "nfl:4428343",
-    "name": "Ricky Barber",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Washington Commanders",
-    "teamAbbr": "WSH",
-    "position": "DT",
-    "number": 50
   },
   {
     "id": "nfl:4428209",
@@ -22026,16 +21997,6 @@
     "number": 93
   },
   {
-    "id": "nfl:4045701",
-    "name": "Timmy Horne",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Tennessee Titans",
-    "teamAbbr": "TEN",
-    "position": "DT",
-    "number": 94
-  },
-  {
     "id": "nfl:4696700",
     "name": "Tip Reiman",
     "conference": "NFC",
@@ -22544,16 +22505,6 @@
     "teamAbbr": "CAR",
     "position": "RB",
     "number": 23
-  },
-  {
-    "id": "nfl:4427140",
-    "name": "Trevor Keegan",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Tampa Bay Buccaneers",
-    "teamAbbr": "TB",
-    "position": "G",
-    "number": 64
   },
   {
     "id": "nfl:4360310",
