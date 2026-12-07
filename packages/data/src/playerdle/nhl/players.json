@@ -20,16 +20,6 @@
     "number": 5
   },
   {
-    "id": "nhl:4874912",
-    "name": "Aatu Raty",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Toronto Maple Leafs",
-    "teamAbbr": "TOR",
-    "position": "C",
-    "number": 26
-  },
-  {
     "id": "nhl:4894056",
     "name": "Adam Beckman",
     "conference": "West",
@@ -88,16 +78,6 @@
     "teamAbbr": "SJ",
     "position": "RW",
     "number": 81
-  },
-  {
-    "id": "nhl:5216884",
-    "name": "Adam Jiricek",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "D",
-    "number": 36
   },
   {
     "id": "nhl:5073306",
@@ -420,16 +400,6 @@
     "number": 17
   },
   {
-    "id": "nhl:4697388",
-    "name": "Alexander Holtz",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Vegas Golden Knights",
-    "teamAbbr": "VGK",
-    "position": "RW",
-    "number": 10
-  },
-  {
     "id": "nhl:3069394",
     "name": "Alexander Kerfoot",
     "conference": "West",
@@ -572,12 +542,13 @@
   {
     "id": "nhl:3114997",
     "name": "Andreas Englund",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Detroit Red Wings",
-    "teamAbbr": "DET",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Calgary Flames",
+    "teamAbbr": "CGY",
     "position": "D",
-    "number": 24
+    "number": 24,
+    "numberBackfilled": true
   },
   {
     "id": "nhl:4352683",
@@ -1090,6 +1061,16 @@
     "number": 42
   },
   {
+    "id": "nhl:5291951",
+    "name": "Braeden Cootes",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Vancouver Canucks",
+    "teamAbbr": "VAN",
+    "position": "C",
+    "number": 86
+  },
+  {
     "id": "nhl:4996097",
     "name": "Brandon Bussi",
     "conference": "East",
@@ -1370,6 +1351,16 @@
     "number": 82
   },
   {
+    "id": "nhl:4220707",
+    "name": "Calle Rosen",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "St. Louis Blues",
+    "teamAbbr": "STL",
+    "position": "D",
+    "number": 43
+  },
+  {
     "id": "nhl:5149210",
     "name": "Calum Ritchie",
     "conference": "East",
@@ -1620,16 +1611,6 @@
     "number": 28
   },
   {
-    "id": "nhl:5104602",
-    "name": "Clay Stevenson",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Washington Capitals",
-    "teamAbbr": "WSH",
-    "position": "G",
-    "number": 33
-  },
-  {
     "id": "nhl:4024857",
     "name": "Clayton Keller",
     "conference": "West",
@@ -1870,6 +1851,16 @@
     "number": 37
   },
   {
+    "id": "nhl:4319927",
+    "name": "Connor Mackey",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Chicago Blackhawks",
+    "teamAbbr": "CHI",
+    "position": "D",
+    "number": 15
+  },
+  {
     "id": "nhl:3895074",
     "name": "Connor McDavid",
     "conference": "West",
@@ -2008,16 +1999,6 @@
     "teamAbbr": "TOR",
     "position": "D",
     "number": 36
-  },
-  {
-    "id": "nhl:5149178",
-    "name": "Dalibor Dvorsky",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "RW",
-    "number": 15
   },
   {
     "id": "nhl:3068087",
@@ -2438,16 +2419,6 @@
     "teamAbbr": "WPG",
     "position": "D",
     "number": 2
-  },
-  {
-    "id": "nhl:5188491",
-    "name": "Dylan Duke",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Tampa Bay Lightning",
-    "teamAbbr": "TB",
-    "position": "LW",
-    "number": 53
   },
   {
     "id": "nhl:4697705",
@@ -3198,6 +3169,16 @@
     "teamAbbr": "MTL",
     "position": "RW",
     "number": 93
+  },
+  {
+    "id": "nhl:5103714",
+    "name": "Ivan Ivan",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
+    "position": "C",
+    "number": 49
   },
   {
     "id": "nhl:5080168",
@@ -5440,16 +5421,6 @@
     "number": 25
   },
   {
-    "id": "nhl:3042085",
-    "name": "Mattias Janmark",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Edmonton Oilers",
-    "teamAbbr": "EDM",
-    "position": "C",
-    "number": 13
-  },
-  {
     "id": "nhl:4378656",
     "name": "Mattias Samuelsson",
     "conference": "East",
@@ -6830,16 +6801,6 @@
     "number": 2
   },
   {
-    "id": "nhl:5080206",
-    "name": "Ryan Chesley",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Washington Capitals",
-    "teamAbbr": "WSH",
-    "position": "D",
-    "number": 22
-  },
-  {
     "id": "nhl:3115033",
     "name": "Ryan Donato",
     "conference": "West",
@@ -7720,16 +7681,6 @@
     "number": 48
   },
   {
-    "id": "nhl:5302596",
-    "name": "Tomas Lavoie",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Utah Mammoth",
-    "teamAbbr": "UTA",
-    "position": "D",
-    "number": 75
-  },
-  {
     "id": "nhl:3942061",
     "name": "Tommy Novak",
     "conference": "East",
@@ -7828,6 +7779,16 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 46
+  },
+  {
+    "id": "nhl:5173620",
+    "name": "Tristan Allard",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "LW",
+    "number": 13
   },
   {
     "id": "nhl:3042020",
