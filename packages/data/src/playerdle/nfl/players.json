@@ -1450,6 +1450,16 @@
     "number": 14
   },
   {
+    "id": "nfl:4368343",
+    "name": "Austin Reed",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Baltimore Ravens",
+    "teamAbbr": "BAL",
+    "position": "QB",
+    "number": 16
+  },
+  {
     "id": "nfl:4038544",
     "name": "Austin Schlottmann",
     "conference": "AFC",
@@ -4384,11 +4394,12 @@
     "id": "nfl:4257580",
     "name": "Christian Braswell",
     "conference": "NFC",
-    "division": "NFC East",
-    "team": "Philadelphia Eagles",
-    "teamAbbr": "PHI",
+    "division": "NFC South",
+    "team": "New Orleans Saints",
+    "teamAbbr": "NO",
     "position": "CB",
-    "number": 21
+    "number": 21,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4361985",
@@ -6824,12 +6835,13 @@
   {
     "id": "nfl:4040761",
     "name": "Devin Singletary",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "New York Giants",
-    "teamAbbr": "NYG",
+    "conference": "AFC",
+    "division": "AFC West",
+    "team": "Kansas City Chiefs",
+    "teamAbbr": "KC",
     "position": "RB",
-    "number": 26
+    "number": 26,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4035434",
@@ -7662,16 +7674,6 @@
     "number": 99
   },
   {
-    "id": "nfl:4696488",
-    "name": "Easton Kilty",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "New Orleans Saints",
-    "teamAbbr": "NO",
-    "position": "OT",
-    "number": 73
-  },
-  {
     "id": "nfl:5085888",
     "name": "Easton Mascarenas-Arnold",
     "conference": "AFC",
@@ -7902,6 +7904,16 @@
     "number": 37
   },
   {
+    "id": "nfl:4362066",
+    "name": "Elijah Klein",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Dallas Cowboys",
+    "teamAbbr": "DAL",
+    "position": "G",
+    "number": 75
+  },
+  {
     "id": "nfl:4243328",
     "name": "Elijah Molden",
     "conference": "AFC",
@@ -7980,16 +7992,6 @@
     "teamAbbr": "MIN",
     "position": "DE",
     "number": 99
-  },
-  {
-    "id": "nfl:4240826",
-    "name": "Elliott Brown",
-    "conference": "NFC",
-    "division": "NFC West",
-    "team": "Arizona Cardinals",
-    "teamAbbr": "ARI",
-    "position": "LB",
-    "number": 41
   },
   {
     "id": "nfl:4688366",
@@ -11674,16 +11676,6 @@
     "number": 34
   },
   {
-    "id": "nfl:4685279",
-    "name": "Jaydon Blue",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Philadelphia Eagles",
-    "teamAbbr": "PHI",
-    "position": "RB",
-    "number": 30
-  },
-  {
     "id": "nfl:4566154",
     "name": "Jaylahn Tuimoloau",
     "conference": "AFC",
@@ -12272,16 +12264,6 @@
     "teamAbbr": "LV",
     "position": "DT",
     "number": 92
-  },
-  {
-    "id": "nfl:4566165",
-    "name": "JJ Roberts",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Tampa Bay Buccaneers",
-    "teamAbbr": "TB",
-    "position": "S",
-    "number": 36
   },
   {
     "id": "nfl:3126368",
@@ -14634,6 +14616,16 @@
     "number": 30
   },
   {
+    "id": "nfl:4599739",
+    "name": "Kendre Miller",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Dallas Cowboys",
+    "teamAbbr": "DAL",
+    "position": "RB",
+    "number": 31
+  },
+  {
     "id": "nfl:3045523",
     "name": "Kendrick Bourne",
     "conference": "NFC",
@@ -15133,6 +15125,16 @@
     "teamAbbr": "NE",
     "position": "CB",
     "number": 28
+  },
+  {
+    "id": "nfl:4567410",
+    "name": "Kingsley Eguakun",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "C",
+    "number": 64
   },
   {
     "id": "nfl:4362840",
@@ -16533,16 +16535,6 @@
     "teamAbbr": "CAR",
     "position": "LB",
     "number": 58
-  },
-  {
-    "id": "nfl:4045299",
-    "name": "Marcelino McCrary-Ball",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New York Jets",
-    "teamAbbr": "NYJ",
-    "position": "LB",
-    "number": 41
   },
   {
     "id": "nfl:4875079",
@@ -19835,16 +19827,6 @@
     "teamAbbr": "NE",
     "position": "RB",
     "number": 38
-  },
-  {
-    "id": "nfl:4428343",
-    "name": "Ricky Barber",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Washington Commanders",
-    "teamAbbr": "WSH",
-    "position": "DT",
-    "number": 50
   },
   {
     "id": "nfl:4428209",
