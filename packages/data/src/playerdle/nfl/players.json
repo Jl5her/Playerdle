@@ -3651,6 +3651,16 @@
     "number": 49
   },
   {
+    "id": "nfl:4714365",
+    "name": "Carson Steele",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "RB",
+    "number": 34
+  },
+  {
     "id": "nfl:4702120",
     "name": "Carson Towt",
     "conference": "AFC",
@@ -3931,16 +3941,6 @@
     "number": 90
   },
   {
-    "id": "nfl:4240849",
-    "name": "Charles Snowden",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Atlanta Falcons",
-    "teamAbbr": "ATL",
-    "position": "LB",
-    "number": 47
-  },
-  {
     "id": "nfl:4368113",
     "name": "Charles Woods",
     "conference": "AFC",
@@ -4219,6 +4219,16 @@
     "teamAbbr": "TB",
     "position": "WR",
     "number": 14
+  },
+  {
+    "id": "nfl:16076",
+    "name": "Chris Hubbard",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Detroit Lions",
+    "teamAbbr": "DET",
+    "position": "G",
+    "number": 64
   },
   {
     "id": "nfl:4869579",
@@ -8655,16 +8665,6 @@
     "number": 54
   },
   {
-    "id": "nfl:4429731",
-    "name": "Gabe Hall",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Philadelphia Eagles",
-    "teamAbbr": "PHI",
-    "position": "DT",
-    "number": 96
-  },
-  {
     "id": "nfl:4837244",
     "name": "Gabe Jacas",
     "conference": "AFC",
@@ -8853,6 +8853,16 @@
     "teamAbbr": "BUF",
     "position": "S",
     "number": 25
+  },
+  {
+    "id": "nfl:4875981",
+    "name": "Geno VanDeMark",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "New York Giants",
+    "teamAbbr": "NYG",
+    "position": "OL",
+    "number": 69
   },
   {
     "id": "nfl:4708238",
@@ -9103,6 +9113,16 @@
     "teamAbbr": "BUF",
     "position": "LB",
     "number": 15
+  },
+  {
+    "id": "nfl:15718",
+    "name": "Greg Van Roten",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New England Patriots",
+    "teamAbbr": "NE",
+    "position": "G",
+    "number": 70
   },
   {
     "id": "nfl:4693346",
@@ -10998,12 +11018,13 @@
   {
     "id": "nfl:4427479",
     "name": "Jamal Hill",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Jacksonville Jaguars",
-    "teamAbbr": "JAX",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Atlanta Falcons",
+    "teamAbbr": "ATL",
     "position": "LB",
-    "number": 54
+    "number": 54,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:5089178",
@@ -11214,6 +11235,16 @@
     "teamAbbr": "ATL",
     "position": "S",
     "number": 34
+  },
+  {
+    "id": "nfl:4372463",
+    "name": "Jamree Kromah",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Chicago Bears",
+    "teamAbbr": "CHI",
+    "position": "DE",
+    "number": 59
   },
   {
     "id": "nfl:4570044",
@@ -13226,16 +13257,6 @@
     "number": 47
   },
   {
-    "id": "nfl:4248533",
-    "name": "Josh Hayes",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Tampa Bay Buccaneers",
-    "teamAbbr": "TB",
-    "position": "CB",
-    "number": 32
-  },
-  {
     "id": "nfl:3915239",
     "name": "Josh Hines-Allen",
     "conference": "AFC",
@@ -13724,16 +13745,6 @@
     "teamAbbr": "LAC",
     "position": "LB",
     "number": 25
-  },
-  {
-    "id": "nfl:4695607",
-    "name": "Junior Tafuna",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Houston Texans",
-    "teamAbbr": "HOU",
-    "position": "DT",
-    "number": 58
   },
   {
     "id": "nfl:4038441",
@@ -15205,16 +15216,6 @@
     "teamAbbr": "GB",
     "position": "S",
     "number": 27
-  },
-  {
-    "id": "nfl:4360308",
-    "name": "KJ Henry",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Pittsburgh Steelers",
-    "teamAbbr": "PIT",
-    "position": "LB",
-    "number": 57
   },
   {
     "id": "nfl:4034779",
@@ -17238,16 +17239,6 @@
     "number": 11
   },
   {
-    "id": "nfl:4240090",
-    "name": "Mekhi Becton",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Green Bay Packers",
-    "teamAbbr": "GB",
-    "position": "G",
-    "number": 74
-  },
-  {
     "id": "nfl:4360677",
     "name": "Mekhi Blackmon",
     "conference": "AFC",
@@ -18476,26 +18467,6 @@
     "teamAbbr": "BAL",
     "position": "TE",
     "number": 87
-  },
-  {
-    "id": "nfl:3929785",
-    "name": "Nick Westbrook-Ikhine",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Indianapolis Colts",
-    "teamAbbr": "IND",
-    "position": "WR",
-    "number": 12
-  },
-  {
-    "id": "nfl:5143915",
-    "name": "Nick Whiteside",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Detroit Lions",
-    "teamAbbr": "DET",
-    "position": "CB",
-    "number": 38
   },
   {
     "id": "nfl:4247590",
@@ -19827,6 +19798,16 @@
     "teamAbbr": "NE",
     "position": "RB",
     "number": 38
+  },
+  {
+    "id": "nfl:4428343",
+    "name": "Ricky Barber",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Washington Commanders",
+    "teamAbbr": "WSH",
+    "position": "DT",
+    "number": 50
   },
   {
     "id": "nfl:4428209",
@@ -22559,6 +22540,16 @@
     "number": 23
   },
   {
+    "id": "nfl:4427140",
+    "name": "Trevor Keegan",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Tampa Bay Buccaneers",
+    "teamAbbr": "TB",
+    "position": "G",
+    "number": 64
+  },
+  {
     "id": "nfl:4360310",
     "name": "Trevor Lawrence",
     "conference": "AFC",
@@ -23359,16 +23350,6 @@
     "number": 90
   },
   {
-    "id": "nfl:4426374",
-    "name": "Tyrique Stevenson Sr.",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Chicago Bears",
-    "teamAbbr": "CHI",
-    "position": "CB",
-    "number": 29
-  },
-  {
     "id": "nfl:14163",
     "name": "Tyrod Taylor",
     "conference": "NFC",
@@ -23979,16 +23960,6 @@
     "number": 80
   },
   {
-    "id": "nfl:4877877",
-    "name": "Xavier Holmes",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New England Patriots",
-    "teamAbbr": "NE",
-    "position": "LB",
-    "number": 58
-  },
-  {
     "id": "nfl:4686422",
     "name": "Xavier Hutchinson",
     "conference": "AFC",
@@ -24017,16 +23988,6 @@
     "teamAbbr": "GB",
     "position": "S",
     "number": 29
-  },
-  {
-    "id": "nfl:4259186",
-    "name": "Xavier Newman-Johnson",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New England Patriots",
-    "teamAbbr": "NE",
-    "position": "G",
-    "number": 64
   },
   {
     "id": "nfl:4685491",
