@@ -2,6 +2,23 @@ import { useState } from "react"
 
 const COPIED_TIMEOUT_MS = 3000
 
+/**
+ * The native share sheet is only useful on phones/tablets. Desktop browsers
+ * (Edge on Windows, Chrome on macOS) expose navigator.share too, but their
+ * share sheets have no reliable "copy" target — Edge opens the Windows share
+ * dialog and some desktop "Copy" actions copy only the title — so on desktop
+ * we copy the result straight to the clipboard instead.
+ */
+function isMobileDevice() {
+  if (typeof navigator === "undefined") return false
+  const uaData = (navigator as Navigator & { userAgentData?: { mobile?: boolean } }).userAgentData
+  if (typeof uaData?.mobile === "boolean") return uaData.mobile
+  const ua = navigator.userAgent
+  if (/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return true
+  // iPadOS reports itself as desktop Safari; detect it via touch support.
+  return /Macintosh/.test(ua) && navigator.maxTouchPoints > 1
+}
+
 interface ShareOptions {
   text: string
   title?: string
@@ -48,7 +65,7 @@ export function useClipboardShare() {
     if (title) shareData.title = title
 
     const canUseShare =
-      typeof navigator !== "undefined" &&
+      isMobileDevice() &&
       typeof navigator.share === "function" &&
       (typeof navigator.canShare !== "function" || navigator.canShare(shareData))
 
