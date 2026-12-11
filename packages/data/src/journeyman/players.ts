@@ -1144,6 +1144,7 @@ export const JOURNEY_PLAYERS: JourneyPlayer[] = [
       "Buffalo Bills",
       "Washington Commanders",
       "Dallas Cowboys",
+      "New York Giants",
     ],
     espnId: "13976",
     active: true,

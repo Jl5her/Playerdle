@@ -308,6 +308,7 @@ export const NHL_JOURNEY_PLAYERS: JourneyPlayer[] = [
       "Florida Panthers",
       "Detroit Red Wings",
       "Minnesota Wild",
+      "New York Rangers",
     ],
     nhlId: "8475765",
     active: true,
