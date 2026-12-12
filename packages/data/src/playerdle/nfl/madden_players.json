@@ -80,7 +80,7 @@
     "number": 20,
     "ovr": 73,
     "spd": 88,
-    "awr": 80,
+    "awr": 81,
     "str": 68
   },
   {
@@ -162,9 +162,9 @@
     "teamAbbr": "JAX",
     "position": "RB",
     "number": 33,
-    "ovr": 84,
+    "ovr": 83,
     "spd": 95,
-    "awr": 81,
+    "awr": 78,
     "str": 75
   },
   {
@@ -190,9 +190,9 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 24,
-    "ovr": 83,
+    "ovr": 84,
     "spd": 93,
-    "awr": 82,
+    "awr": 84,
     "str": 75
   },
   {
@@ -316,7 +316,7 @@
     "teamAbbr": "SF",
     "position": "QB",
     "number": 13,
-    "ovr": 94,
+    "ovr": 96,
     "spd": 86,
     "awr": 95,
     "str": 63
@@ -332,7 +332,7 @@
     "number": 9,
     "ovr": 84,
     "spd": 87,
-    "awr": 86,
+    "awr": 85,
     "str": 54
   },
   {
@@ -374,7 +374,7 @@
     "number": 18,
     "ovr": 94,
     "spd": 91,
-    "awr": 91,
+    "awr": 92,
     "str": 65
   },
   {
@@ -414,9 +414,9 @@
     "teamAbbr": "TEN",
     "position": "QB",
     "number": 1,
-    "ovr": 75,
+    "ovr": 77,
     "spd": 82,
-    "awr": 65,
+    "awr": 72,
     "str": 66
   },
   {
@@ -428,7 +428,7 @@
     "teamAbbr": "TEN",
     "position": "WR",
     "number": 14,
-    "ovr": 80,
+    "ovr": 81,
     "spd": 91,
     "awr": 84,
     "str": 68
@@ -456,9 +456,9 @@
     "teamAbbr": "CIN",
     "position": "RB",
     "number": 30,
-    "ovr": 83,
+    "ovr": 82,
     "spd": 93,
-    "awr": 84,
+    "awr": 81,
     "str": 69
   },
   {
@@ -470,9 +470,9 @@
     "teamAbbr": "TB",
     "position": "WR",
     "number": 14,
-    "ovr": 80,
+    "ovr": 79,
     "spd": 88,
-    "awr": 85,
+    "awr": 83,
     "str": 72
   },
   {
@@ -540,7 +540,7 @@
     "teamAbbr": "GB",
     "position": "WR",
     "number": 9,
-    "ovr": 87,
+    "ovr": 88,
     "spd": 96,
     "awr": 88,
     "str": 65
@@ -610,9 +610,9 @@
     "teamAbbr": "DEN",
     "position": "WR",
     "number": 14,
-    "ovr": 85,
+    "ovr": 83,
     "spd": 90,
-    "awr": 90,
+    "awr": 84,
     "str": 75
   },
   {
@@ -975,9 +975,9 @@
     "teamAbbr": "SEA",
     "position": "RB",
     "number": 23,
-    "ovr": 76,
+    "ovr": 77,
     "spd": 90,
-    "awr": 81,
+    "awr": 83,
     "str": 72
   },
   {
@@ -1101,7 +1101,7 @@
     "teamAbbr": "DAL",
     "position": "WR",
     "number": 3,
-    "ovr": 88,
+    "ovr": 87,
     "spd": 91,
     "awr": 86,
     "str": 61
@@ -1157,7 +1157,7 @@
     "teamAbbr": "NYG",
     "position": "TE",
     "number": 9,
-    "ovr": 84,
+    "ovr": 85,
     "spd": 87,
     "awr": 89,
     "str": 66
@@ -1189,6 +1189,20 @@
     "spd": 85,
     "awr": 69,
     "str": 68
+  },
+  {
+    "id": "nfl:4241985",
+    "name": "J.K. Dobbins",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Jacksonville Jaguars",
+    "teamAbbr": "JAX",
+    "position": "RB",
+    "number": 27,
+    "ovr": 77,
+    "spd": 90,
+    "awr": 66,
+    "str": 74
   },
   {
     "id": "nfl:4362628",
@@ -1311,9 +1325,9 @@
     "teamAbbr": "CAR",
     "position": "WR",
     "number": 18,
-    "ovr": 79,
+    "ovr": 80,
     "spd": 91,
-    "awr": 83,
+    "awr": 85,
     "str": 63
   },
   {
@@ -1425,7 +1439,7 @@
     "number": 6,
     "ovr": 78,
     "spd": 84,
-    "awr": 80,
+    "awr": 77,
     "str": 63
   },
   {
@@ -1499,20 +1513,6 @@
     "str": 75
   },
   {
-    "id": "nfl:4682745",
-    "name": "Jaylen Wright",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "Miami Dolphins",
-    "teamAbbr": "MIA",
-    "position": "RB",
-    "number": 5,
-    "ovr": 72,
-    "spd": 93,
-    "awr": 64,
-    "str": 76
-  },
-  {
     "id": "nfl:4870808",
     "name": "Jeremiyah Love",
     "conference": "NFC",
@@ -1577,7 +1577,7 @@
     "teamAbbr": "DEN",
     "position": "RB",
     "number": 20,
-    "ovr": 79,
+    "ovr": 80,
     "spd": 87,
     "awr": 82,
     "str": 80
@@ -1633,9 +1633,9 @@
     "teamAbbr": "GB",
     "position": "QB",
     "number": 10,
-    "ovr": 87,
+    "ovr": 89,
     "spd": 85,
-    "awr": 85,
+    "awr": 86,
     "str": 62
   },
   {
@@ -1647,9 +1647,9 @@
     "teamAbbr": "MIN",
     "position": "RB",
     "number": 27,
-    "ovr": 80,
+    "ovr": 79,
     "spd": 89,
-    "awr": 79,
+    "awr": 78,
     "str": 78
   },
   {
@@ -1661,7 +1661,7 @@
     "teamAbbr": "BUF",
     "position": "QB",
     "number": 17,
-    "ovr": 97,
+    "ovr": 96,
     "spd": 89,
     "awr": 96,
     "str": 81
@@ -1717,9 +1717,9 @@
     "teamAbbr": "LAC",
     "position": "QB",
     "number": 10,
-    "ovr": 77,
+    "ovr": 76,
     "spd": 88,
-    "awr": 66,
+    "awr": 63,
     "str": 71
   },
   {
@@ -1801,9 +1801,9 @@
     "teamAbbr": "CLE",
     "position": "WR",
     "number": 1,
-    "ovr": 78,
+    "ovr": 79,
     "spd": 91,
-    "awr": 74,
+    "awr": 77,
     "str": 70
   },
   {
@@ -1863,6 +1863,20 @@
     "str": 70
   },
   {
+    "id": "nfl:5083315",
+    "name": "Kenyon Sadiq",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New York Jets",
+    "teamAbbr": "NYJ",
+    "position": "TE",
+    "number": 16,
+    "ovr": 76,
+    "spd": 91,
+    "awr": 66,
+    "str": 76
+  },
+  {
     "id": "nfl:4635008",
     "name": "Keon Coleman",
     "conference": "AFC",
@@ -1913,9 +1927,9 @@
     "teamAbbr": "MIN",
     "position": "QB",
     "number": 8,
-    "ovr": 80,
+    "ovr": 81,
     "spd": 69,
-    "awr": 88,
+    "awr": 90,
     "str": 52
   },
   {
@@ -1955,9 +1969,9 @@
     "teamAbbr": "MIN",
     "position": "QB",
     "number": 1,
-    "ovr": 76,
+    "ovr": 74,
     "spd": 92,
-    "awr": 57,
+    "awr": 47,
     "str": 59
   },
   {
@@ -1969,7 +1983,7 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 23,
-    "ovr": 89,
+    "ovr": 88,
     "spd": 88,
     "awr": 90,
     "str": 83
@@ -1999,7 +2013,7 @@
     "number": 8,
     "ovr": 93,
     "spd": 95,
-    "awr": 90,
+    "awr": 91,
     "str": 63
   },
   {
@@ -2039,9 +2053,9 @@
     "teamAbbr": "NE",
     "position": "WR",
     "number": 13,
-    "ovr": 77,
+    "ovr": 78,
     "spd": 90,
-    "awr": 84,
+    "awr": 85,
     "str": 73
   },
   {
@@ -2095,7 +2109,7 @@
     "teamAbbr": "WSH",
     "position": "QB",
     "number": 8,
-    "ovr": 73,
+    "ovr": 74,
     "spd": 86,
     "awr": 76,
     "str": 60
@@ -2151,9 +2165,9 @@
     "teamAbbr": "GB",
     "position": "WR",
     "number": 0,
-    "ovr": 83,
+    "ovr": 84,
     "spd": 95,
-    "awr": 84,
+    "awr": 89,
     "str": 61
   },
   {
@@ -2165,7 +2179,7 @@
     "teamAbbr": "LAR",
     "position": "QB",
     "number": 9,
-    "ovr": 96,
+    "ovr": 95,
     "spd": 77,
     "awr": 98,
     "str": 66
@@ -2193,7 +2207,7 @@
     "teamAbbr": "ATL",
     "position": "QB",
     "number": 9,
-    "ovr": 74,
+    "ovr": 73,
     "spd": 84,
     "awr": 72,
     "str": 57
@@ -2307,7 +2321,7 @@
     "number": 8,
     "ovr": 82,
     "spd": 90,
-    "awr": 86,
+    "awr": 85,
     "str": 78
   },
   {
@@ -2529,9 +2543,9 @@
     "teamAbbr": "CHI",
     "position": "WR",
     "number": 15,
-    "ovr": 84,
+    "ovr": 85,
     "spd": 91,
-    "awr": 89,
+    "awr": 90,
     "str": 65
   },
   {
@@ -2547,6 +2561,20 @@
     "spd": 91,
     "awr": 82,
     "str": 60
+  },
+  {
+    "id": "nfl:5083754",
+    "name": "Ryan Flournoy",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Dallas Cowboys",
+    "teamAbbr": "DAL",
+    "position": "WR",
+    "number": 19,
+    "ovr": 77,
+    "spd": 92,
+    "awr": 81,
+    "str": 62
   },
   {
     "id": "nfl:3912547",
@@ -2599,9 +2627,9 @@
     "teamAbbr": "PHI",
     "position": "RB",
     "number": 26,
-    "ovr": 88,
+    "ovr": 89,
     "spd": 95,
-    "awr": 85,
+    "awr": 86,
     "str": 81
   },
   {
@@ -2627,7 +2655,7 @@
     "teamAbbr": "MIN",
     "position": "TE",
     "number": 87,
-    "ovr": 85,
+    "ovr": 84,
     "spd": 83,
     "awr": 90,
     "str": 80
@@ -2641,9 +2669,9 @@
     "teamAbbr": "PHI",
     "position": "RB",
     "number": 8,
-    "ovr": 77,
+    "ovr": 76,
     "spd": 92,
-    "awr": 77,
+    "awr": 74,
     "str": 75
   },
   {
@@ -2703,20 +2731,6 @@
     "str": 76
   },
   {
-    "id": "nfl:4429148",
-    "name": "Theo Johnson",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "New York Giants",
-    "teamAbbr": "NYG",
-    "position": "TE",
-    "number": 84,
-    "ovr": 77,
-    "spd": 87,
-    "awr": 82,
-    "str": 75
-  },
-  {
     "id": "nfl:3916148",
     "name": "Tony Pollard",
     "conference": "AFC",
@@ -2739,9 +2753,9 @@
     "teamAbbr": "NO",
     "position": "RB",
     "number": 3,
-    "ovr": 82,
+    "ovr": 83,
     "spd": 92,
-    "awr": 81,
+    "awr": 84,
     "str": 70
   },
   {
@@ -2795,9 +2809,9 @@
     "teamAbbr": "JAX",
     "position": "QB",
     "number": 16,
-    "ovr": 89,
+    "ovr": 87,
     "spd": 89,
-    "awr": 92,
+    "awr": 84,
     "str": 69
   },
   {
@@ -2879,7 +2893,7 @@
     "teamAbbr": "ARI",
     "position": "RB",
     "number": 22,
-    "ovr": 81,
+    "ovr": 82,
     "spd": 85,
     "awr": 82,
     "str": 80
@@ -2937,7 +2951,7 @@
     "number": 4,
     "ovr": 82,
     "spd": 91,
-    "awr": 77,
+    "awr": 78,
     "str": 61
   },
   {
@@ -2967,20 +2981,6 @@
     "spd": 88,
     "awr": 83,
     "str": 70
-  },
-  {
-    "id": "nfl:4683062",
-    "name": "Xavier Worthy",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Kansas City Chiefs",
-    "teamAbbr": "KC",
-    "position": "WR",
-    "number": 1,
-    "ovr": 78,
-    "spd": 99,
-    "awr": 69,
-    "str": 47
   },
   {
     "id": "nfl:4426385",

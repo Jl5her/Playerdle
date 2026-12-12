@@ -3511,16 +3511,6 @@
     "number": 57
   },
   {
-    "id": "nfl:4569607",
-    "name": "Cameron Mitchell",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Indianapolis Colts",
-    "teamAbbr": "IND",
-    "position": "CB",
-    "number": 43
-  },
-  {
     "id": "nfl:4900789",
     "name": "Cameron Robertson",
     "conference": "NFC",
@@ -4369,6 +4359,16 @@
     "teamAbbr": "NO",
     "position": "LB",
     "number": 58
+  },
+  {
+    "id": "nfl:4367835",
+    "name": "Chris Smith",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Tennessee Titans",
+    "teamAbbr": "TEN",
+    "position": "DT",
+    "number": 94
   },
   {
     "id": "nfl:4259606",
@@ -18539,6 +18539,16 @@
     "number": 12
   },
   {
+    "id": "nfl:5143915",
+    "name": "Nick Whiteside",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Detroit Lions",
+    "teamAbbr": "DET",
+    "position": "CB",
+    "number": 38
+  },
+  {
     "id": "nfl:4247590",
     "name": "Nick Zakelj",
     "conference": "NFC",
@@ -21548,6 +21558,16 @@
     "teamAbbr": "NE",
     "position": "TE",
     "number": 84
+  },
+  {
+    "id": "nfl:4696736",
+    "name": "Tanner Brown",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "New Orleans Saints",
+    "teamAbbr": "NO",
+    "position": "PK",
+    "number": 46
   },
   {
     "id": "nfl:3050481",
