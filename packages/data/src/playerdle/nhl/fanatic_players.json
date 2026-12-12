@@ -72,11 +72,11 @@
     "teamAbbr": "NYR",
     "position": "D",
     "number": 23,
-    "gp": 30,
-    "goals": 2,
-    "assists": 29,
-    "points": 31,
-    "sog": 45,
+    "gp": 31,
+    "goals": 3,
+    "assists": 30,
+    "points": 33,
+    "sog": 46,
     "toiPerGame": 22.7
   },
   {
@@ -88,11 +88,11 @@
     "teamAbbr": "CGY",
     "position": "RW",
     "number": 43,
-    "gp": 33,
+    "gp": 34,
     "goals": 4,
     "assists": 6,
     "points": 10,
-    "sog": 53,
+    "sog": 55,
     "toiPerGame": 12.7
   },
   {
@@ -136,12 +136,12 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 3,
-    "gp": 31,
+    "gp": 32,
     "goals": 2,
     "assists": 3,
     "points": 5,
-    "sog": 41,
-    "toiPerGame": 20.1
+    "sog": 42,
+    "toiPerGame": 20
   },
   {
     "id": "nhl:4697765",
@@ -168,12 +168,28 @@
     "teamAbbr": "LA",
     "position": "RW",
     "number": 9,
-    "gp": 27,
+    "gp": 28,
     "goals": 8,
-    "assists": 12,
-    "points": 20,
-    "sog": 79,
-    "toiPerGame": 19.5
+    "assists": 14,
+    "points": 22,
+    "sog": 81,
+    "toiPerGame": 19.4
+  },
+  {
+    "id": "nhl:4565282",
+    "name": "Albert Johansson",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Detroit Red Wings",
+    "teamAbbr": "DET",
+    "position": "D",
+    "number": 20,
+    "gp": 20,
+    "goals": 0,
+    "assists": 3,
+    "points": 3,
+    "sog": 27,
+    "toiPerGame": 16.9
   },
   {
     "id": "nhl:5188510",
@@ -200,12 +216,12 @@
     "teamAbbr": "DET",
     "position": "RW",
     "number": 93,
-    "gp": 30,
-    "goals": 9,
+    "gp": 31,
+    "goals": 10,
     "assists": 10,
-    "points": 19,
-    "sog": 101,
-    "toiPerGame": 19.5
+    "points": 20,
+    "sog": 109,
+    "toiPerGame": 19.6
   },
   {
     "id": "nhl:4233882",
@@ -264,12 +280,12 @@
     "teamAbbr": "LA",
     "position": "RW",
     "number": 14,
-    "gp": 28,
-    "goals": 9,
-    "assists": 15,
-    "points": 24,
-    "sog": 90,
-    "toiPerGame": 19.7
+    "gp": 29,
+    "goals": 10,
+    "assists": 16,
+    "points": 26,
+    "sog": 93,
+    "toiPerGame": 19.8
   },
   {
     "id": "nhl:4565237",
@@ -360,12 +376,12 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 21,
-    "gp": 23,
+    "gp": 24,
     "goals": 4,
     "assists": 8,
     "points": 12,
-    "sog": 42,
-    "toiPerGame": 19.6
+    "sog": 45,
+    "toiPerGame": 19.5
   },
   {
     "id": "nhl:3942064",
@@ -424,12 +440,12 @@
     "teamAbbr": "NYR",
     "position": "LW",
     "number": 13,
-    "gp": 31,
+    "gp": 32,
     "goals": 11,
-    "assists": 16,
-    "points": 27,
-    "sog": 68,
-    "toiPerGame": 18.4
+    "assists": 18,
+    "points": 29,
+    "sog": 71,
+    "toiPerGame": 18.5
   },
   {
     "id": "nhl:4587943",
@@ -488,12 +504,12 @@
     "teamAbbr": "LA",
     "position": "LW",
     "number": 47,
-    "gp": 26,
+    "gp": 27,
     "goals": 4,
     "assists": 4,
     "points": 8,
     "sog": 25,
-    "toiPerGame": 11.2
+    "toiPerGame": 11.1
   },
   {
     "id": "nhl:3114997",
@@ -504,12 +520,12 @@
     "teamAbbr": "CGY",
     "position": "D",
     "number": 24,
-    "gp": 24,
+    "gp": 25,
     "goals": 1,
     "assists": 1,
     "points": 2,
     "sog": 10,
-    "toiPerGame": 14.1
+    "toiPerGame": 14.2
   },
   {
     "id": "nhl:4352683",
@@ -520,11 +536,11 @@
     "teamAbbr": "CAR",
     "position": "LW",
     "number": 37,
-    "gp": 28,
-    "goals": 14,
+    "gp": 29,
+    "goals": 15,
     "assists": 11,
-    "points": 25,
-    "sog": 81,
+    "points": 26,
+    "sog": 84,
     "toiPerGame": 17.3
   },
   {
@@ -536,11 +552,11 @@
     "teamAbbr": "DET",
     "position": "C",
     "number": 18,
-    "gp": 30,
+    "gp": 31,
     "goals": 6,
     "assists": 8,
     "points": 14,
-    "sog": 47,
+    "sog": 48,
     "toiPerGame": 18.9
   },
   {
@@ -648,12 +664,12 @@
     "teamAbbr": "DET",
     "position": "D",
     "number": 42,
-    "gp": 30,
+    "gp": 31,
     "goals": 2,
     "assists": 4,
     "points": 6,
     "sog": 33,
-    "toiPerGame": 13.8
+    "toiPerGame": 13.5
   },
   {
     "id": "nhl:4697395",
@@ -744,11 +760,11 @@
     "teamAbbr": "LA",
     "position": "LW",
     "number": 10,
-    "gp": 24,
-    "goals": 12,
-    "assists": 18,
-    "points": 30,
-    "sog": 71,
+    "gp": 25,
+    "goals": 13,
+    "assists": 19,
+    "points": 32,
+    "sog": 77,
     "toiPerGame": 20.7
   },
   {
@@ -824,11 +840,11 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 23,
-    "gp": 34,
+    "gp": 35,
     "goals": 1,
     "assists": 2,
     "points": 3,
-    "sog": 23,
+    "sog": 24,
     "toiPerGame": 11.4
   },
   {
@@ -888,12 +904,12 @@
     "teamAbbr": "DET",
     "position": "D",
     "number": 8,
-    "gp": 30,
+    "gp": 31,
     "goals": 1,
     "assists": 4,
     "points": 5,
-    "sog": 33,
-    "toiPerGame": 20.6
+    "sog": 34,
+    "toiPerGame": 20.4
   },
   {
     "id": "nhl:4755729",
@@ -952,11 +968,11 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 14,
-    "gp": 31,
-    "goals": 10,
+    "gp": 32,
+    "goals": 11,
     "assists": 16,
-    "points": 26,
-    "sog": 93,
+    "points": 27,
+    "sog": 96,
     "toiPerGame": 20.8
   },
   {
@@ -1128,12 +1144,12 @@
     "teamAbbr": "LA",
     "position": "D",
     "number": 92,
-    "gp": 28,
+    "gp": 29,
     "goals": 3,
     "assists": 14,
     "points": 17,
-    "sog": 48,
-    "toiPerGame": 20.1
+    "sog": 49,
+    "toiPerGame": 20.2
   },
   {
     "id": "nhl:5202",
@@ -1176,7 +1192,7 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 10,
-    "gp": 31,
+    "gp": 32,
     "goals": 7,
     "assists": 13,
     "points": 20,
@@ -1272,11 +1288,11 @@
     "teamAbbr": "LA",
     "position": "D",
     "number": 2,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
     "assists": 7,
     "points": 9,
-    "sog": 20,
+    "sog": 23,
     "toiPerGame": 17.3
   },
   {
@@ -1368,12 +1384,12 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 53,
-    "gp": 31,
+    "gp": 32,
     "goals": 2,
     "assists": 4,
     "points": 6,
     "sog": 20,
-    "toiPerGame": 12.2
+    "toiPerGame": 12.1
   },
   {
     "id": "nhl:4233575",
@@ -1464,12 +1480,12 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 22,
-    "gp": 33,
+    "gp": 34,
     "goals": 5,
     "assists": 13,
     "points": 18,
-    "sog": 50,
-    "toiPerGame": 17.9
+    "sog": 52,
+    "toiPerGame": 17.8
   },
   {
     "id": "nhl:3775",
@@ -1608,11 +1624,11 @@
     "teamAbbr": "SJ",
     "position": "RW",
     "number": 51,
-    "gp": 33,
+    "gp": 34,
     "goals": 3,
     "assists": 7,
     "points": 10,
-    "sog": 38,
+    "sog": 39,
     "toiPerGame": 15.9
   },
   {
@@ -1848,12 +1864,12 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 25,
-    "gp": 34,
+    "gp": 35,
     "goals": 1,
-    "assists": 3,
-    "points": 4,
-    "sog": 55,
-    "toiPerGame": 21.2
+    "assists": 4,
+    "points": 5,
+    "sog": 56,
+    "toiPerGame": 21.3
   },
   {
     "id": "nhl:3149843",
@@ -1960,11 +1976,11 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 86,
-    "gp": 29,
+    "gp": 30,
     "goals": 5,
-    "assists": 12,
-    "points": 17,
-    "sog": 31,
+    "assists": 14,
+    "points": 19,
+    "sog": 34,
     "toiPerGame": 15.2
   },
   {
@@ -2008,11 +2024,11 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 9,
-    "gp": 35,
+    "gp": 36,
     "goals": 3,
     "assists": 17,
     "points": 20,
-    "sog": 40,
+    "sog": 41,
     "toiPerGame": 17.6
   },
   {
@@ -2056,11 +2072,11 @@
     "teamAbbr": "LA",
     "position": "D",
     "number": 8,
-    "gp": 27,
+    "gp": 28,
     "goals": 1,
     "assists": 11,
     "points": 12,
-    "sog": 27,
+    "sog": 28,
     "toiPerGame": 22.2
   },
   {
@@ -2280,11 +2296,11 @@
     "teamAbbr": "NYI",
     "position": "LW",
     "number": 51,
-    "gp": 31,
+    "gp": 32,
     "goals": 4,
     "assists": 9,
     "points": 13,
-    "sog": 40,
+    "sog": 44,
     "toiPerGame": 15.3
   },
   {
@@ -2296,12 +2312,12 @@
     "teamAbbr": "DET",
     "position": "C",
     "number": 58,
-    "gp": 30,
+    "gp": 31,
     "goals": 11,
-    "assists": 5,
-    "points": 16,
-    "sog": 60,
-    "toiPerGame": 18.2
+    "assists": 6,
+    "points": 17,
+    "sog": 62,
+    "toiPerGame": 18.3
   },
   {
     "id": "nhl:4319879",
@@ -2312,11 +2328,11 @@
     "teamAbbr": "CAR",
     "position": "LW",
     "number": 50,
-    "gp": 29,
+    "gp": 30,
     "goals": 5,
     "assists": 8,
     "points": 13,
-    "sog": 41,
+    "sog": 43,
     "toiPerGame": 12
   },
   {
@@ -2360,12 +2376,12 @@
     "teamAbbr": "LA",
     "position": "LW",
     "number": 56,
-    "gp": 28,
+    "gp": 29,
     "goals": 5,
     "assists": 7,
     "points": 12,
-    "sog": 44,
-    "toiPerGame": 15.6
+    "sog": 46,
+    "toiPerGame": 15.5
   },
   {
     "id": "nhl:5164",
@@ -2776,12 +2792,12 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 41,
-    "gp": 35,
-    "goals": 12,
-    "assists": 13,
-    "points": 25,
-    "sog": 59,
-    "toiPerGame": 17
+    "gp": 36,
+    "goals": 13,
+    "assists": 14,
+    "points": 27,
+    "sog": 64,
+    "toiPerGame": 17.1
   },
   {
     "id": "nhl:3041995",
@@ -2792,12 +2808,12 @@
     "teamAbbr": "DET",
     "position": "LW",
     "number": 37,
-    "gp": 23,
-    "goals": 5,
+    "gp": 24,
+    "goals": 6,
     "assists": 5,
-    "points": 10,
-    "sog": 31,
-    "toiPerGame": 15.6
+    "points": 11,
+    "sog": 32,
+    "toiPerGame": 15.5
   },
   {
     "id": "nhl:2590852",
@@ -2808,10 +2824,10 @@
     "teamAbbr": "NYR",
     "position": "LW",
     "number": 10,
-    "gp": 31,
+    "gp": 32,
     "goals": 9,
-    "assists": 18,
-    "points": 27,
+    "assists": 21,
+    "points": 30,
     "sog": 63,
     "toiPerGame": 19.5
   },
@@ -2824,12 +2840,12 @@
     "teamAbbr": "CAR",
     "position": "D",
     "number": 74,
-    "gp": 30,
+    "gp": 31,
     "goals": 2,
     "assists": 6,
     "points": 8,
-    "sog": 47,
-    "toiPerGame": 21.2
+    "sog": 49,
+    "toiPerGame": 21.3
   },
   {
     "id": "nhl:4378671",
@@ -2952,12 +2968,12 @@
     "teamAbbr": "CAR",
     "position": "RW",
     "number": 53,
-    "gp": 30,
+    "gp": 31,
     "goals": 11,
-    "assists": 19,
-    "points": 30,
-    "sog": 79,
-    "toiPerGame": 18.1
+    "assists": 20,
+    "points": 31,
+    "sog": 80,
+    "toiPerGame": 18
   },
   {
     "id": "nhl:4565262",
@@ -2984,11 +3000,11 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 65,
-    "gp": 31,
-    "goals": 2,
-    "assists": 10,
-    "points": 12,
-    "sog": 46,
+    "gp": 32,
+    "goals": 3,
+    "assists": 11,
+    "points": 14,
+    "sog": 48,
     "toiPerGame": 21.8
   },
   {
@@ -3128,12 +3144,12 @@
     "teamAbbr": "CAR",
     "position": "D",
     "number": 5,
-    "gp": 30,
+    "gp": 31,
     "goals": 3,
     "assists": 5,
     "points": 8,
-    "sog": 40,
-    "toiPerGame": 20.5
+    "sog": 42,
+    "toiPerGame": 20.6
   },
   {
     "id": "nhl:5275337",
@@ -3176,12 +3192,12 @@
     "teamAbbr": "PHI",
     "position": "D",
     "number": 9,
-    "gp": 33,
+    "gp": 34,
     "goals": 3,
-    "assists": 15,
-    "points": 18,
-    "sog": 44,
-    "toiPerGame": 22.7
+    "assists": 16,
+    "points": 19,
+    "sog": 45,
+    "toiPerGame": 22.6
   },
   {
     "id": "nhl:2562625",
@@ -3212,7 +3228,7 @@
     "goals": 2,
     "assists": 10,
     "points": 12,
-    "sog": 26,
+    "sog": 27,
     "toiPerGame": 19.9
   },
   {
@@ -3288,12 +3304,12 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 44,
-    "gp": 28,
+    "gp": 29,
     "goals": 2,
-    "assists": 8,
-    "points": 10,
-    "sog": 35,
-    "toiPerGame": 15.6
+    "assists": 9,
+    "points": 11,
+    "sog": 38,
+    "toiPerGame": 15.7
   },
   {
     "id": "nhl:4895214",
@@ -3368,12 +3384,12 @@
     "teamAbbr": "CAR",
     "position": "C",
     "number": 82,
-    "gp": 24,
+    "gp": 25,
     "goals": 5,
     "assists": 7,
     "points": 12,
-    "sog": 21,
-    "toiPerGame": 11.6
+    "sog": 22,
+    "toiPerGame": 11.5
   },
   {
     "id": "nhl:5080171",
@@ -3448,7 +3464,7 @@
     "teamAbbr": "LA",
     "position": "RW",
     "number": 40,
-    "gp": 28,
+    "gp": 29,
     "goals": 4,
     "assists": 7,
     "points": 11,
@@ -3464,12 +3480,12 @@
     "teamAbbr": "LA",
     "position": "D",
     "number": 6,
-    "gp": 28,
+    "gp": 29,
     "goals": 1,
     "assists": 4,
     "points": 5,
     "sog": 23,
-    "toiPerGame": 16.9
+    "toiPerGame": 17
   },
   {
     "id": "nhl:3904091",
@@ -3496,11 +3512,11 @@
     "teamAbbr": "CGY",
     "position": "LW",
     "number": 86,
-    "gp": 33,
+    "gp": 34,
     "goals": 11,
     "assists": 16,
     "points": 27,
-    "sog": 89,
+    "sog": 92,
     "toiPerGame": 18.9
   },
   {
@@ -3608,7 +3624,7 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 38,
-    "gp": 30,
+    "gp": 31,
     "goals": 4,
     "assists": 4,
     "points": 8,
@@ -3704,11 +3720,11 @@
     "teamAbbr": "CAR",
     "position": "RW",
     "number": 48,
-    "gp": 30,
+    "gp": 31,
     "goals": 7,
     "assists": 8,
     "points": 15,
-    "sog": 46,
+    "sog": 50,
     "toiPerGame": 14.4
   },
   {
@@ -3816,12 +3832,12 @@
     "teamAbbr": "DET",
     "position": "D",
     "number": 72,
-    "gp": 30,
-    "goals": 3,
+    "gp": 31,
+    "goals": 4,
     "assists": 6,
-    "points": 9,
-    "sog": 46,
-    "toiPerGame": 21
+    "points": 10,
+    "sog": 47,
+    "toiPerGame": 21.1
   },
   {
     "id": "nhl:5229176",
@@ -3864,11 +3880,11 @@
     "teamAbbr": "CAR",
     "position": "D",
     "number": 19,
-    "gp": 29,
+    "gp": 30,
     "goals": 1,
     "assists": 9,
     "points": 10,
-    "sog": 47,
+    "sog": 50,
     "toiPerGame": 21.2
   },
   {
@@ -3960,12 +3976,12 @@
     "teamAbbr": "DET",
     "position": "RW",
     "number": 55,
-    "gp": 30,
+    "gp": 31,
     "goals": 2,
     "assists": 1,
     "points": 3,
-    "sog": 13,
-    "toiPerGame": 10.3
+    "sog": 14,
+    "toiPerGame": 10.4
   },
   {
     "id": "nhl:4781553",
@@ -4008,11 +4024,11 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 44,
-    "gp": 27,
+    "gp": 28,
     "goals": 3,
     "assists": 6,
     "points": 9,
-    "sog": 51,
+    "sog": 52,
     "toiPerGame": 15.8
   },
   {
@@ -4024,11 +4040,11 @@
     "teamAbbr": "DET",
     "position": "C",
     "number": 17,
-    "gp": 29,
+    "gp": 30,
     "goals": 2,
     "assists": 6,
     "points": 8,
-    "sog": 21,
+    "sog": 22,
     "toiPerGame": 12.2
   },
   {
@@ -4264,11 +4280,11 @@
     "teamAbbr": "CAR",
     "position": "C",
     "number": 22,
-    "gp": 29,
+    "gp": 30,
     "goals": 11,
     "assists": 13,
     "points": 24,
-    "sog": 91,
+    "sog": 92,
     "toiPerGame": 16.7
   },
   {
@@ -4280,12 +4296,12 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 8,
-    "gp": 28,
+    "gp": 29,
     "goals": 1,
-    "assists": 6,
-    "points": 7,
-    "sog": 24,
-    "toiPerGame": 20.6
+    "assists": 8,
+    "points": 9,
+    "sog": 26,
+    "toiPerGame": 20.7
   },
   {
     "id": "nhl:4697681",
@@ -4328,12 +4344,12 @@
     "teamAbbr": "DET",
     "position": "LW",
     "number": 23,
-    "gp": 30,
-    "goals": 11,
-    "assists": 16,
-    "points": 27,
-    "sog": 75,
-    "toiPerGame": 19.6
+    "gp": 31,
+    "goals": 12,
+    "assists": 18,
+    "points": 30,
+    "sog": 77,
+    "toiPerGame": 19.7
   },
   {
     "id": "nhl:4697446",
@@ -4424,12 +4440,12 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 71,
-    "gp": 33,
+    "gp": 34,
     "goals": 15,
-    "assists": 30,
-    "points": 45,
-    "sog": 126,
-    "toiPerGame": 22.4
+    "assists": 33,
+    "points": 48,
+    "sog": 128,
+    "toiPerGame": 22.3
   },
   {
     "id": "nhl:4697442",
@@ -4504,11 +4520,11 @@
     "teamAbbr": "NYR",
     "position": "D",
     "number": 26,
-    "gp": 31,
+    "gp": 32,
     "goals": 1,
     "assists": 6,
     "points": 7,
-    "sog": 17,
+    "sog": 18,
     "toiPerGame": 21.3
   },
   {
@@ -4536,12 +4552,12 @@
     "teamAbbr": "CAR",
     "position": "C",
     "number": 77,
-    "gp": 26,
+    "gp": 27,
     "goals": 11,
     "assists": 3,
     "points": 14,
     "sog": 48,
-    "toiPerGame": 14.3
+    "toiPerGame": 14.2
   },
   {
     "id": "nhl:4587985",
@@ -4632,11 +4648,11 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 76,
-    "gp": 30,
+    "gp": 31,
     "goals": 6,
     "assists": 7,
     "points": 13,
-    "sog": 43,
+    "sog": 45,
     "toiPerGame": 13.2
   },
   {
@@ -4664,11 +4680,11 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 27,
-    "gp": 33,
+    "gp": 34,
     "goals": 9,
     "assists": 8,
     "points": 17,
-    "sog": 64,
+    "sog": 66,
     "toiPerGame": 16.3
   },
   {
@@ -4728,12 +4744,28 @@
     "teamAbbr": "NYI",
     "position": "LW",
     "number": 63,
-    "gp": 22,
+    "gp": 23,
     "goals": 3,
     "assists": 11,
     "points": 14,
     "sog": 33,
-    "toiPerGame": 15.2
+    "toiPerGame": 15.1
+  },
+  {
+    "id": "nhl:5560",
+    "name": "Mats Zuccarello",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Los Angeles Kings",
+    "teamAbbr": "LA",
+    "position": "RW",
+    "number": 36,
+    "gp": 20,
+    "goals": 5,
+    "assists": 3,
+    "points": 8,
+    "sog": 24,
+    "toiPerGame": 15.8
   },
   {
     "id": "nhl:4565233",
@@ -4840,11 +4872,11 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 48,
-    "gp": 31,
+    "gp": 32,
     "goals": 9,
     "assists": 17,
     "points": 26,
-    "sog": 105,
+    "sog": 110,
     "toiPerGame": 27
   },
   {
@@ -4936,11 +4968,11 @@
     "teamAbbr": "CGY",
     "position": "RW",
     "number": 92,
-    "gp": 33,
+    "gp": 34,
     "goals": 6,
     "assists": 11,
     "points": 17,
-    "sog": 64,
+    "sog": 67,
     "toiPerGame": 16.1
   },
   {
@@ -4952,11 +4984,11 @@
     "teamAbbr": "PHI",
     "position": "RW",
     "number": 39,
-    "gp": 31,
+    "gp": 32,
     "goals": 14,
     "assists": 10,
     "points": 24,
-    "sog": 48,
+    "sog": 51,
     "toiPerGame": 16.3
   },
   {
@@ -4984,12 +5016,12 @@
     "teamAbbr": "NYR",
     "position": "C",
     "number": 63,
-    "gp": 33,
+    "gp": 34,
     "goals": 6,
     "assists": 4,
     "points": 10,
-    "sog": 40,
-    "toiPerGame": 12.1
+    "sog": 41,
+    "toiPerGame": 12.2
   },
   {
     "id": "nhl:5212753",
@@ -5032,12 +5064,12 @@
     "teamAbbr": "DET",
     "position": "RW",
     "number": 28,
-    "gp": 30,
+    "gp": 31,
     "goals": 4,
     "assists": 9,
     "points": 13,
-    "sog": 50,
-    "toiPerGame": 15
+    "sog": 52,
+    "toiPerGame": 15.1
   },
   {
     "id": "nhl:4331604",
@@ -5048,11 +5080,11 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 7,
-    "gp": 34,
+    "gp": 35,
     "goals": 0,
     "assists": 6,
     "points": 6,
-    "sog": 48,
+    "sog": 53,
     "toiPerGame": 19
   },
   {
@@ -5080,12 +5112,12 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 77,
-    "gp": 35,
-    "goals": 6,
+    "gp": 36,
+    "goals": 7,
     "assists": 11,
-    "points": 17,
-    "sog": 55,
-    "toiPerGame": 15.2
+    "points": 18,
+    "sog": 60,
+    "toiPerGame": 15.3
   },
   {
     "id": "nhl:4233576",
@@ -5112,11 +5144,11 @@
     "teamAbbr": "NYR",
     "position": "C",
     "number": 93,
-    "gp": 30,
-    "goals": 9,
+    "gp": 31,
+    "goals": 10,
     "assists": 17,
-    "points": 26,
-    "sog": 56,
+    "points": 27,
+    "sog": 57,
     "toiPerGame": 20.4
   },
   {
@@ -5128,12 +5160,12 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 11,
-    "gp": 31,
+    "gp": 32,
     "goals": 4,
     "assists": 8,
     "points": 12,
-    "sog": 81,
-    "toiPerGame": 18.7
+    "sog": 84,
+    "toiPerGame": 18.6
   },
   {
     "id": "nhl:5831",
@@ -5224,12 +5256,12 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 16,
-    "gp": 32,
+    "gp": 33,
     "goals": 6,
     "assists": 10,
     "points": 16,
-    "sog": 49,
-    "toiPerGame": 15.1
+    "sog": 52,
+    "toiPerGame": 15.2
   },
   {
     "id": "nhl:4268466",
@@ -5272,11 +5304,11 @@
     "teamAbbr": "DET",
     "position": "D",
     "number": 53,
-    "gp": 30,
+    "gp": 31,
     "goals": 1,
-    "assists": 16,
-    "points": 17,
-    "sog": 58,
+    "assists": 18,
+    "points": 19,
+    "sog": 63,
     "toiPerGame": 25.8
   },
   {
@@ -5624,12 +5656,12 @@
     "teamAbbr": "PHI",
     "position": "LW",
     "number": 27,
-    "gp": 33,
+    "gp": 34,
     "goals": 5,
     "assists": 6,
     "points": 11,
-    "sog": 35,
-    "toiPerGame": 13.7
+    "sog": 36,
+    "toiPerGame": 13.8
   },
   {
     "id": "nhl:4352732",
@@ -5688,12 +5720,12 @@
     "teamAbbr": "NYR",
     "position": "C",
     "number": 42,
-    "gp": 31,
+    "gp": 32,
     "goals": 1,
     "assists": 8,
     "points": 9,
-    "sog": 29,
-    "toiPerGame": 14.6
+    "sog": 30,
+    "toiPerGame": 14.4
   },
   {
     "id": "nhl:5080160",
@@ -5736,7 +5768,7 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 52,
-    "gp": 32,
+    "gp": 33,
     "goals": 3,
     "assists": 3,
     "points": 6,
@@ -5848,12 +5880,12 @@
     "teamAbbr": "NYI",
     "position": "LW",
     "number": 81,
-    "gp": 31,
-    "goals": 4,
+    "gp": 32,
+    "goals": 5,
     "assists": 3,
-    "points": 7,
-    "sog": 35,
-    "toiPerGame": 13.3
+    "points": 8,
+    "sog": 36,
+    "toiPerGame": 13.2
   },
   {
     "id": "nhl:5206840",
@@ -5896,11 +5928,11 @@
     "teamAbbr": "PHI",
     "position": "RW",
     "number": 74,
-    "gp": 25,
-    "goals": 5,
+    "gp": 26,
+    "goals": 6,
     "assists": 5,
-    "points": 10,
-    "sog": 53,
+    "points": 11,
+    "sog": 59,
     "toiPerGame": 15
   },
   {
@@ -6456,12 +6488,12 @@
     "teamAbbr": "NYR",
     "position": "C",
     "number": 71,
-    "gp": 27,
+    "gp": 28,
     "goals": 2,
     "assists": 6,
     "points": 8,
-    "sog": 27,
-    "toiPerGame": 14.9
+    "sog": 29,
+    "toiPerGame": 14.8
   },
   {
     "id": "nhl:2562624",
@@ -6520,11 +6552,11 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 22,
-    "gp": 33,
+    "gp": 34,
     "goals": 5,
     "assists": 11,
     "points": 16,
-    "sog": 59,
+    "sog": 61,
     "toiPerGame": 14.6
   },
   {
@@ -6600,11 +6632,11 @@
     "teamAbbr": "SJ",
     "position": "D",
     "number": 6,
-    "gp": 31,
-    "goals": 1,
-    "assists": 4,
-    "points": 5,
-    "sog": 34,
+    "gp": 32,
+    "goals": 2,
+    "assists": 6,
+    "points": 8,
+    "sog": 36,
     "toiPerGame": 18.9
   },
   {
@@ -6712,12 +6744,12 @@
     "teamAbbr": "LA",
     "position": "C",
     "number": 21,
-    "gp": 25,
+    "gp": 26,
     "goals": 3,
     "assists": 4,
     "points": 7,
-    "sog": 27,
-    "toiPerGame": 13.1
+    "sog": 33,
+    "toiPerGame": 13.3
   },
   {
     "id": "nhl:2562601",
@@ -6728,12 +6760,12 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 14,
-    "gp": 33,
+    "gp": 34,
     "goals": 2,
     "assists": 9,
     "points": 11,
-    "sog": 42,
-    "toiPerGame": 16.1
+    "sog": 43,
+    "toiPerGame": 16
   },
   {
     "id": "nhl:4378683",
@@ -6744,7 +6776,7 @@
     "teamAbbr": "NYR",
     "position": "D",
     "number": 5,
-    "gp": 23,
+    "gp": 24,
     "goals": 2,
     "assists": 5,
     "points": 7,
@@ -6776,12 +6808,12 @@
     "teamAbbr": "CAR",
     "position": "D",
     "number": 26,
-    "gp": 30,
+    "gp": 31,
     "goals": 7,
     "assists": 9,
     "points": 16,
-    "sog": 64,
-    "toiPerGame": 20.6
+    "sog": 65,
+    "toiPerGame": 20.7
   },
   {
     "id": "nhl:3904173",
@@ -6792,12 +6824,28 @@
     "teamAbbr": "CAR",
     "position": "C",
     "number": 20,
-    "gp": 30,
-    "goals": 16,
-    "assists": 25,
-    "points": 41,
-    "sog": 82,
+    "gp": 31,
+    "goals": 17,
+    "assists": 26,
+    "points": 43,
+    "sog": 84,
     "toiPerGame": 19.8
+  },
+  {
+    "id": "nhl:4697396",
+    "name": "Seth Jarvis",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Carolina Hurricanes",
+    "teamAbbr": "CAR",
+    "position": "C",
+    "number": 24,
+    "gp": 20,
+    "goals": 4,
+    "assists": 15,
+    "points": 19,
+    "sog": 50,
+    "toiPerGame": 17.3
   },
   {
     "id": "nhl:3041992",
@@ -6872,12 +6920,12 @@
     "teamAbbr": "CAR",
     "position": "D",
     "number": 4,
-    "gp": 30,
+    "gp": 31,
     "goals": 4,
-    "assists": 20,
-    "points": 24,
+    "assists": 22,
+    "points": 26,
     "sog": 55,
-    "toiPerGame": 17.9
+    "toiPerGame": 17.8
   },
   {
     "id": "nhl:3042055",
@@ -6920,12 +6968,12 @@
     "teamAbbr": "NYI",
     "position": "RW",
     "number": 92,
-    "gp": 31,
+    "gp": 32,
     "goals": 11,
     "assists": 11,
     "points": 22,
-    "sog": 52,
-    "toiPerGame": 18.1
+    "sog": 53,
+    "toiPerGame": 18.2
   },
   {
     "id": "nhl:4915344",
@@ -6936,11 +6984,11 @@
     "teamAbbr": "CGY",
     "position": "D",
     "number": 71,
-    "gp": 33,
+    "gp": 34,
     "goals": 3,
     "assists": 13,
     "points": 16,
-    "sog": 49,
+    "sog": 51,
     "toiPerGame": 20.7
   },
   {
@@ -7048,11 +7096,11 @@
     "teamAbbr": "CAR",
     "position": "LW",
     "number": 71,
-    "gp": 21,
+    "gp": 22,
     "goals": 5,
     "assists": 11,
     "points": 16,
-    "sog": 50,
+    "sog": 52,
     "toiPerGame": 14
   },
   {
@@ -7240,11 +7288,11 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 77,
-    "gp": 31,
+    "gp": 32,
     "goals": 3,
     "assists": 7,
     "points": 10,
-    "sog": 45,
+    "sog": 48,
     "toiPerGame": 18.5
   },
   {
@@ -7256,12 +7304,12 @@
     "teamAbbr": "PHI",
     "position": "RW",
     "number": 11,
-    "gp": 23,
+    "gp": 24,
     "goals": 7,
     "assists": 10,
     "points": 17,
-    "sog": 51,
-    "toiPerGame": 17.5
+    "sog": 54,
+    "toiPerGame": 17.4
   },
   {
     "id": "nhl:3114757",
@@ -7272,7 +7320,7 @@
     "teamAbbr": "PHI",
     "position": "D",
     "number": 6,
-    "gp": 33,
+    "gp": 34,
     "goals": 4,
     "assists": 8,
     "points": 12,
@@ -7304,11 +7352,11 @@
     "teamAbbr": "LA",
     "position": "LW",
     "number": 12,
-    "gp": 26,
+    "gp": 27,
     "goals": 7,
     "assists": 4,
     "points": 11,
-    "sog": 55,
+    "sog": 57,
     "toiPerGame": 15.5
   },
   {
@@ -7320,12 +7368,12 @@
     "teamAbbr": "PHI",
     "position": "C",
     "number": 46,
-    "gp": 33,
+    "gp": 34,
     "goals": 5,
     "assists": 11,
     "points": 16,
-    "sog": 60,
-    "toiPerGame": 17.9
+    "sog": 62,
+    "toiPerGame": 17.8
   },
   {
     "id": "nhl:5080220",
@@ -7400,11 +7448,11 @@
     "teamAbbr": "NYR",
     "position": "LW",
     "number": 24,
-    "gp": 31,
+    "gp": 32,
     "goals": 9,
     "assists": 8,
     "points": 17,
-    "sog": 61,
+    "sog": 62,
     "toiPerGame": 17.4
   },
   {
@@ -7480,7 +7528,7 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 73,
-    "gp": 35,
+    "gp": 36,
     "goals": 9,
     "assists": 11,
     "points": 20,
@@ -7496,11 +7544,11 @@
     "teamAbbr": "PHI",
     "position": "RW",
     "number": 71,
-    "gp": 32,
-    "goals": 6,
+    "gp": 33,
+    "goals": 9,
     "assists": 9,
-    "points": 15,
-    "sog": 67,
+    "points": 18,
+    "sog": 73,
     "toiPerGame": 17.1
   },
   {
@@ -7516,7 +7564,7 @@
     "goals": 4,
     "assists": 11,
     "points": 15,
-    "sog": 45,
+    "sog": 46,
     "toiPerGame": 17.8
   },
   {
@@ -7544,12 +7592,12 @@
     "teamAbbr": "NYI",
     "position": "RW",
     "number": 38,
-    "gp": 31,
+    "gp": 32,
     "goals": 9,
     "assists": 5,
     "points": 14,
-    "sog": 41,
-    "toiPerGame": 14.8
+    "sog": 42,
+    "toiPerGame": 14.9
   },
   {
     "id": "nhl:5157",
@@ -7608,11 +7656,11 @@
     "teamAbbr": "DET",
     "position": "LW",
     "number": 33,
-    "gp": 30,
+    "gp": 31,
     "goals": 9,
-    "assists": 11,
-    "points": 20,
-    "sog": 82,
+    "assists": 12,
+    "points": 21,
+    "sog": 83,
     "toiPerGame": 17.8
   },
   {
@@ -7672,11 +7720,11 @@
     "teamAbbr": "NYR",
     "position": "D",
     "number": 44,
-    "gp": 31,
-    "goals": 2,
-    "assists": 7,
-    "points": 9,
-    "sog": 46,
+    "gp": 32,
+    "goals": 3,
+    "assists": 8,
+    "points": 11,
+    "sog": 48,
     "toiPerGame": 21.4
   },
   {
@@ -7688,11 +7736,11 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 2,
-    "gp": 35,
-    "goals": 11,
-    "assists": 14,
-    "points": 25,
-    "sog": 81,
+    "gp": 36,
+    "goals": 12,
+    "assists": 15,
+    "points": 27,
+    "sog": 84,
     "toiPerGame": 18.6
   },
   {
@@ -7704,11 +7752,11 @@
     "teamAbbr": "CAR",
     "position": "LW",
     "number": 28,
-    "gp": 30,
+    "gp": 31,
     "goals": 2,
     "assists": 14,
     "points": 16,
-    "sog": 53,
+    "sog": 54,
     "toiPerGame": 12.9
   },
   {
@@ -7784,11 +7832,11 @@
     "teamAbbr": "CGY",
     "position": "D",
     "number": 37,
-    "gp": 32,
+    "gp": 33,
     "goals": 0,
     "assists": 6,
     "points": 6,
-    "sog": 32,
+    "sog": 34,
     "toiPerGame": 17.4
   },
   {
@@ -7800,12 +7848,12 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 17,
-    "gp": 33,
+    "gp": 34,
     "goals": 7,
     "assists": 8,
     "points": 15,
-    "sog": 51,
-    "toiPerGame": 17
+    "sog": 53,
+    "toiPerGame": 16.9
   },
   {
     "id": "nhl:5149186",
@@ -7880,11 +7928,11 @@
     "teamAbbr": "CGY",
     "position": "D",
     "number": 28,
-    "gp": 33,
+    "gp": 34,
     "goals": 3,
     "assists": 4,
     "points": 7,
-    "sog": 33,
+    "sog": 35,
     "toiPerGame": 21.3
   },
   {
@@ -7896,11 +7944,11 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 63,
-    "gp": 31,
+    "gp": 32,
     "goals": 3,
     "assists": 0,
     "points": 3,
-    "sog": 25,
+    "sog": 26,
     "toiPerGame": 10.3
   },
   {
@@ -7912,12 +7960,12 @@
     "teamAbbr": "CGY",
     "position": "D",
     "number": 19,
-    "gp": 33,
+    "gp": 34,
     "goals": 2,
     "assists": 11,
     "points": 13,
-    "sog": 56,
-    "toiPerGame": 18.6
+    "sog": 58,
+    "toiPerGame": 18.7
   },
   {
     "id": "nhl:5206642",
