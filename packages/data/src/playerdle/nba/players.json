@@ -1258,7 +1258,8 @@
     "team": "Phoenix Suns",
     "teamAbbr": "PHX",
     "position": "G",
-    "number": 5
+    "number": 5,
+    "numberBackfilled": true
   },
   {
     "id": "nba:3978",
@@ -2689,7 +2690,8 @@
     "team": "Brooklyn Nets",
     "teamAbbr": "BKN",
     "position": "G",
-    "number": 3
+    "number": 3,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4683689",
@@ -4911,7 +4913,8 @@
     "team": "Brooklyn Nets",
     "teamAbbr": "BKN",
     "position": "F",
-    "number": 25
+    "number": 25,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4702382",
