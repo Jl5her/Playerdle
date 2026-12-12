@@ -200,16 +200,6 @@
     "number": 12
   },
   {
-    "id": "nhl:4331611",
-    "name": "Alec Regula",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Edmonton Oilers",
-    "teamAbbr": "EDM",
-    "position": "D",
-    "number": 75
-  },
-  {
     "id": "nhl:3041970",
     "name": "Aleksander Barkov",
     "conference": "East",
@@ -1043,9 +1033,9 @@
     "id": "nhl:4697402",
     "name": "Braden Schneider",
     "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New York Rangers",
-    "teamAbbr": "NYR",
+    "division": "Atlantic Division",
+    "team": "Buffalo Sabres",
+    "teamAbbr": "BUF",
     "position": "D",
     "number": 4
   },
@@ -1688,16 +1678,6 @@
     "teamAbbr": "WPG",
     "position": "LW",
     "number": 45
-  },
-  {
-    "id": "nhl:5136696",
-    "name": "Cole McWard",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Toronto Maple Leafs",
-    "teamAbbr": "TOR",
-    "position": "D",
-    "number": 82
   },
   {
     "id": "nhl:4697392",
@@ -5120,6 +5100,16 @@
     "number": 61
   },
   {
+    "id": "nhl:5173109",
+    "name": "Maros Jedlicka",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Colorado Avalanche",
+    "teamAbbr": "COL",
+    "position": "C",
+    "number": 55
+  },
+  {
     "id": "nhl:4419778",
     "name": "Marshall Rifai",
     "conference": "East",
@@ -6730,16 +6720,6 @@
     "number": 71
   },
   {
-    "id": "nhl:4024985",
-    "name": "Riley Tufte",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "LW",
-    "number": 10
-  },
-  {
     "id": "nhl:4233637",
     "name": "Robert Thomas",
     "conference": "West",
@@ -6903,9 +6883,9 @@
     "id": "nhl:4378669",
     "name": "Ryan McLeod",
     "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Buffalo Sabres",
-    "teamAbbr": "BUF",
+    "division": "Metropolitan Division",
+    "team": "New York Rangers",
+    "teamAbbr": "NYR",
     "position": "C",
     "number": 71
   },
