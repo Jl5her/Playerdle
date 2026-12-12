@@ -1258,8 +1258,7 @@
     "team": "Phoenix Suns",
     "teamAbbr": "PHX",
     "position": "G",
-    "number": 5,
-    "numberBackfilled": true
+    "number": 5
   },
   {
     "id": "nba:3978",
@@ -2685,10 +2684,10 @@
   {
     "id": "nba:4277956",
     "name": "Jordan Poole",
-    "conference": "West",
-    "division": "Southwest",
-    "team": "New Orleans Pelicans",
-    "teamAbbr": "NO",
+    "conference": "East",
+    "division": "Atlantic",
+    "team": "Brooklyn Nets",
+    "teamAbbr": "BKN",
     "position": "G",
     "number": 3
   },
@@ -3615,12 +3614,13 @@
   {
     "id": "nba:4278104",
     "name": "Michael Porter Jr.",
-    "conference": "East",
-    "division": "Atlantic",
-    "team": "Brooklyn Nets",
-    "teamAbbr": "BKN",
+    "conference": "West",
+    "division": "Southwest",
+    "team": "New Orleans Pelicans",
+    "teamAbbr": "NO",
     "position": "F",
-    "number": 17
+    "number": 17,
+    "numberBackfilled": true
   },
   {
     "id": "nba:3147657",
@@ -4705,12 +4705,13 @@
   {
     "id": "nba:3907823",
     "name": "Terance Mann",
-    "conference": "East",
-    "division": "Atlantic",
-    "team": "Brooklyn Nets",
-    "teamAbbr": "BKN",
+    "conference": "West",
+    "division": "Southwest",
+    "team": "New Orleans Pelicans",
+    "teamAbbr": "NO",
     "position": "G",
-    "number": 14
+    "number": 14,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4432847",
@@ -4905,10 +4906,10 @@
   {
     "id": "nba:4397688",
     "name": "Trey Murphy III",
-    "conference": "West",
-    "division": "Southwest",
-    "team": "New Orleans Pelicans",
-    "teamAbbr": "NO",
+    "conference": "East",
+    "division": "Atlantic",
+    "team": "Brooklyn Nets",
+    "teamAbbr": "BKN",
     "position": "F",
     "number": 25
   },
