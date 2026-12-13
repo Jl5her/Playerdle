@@ -1472,6 +1472,16 @@
     "number": 23
   },
   {
+    "id": "nba:4397689",
+    "name": "Drew Peterson",
+    "conference": "East",
+    "division": "Central",
+    "team": "Chicago Bulls",
+    "teamAbbr": "CHI",
+    "position": "F",
+    "number": 13
+  },
+  {
     "id": "nba:4431695",
     "name": "Drew Timme",
     "conference": "West",
@@ -2690,8 +2700,7 @@
     "team": "Brooklyn Nets",
     "teamAbbr": "BKN",
     "position": "G",
-    "number": 3,
-    "numberBackfilled": true
+    "number": 12
   },
   {
     "id": "nba:4683689",
@@ -4913,8 +4922,7 @@
     "team": "Brooklyn Nets",
     "teamAbbr": "BKN",
     "position": "F",
-    "number": 25,
-    "numberBackfilled": true
+    "number": 7
   },
   {
     "id": "nba:4702382",
