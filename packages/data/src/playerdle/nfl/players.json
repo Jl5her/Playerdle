@@ -10,16 +10,6 @@
     "number": 1
   },
   {
-    "id": "nfl:4240585",
-    "name": "A.J. Epenesa",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Philadelphia Eagles",
-    "teamAbbr": "PHI",
-    "position": "DE",
-    "number": 57
-  },
-  {
     "id": "nfl:4905664",
     "name": "A.J. Haulcy",
     "conference": "AFC",
@@ -1487,7 +1477,7 @@
     "team": "Los Angeles Chargers",
     "teamAbbr": "LAC",
     "position": "CB",
-    "number": 36
+    "number": 46
   },
   {
     "id": "nfl:4870988",
@@ -4899,7 +4889,7 @@
     "team": "Philadelphia Eagles",
     "teamAbbr": "PHI",
     "position": "S",
-    "number": 21
+    "number": 38
   },
   {
     "id": "nfl:4578436",
@@ -5661,6 +5651,16 @@
     "teamAbbr": "CHI",
     "position": "DE",
     "number": 92
+  },
+  {
+    "id": "nfl:3917792",
+    "name": "Daniel Jones",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Atlanta Falcons",
+    "teamAbbr": "ATL",
+    "position": "QB",
+    "number": 6
   },
   {
     "id": "nfl:4695022",
@@ -9095,16 +9095,6 @@
     "number": 44
   },
   {
-    "id": "nfl:4691889",
-    "name": "Greg Desrosiers Jr.",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "New York Giants",
-    "teamAbbr": "NYG",
-    "position": "RB",
-    "number": 30
-  },
-  {
     "id": "nfl:4037235",
     "name": "Greg Dortch",
     "conference": "AFC",
@@ -9233,6 +9223,16 @@
     "teamAbbr": "ATL",
     "position": "LB",
     "number": 56
+  },
+  {
+    "id": "nfl:4040774",
+    "name": "Harrison Bryant",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Indianapolis Colts",
+    "teamAbbr": "IND",
+    "position": "TE",
+    "number": 83
   },
   {
     "id": "nfl:3055899",
@@ -10704,6 +10704,16 @@
     "teamAbbr": "JAX",
     "position": "WR",
     "number": 3
+  },
+  {
+    "id": "nfl:4722893",
+    "name": "Jaleel McLaughlin",
+    "conference": "AFC",
+    "division": "AFC West",
+    "team": "Los Angeles Chargers",
+    "teamAbbr": "LAC",
+    "position": "RB",
+    "number": 42
   },
   {
     "id": "nfl:4692835",
@@ -12717,6 +12727,16 @@
     "number": 71
   },
   {
+    "id": "nfl:4258485",
+    "name": "Jon Rhattigan",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Los Angeles Rams",
+    "teamAbbr": "LAR",
+    "position": "LB",
+    "number": 58
+  },
+  {
     "id": "nfl:3929936",
     "name": "Jon Runyan",
     "conference": "NFC",
@@ -13494,7 +13514,7 @@
     "team": "Atlanta Falcons",
     "teamAbbr": "ATL",
     "position": "LB",
-    "number": 46
+    "number": 42
   },
   {
     "id": "nfl:3044720",
@@ -13934,7 +13954,7 @@
     "team": "Kansas City Chiefs",
     "teamAbbr": "KC",
     "position": "PK",
-    "number": 42
+    "number": 25
   },
   {
     "id": "nfl:4682909",
@@ -14005,16 +14025,6 @@
     "teamAbbr": "WSH",
     "position": "LB",
     "number": 45
-  },
-  {
-    "id": "nfl:4035463",
-    "name": "K'Von Wallace",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Baltimore Ravens",
-    "teamAbbr": "BAL",
-    "position": "CB",
-    "number": 25
   },
   {
     "id": "nfl:2971573",
@@ -15948,6 +15958,16 @@
     "number": 49
   },
   {
+    "id": "nfl:4039057",
+    "name": "Lil'Jordan Humphrey",
+    "conference": "AFC",
+    "division": "AFC West",
+    "team": "Denver Broncos",
+    "teamAbbr": "DEN",
+    "position": "WR",
+    "number": 5
+  },
+  {
     "id": "nfl:4035448",
     "name": "Lloyd Cushenberry III",
     "conference": "AFC",
@@ -16916,7 +16936,7 @@
     "team": "Philadelphia Eagles",
     "teamAbbr": "PHI",
     "position": "LB",
-    "number": 90
+    "number": 43
   },
   {
     "id": "nfl:4432525",
@@ -21970,16 +21990,6 @@
     "number": 84
   },
   {
-    "id": "nfl:4426535",
-    "name": "Theo Wease Jr.",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Los Angeles Chargers",
-    "teamAbbr": "LAC",
-    "position": "WR",
-    "number": 82
-  },
-  {
     "id": "nfl:4360749",
     "name": "Thomas Booker IV",
     "conference": "AFC",
@@ -23717,7 +23727,7 @@
     "team": "Indianapolis Colts",
     "teamAbbr": "IND",
     "position": "OT",
-    "number": 69
+    "number": 73
   },
   {
     "id": "nfl:4429136",
