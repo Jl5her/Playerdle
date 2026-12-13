@@ -220,16 +220,6 @@
     "number": 41
   },
   {
-    "id": "nhl:5188331",
-    "name": "Aleksei Kolosov",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Philadelphia Flyers",
-    "teamAbbr": "PHI",
-    "position": "G",
-    "number": 35
-  },
-  {
     "id": "nhl:5188356",
     "name": "Alex Bump",
     "conference": "East",
@@ -810,6 +800,16 @@
     "number": 62
   },
   {
+    "id": "nhl:4697577",
+    "name": "Artur Akhtyamov",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Toronto Maple Leafs",
+    "teamAbbr": "TOR",
+    "position": "G",
+    "number": 70
+  },
+  {
     "id": "nhl:4576894",
     "name": "Arturs Silovs",
     "conference": "East",
@@ -960,6 +960,16 @@
     "number": 68
   },
   {
+    "id": "nhl:5216877",
+    "name": "Berkly Catton",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Seattle Kraken",
+    "teamAbbr": "SEA",
+    "position": "C",
+    "number": 27
+  },
+  {
     "id": "nhl:2563026",
     "name": "Blake Coleman",
     "conference": "West",
@@ -998,6 +1008,16 @@
     "teamAbbr": "MIN",
     "position": "RW",
     "number": 10
+  },
+  {
+    "id": "nhl:5048894",
+    "name": "Bobby McMann",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Seattle Kraken",
+    "teamAbbr": "SEA",
+    "position": "C",
+    "number": 74
   },
   {
     "id": "nhl:3939856",
@@ -1078,16 +1098,6 @@
     "teamAbbr": "VGK",
     "position": "RW",
     "number": 42
-  },
-  {
-    "id": "nhl:5291951",
-    "name": "Braeden Cootes",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Vancouver Canucks",
-    "teamAbbr": "VAN",
-    "position": "C",
-    "number": 86
   },
   {
     "id": "nhl:4996097",
@@ -1850,16 +1860,6 @@
     "number": 37
   },
   {
-    "id": "nhl:4319927",
-    "name": "Connor Mackey",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Chicago Blackhawks",
-    "teamAbbr": "CHI",
-    "position": "D",
-    "number": 15
-  },
-  {
     "id": "nhl:3895074",
     "name": "Connor McDavid",
     "conference": "West",
@@ -2450,6 +2450,16 @@
     "number": 71
   },
   {
+    "id": "nhl:5188389",
+    "name": "Dylan Roobroeck",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Anaheim Ducks",
+    "teamAbbr": "ANA",
+    "position": "C",
+    "number": 54
+  },
+  {
     "id": "nhl:4233878",
     "name": "Dylan Samberg",
     "conference": "West",
@@ -2508,6 +2518,16 @@
     "teamAbbr": "PIT",
     "position": "RW",
     "number": 59
+  },
+  {
+    "id": "nhl:3041994",
+    "name": "Elias Lindholm",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
+    "position": "C",
+    "number": 28
   },
   {
     "id": "nhl:5238086",
@@ -2660,6 +2680,16 @@
     "number": 65
   },
   {
+    "id": "nhl:4781548",
+    "name": "Erik Portillo",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Philadelphia Flyers",
+    "teamAbbr": "PHI",
+    "position": "G",
+    "number": 30
+  },
+  {
     "id": "nhl:3069352",
     "name": "Esa Lindell",
     "conference": "West",
@@ -2738,6 +2768,16 @@
     "teamAbbr": "COL",
     "position": "C",
     "number": 9
+  },
+  {
+    "id": "nhl:4233643",
+    "name": "Filip Chytil",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Vancouver Canucks",
+    "teamAbbr": "VAN",
+    "position": "C",
+    "number": 77
   },
   {
     "id": "nhl:2968772",
@@ -3520,6 +3560,16 @@
     "number": 96
   },
   {
+    "id": "nhl:4024950",
+    "name": "Jakob Chychrun",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Washington Capitals",
+    "teamAbbr": "WSH",
+    "position": "D",
+    "number": 6
+  },
+  {
     "id": "nhl:4565247",
     "name": "Jakob Pelletier",
     "conference": "East",
@@ -3760,6 +3810,16 @@
     "number": 70
   },
   {
+    "id": "nhl:4268771",
+    "name": "Jesper Bratt",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New Jersey Devils",
+    "teamAbbr": "NJ",
+    "position": "LW",
+    "number": 63
+  },
+  {
     "id": "nhl:4874737",
     "name": "Jesper Wallstedt",
     "conference": "West",
@@ -3968,6 +4028,16 @@
     "teamAbbr": "TOR",
     "position": "C",
     "number": 91
+  },
+  {
+    "id": "nhl:4587933",
+    "name": "Johnathan Kovacevic",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New Jersey Devils",
+    "teamAbbr": "NJ",
+    "position": "D",
+    "number": 8
   },
   {
     "id": "nhl:4233890",
@@ -4608,16 +4678,6 @@
     "teamAbbr": "WPG",
     "position": "LW",
     "number": 81
-  },
-  {
-    "id": "nhl:4329962",
-    "name": "Kyle Keyser",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "San Jose Sharks",
-    "teamAbbr": "SJ",
-    "position": "G",
-    "number": 85
   },
   {
     "id": "nhl:5517",
@@ -5710,6 +5770,16 @@
     "number": 44
   },
   {
+    "id": "nhl:4024868",
+    "name": "Mikhail Sergachev",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Utah Mammoth",
+    "teamAbbr": "UTA",
+    "position": "D",
+    "number": 98
+  },
+  {
     "id": "nhl:3899938",
     "name": "Mikko Rantanen",
     "conference": "West",
@@ -6078,6 +6148,16 @@
     "teamAbbr": "COL",
     "position": "C",
     "number": 10
+  },
+  {
+    "id": "nhl:5188490",
+    "name": "Nikita Grebenkin",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Philadelphia Flyers",
+    "teamAbbr": "PHI",
+    "position": "RW",
+    "number": 17
   },
   {
     "id": "nhl:5361658",
@@ -6628,6 +6708,16 @@
     "teamAbbr": "SJ",
     "position": "LW",
     "number": 13
+  },
+  {
+    "id": "nhl:5188344",
+    "name": "Quinn Finley",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New York Islanders",
+    "teamAbbr": "NYI",
+    "position": "RW",
+    "number": 12
   },
   {
     "id": "nhl:4320548",
@@ -8230,6 +8320,16 @@
     "number": 18
   },
   {
+    "id": "nhl:2562622",
+    "name": "Vladislav Namestnikov",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Winnipeg Jets",
+    "teamAbbr": "WPG",
+    "position": "C",
+    "number": 7
+  },
+  {
     "id": "nhl:4319940",
     "name": "Walker Duehr",
     "conference": "West",
@@ -8418,6 +8518,16 @@
     "teamAbbr": "CGY",
     "position": "C",
     "number": 17
+  },
+  {
+    "id": "nhl:5172808",
+    "name": "Yegor Sidorov",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New York Rangers",
+    "teamAbbr": "NYR",
+    "position": "RW",
+    "number": 57
   },
   {
     "id": "nhl:4781635",
