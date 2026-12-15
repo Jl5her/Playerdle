@@ -1910,16 +1910,6 @@
     "number": 33
   },
   {
-    "id": "nfl:2548591",
-    "name": "Billy Kilmer",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Washington Commanders",
-    "teamAbbr": "WSH",
-    "position": "RB",
-    "number": 17
-  },
-  {
     "id": "nfl:4685549",
     "name": "Billy Schrauth",
     "conference": "NFC",
@@ -2919,16 +2909,6 @@
     "teamAbbr": "SEA",
     "position": "S",
     "number": 9
-  },
-  {
-    "id": "nfl:2576702",
-    "name": "Bud Dupree",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Los Angeles Chargers",
-    "teamAbbr": "LAC",
-    "position": "LB",
-    "number": 48
   },
   {
     "id": "nfl:3127287",
@@ -4389,16 +4369,6 @@
     "teamAbbr": "NO",
     "position": "DT",
     "number": 52
-  },
-  {
-    "id": "nfl:4372030",
-    "name": "Christian Barmore",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New England Patriots",
-    "teamAbbr": "NE",
-    "position": "DT",
-    "number": 90
   },
   {
     "id": "nfl:4379778",
@@ -6521,16 +6491,6 @@
     "teamAbbr": "MIN",
     "position": "RB",
     "number": 21
-  },
-  {
-    "id": "nfl:4429007",
-    "name": "DeMonte Capehart",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Tampa Bay Buccaneers",
-    "teamAbbr": "TB",
-    "position": "DT",
-    "number": 90
   },
   {
     "id": "nfl:4250935",
@@ -9273,6 +9233,16 @@
     "teamAbbr": "ARI",
     "position": "WR",
     "number": 83
+  },
+  {
+    "id": "nfl:4372071",
+    "name": "Hassan Haskins",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
+    "position": "RB",
+    "number": 27
   },
   {
     "id": "nfl:4431214",
@@ -15408,6 +15378,16 @@
     "number": 54
   },
   {
+    "id": "nfl:4035817",
+    "name": "Krys Barnes",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
+    "position": "LB",
+    "number": 43
+  },
+  {
     "id": "nfl:4373079",
     "name": "KT Leveston",
     "conference": "AFC",
@@ -19416,8 +19396,7 @@
     "team": "Chicago Bears",
     "teamAbbr": "CHI",
     "position": "TE",
-    "number": 80,
-    "numberBackfilled": true
+    "number": 80
   },
   {
     "id": "nfl:4360378",
@@ -20028,6 +20007,16 @@
     "teamAbbr": "PHI",
     "position": "CB",
     "number": 2
+  },
+  {
+    "id": "nfl:4605858",
+    "name": "Rivaldo Fairweather",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Chicago Bears",
+    "teamAbbr": "CHI",
+    "position": "TE",
+    "number": 86
   },
   {
     "id": "nfl:4568490",
@@ -22180,6 +22169,16 @@
     "number": 85
   },
   {
+    "id": "nfl:4683450",
+    "name": "Tommy Akingbesote",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New England Patriots",
+    "teamAbbr": "NE",
+    "position": "DT",
+    "number": 96
+  },
+  {
     "id": "nfl:4240391",
     "name": "Tommy DeVito",
     "conference": "AFC",
@@ -23450,6 +23449,16 @@
     "number": 90
   },
   {
+    "id": "nfl:4426374",
+    "name": "Tyrique Stevenson Sr.",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "Miami Dolphins",
+    "teamAbbr": "MIA",
+    "position": "CB",
+    "number": 29
+  },
+  {
     "id": "nfl:14163",
     "name": "Tyrod Taylor",
     "conference": "NFC",
@@ -24208,6 +24217,16 @@
     "teamAbbr": "ATL",
     "position": "DE",
     "number": 55
+  },
+  {
+    "id": "nfl:4426332",
+    "name": "Zacch Pickens",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Atlanta Falcons",
+    "teamAbbr": "ATL",
+    "position": "DT",
+    "number": 93
   },
   {
     "id": "nfl:3915282",
