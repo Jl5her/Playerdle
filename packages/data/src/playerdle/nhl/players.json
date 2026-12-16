@@ -220,6 +220,16 @@
     "number": 41
   },
   {
+    "id": "nhl:5188331",
+    "name": "Aleksei Kolosov",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Philadelphia Flyers",
+    "teamAbbr": "PHI",
+    "position": "G",
+    "number": 35
+  },
+  {
     "id": "nhl:5188356",
     "name": "Alex Bump",
     "conference": "East",
@@ -408,16 +418,6 @@
     "teamAbbr": "CAR",
     "position": "D",
     "number": 21
-  },
-  {
-    "id": "nhl:4024861",
-    "name": "Alexander Nylander",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Calgary Flames",
-    "teamAbbr": "CGY",
-    "position": "LW",
-    "number": 93
   },
   {
     "id": "nhl:4587854",
@@ -800,16 +800,6 @@
     "number": 62
   },
   {
-    "id": "nhl:4697577",
-    "name": "Artur Akhtyamov",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Toronto Maple Leafs",
-    "teamAbbr": "TOR",
-    "position": "G",
-    "number": 70
-  },
-  {
     "id": "nhl:4576894",
     "name": "Arturs Silovs",
     "conference": "East",
@@ -858,6 +848,16 @@
     "teamAbbr": "TOR",
     "position": "C",
     "number": 34
+  },
+  {
+    "id": "nhl:5188613",
+    "name": "Aydar Suniev",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Calgary Flames",
+    "teamAbbr": "CGY",
+    "position": "LW",
+    "number": 61
   },
   {
     "id": "nhl:3069411",
@@ -1378,16 +1378,6 @@
     "teamAbbr": "BUF",
     "position": "D",
     "number": 82
-  },
-  {
-    "id": "nhl:4220707",
-    "name": "Calle Rosen",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "D",
-    "number": 43
   },
   {
     "id": "nhl:5149210",
@@ -2700,16 +2690,6 @@
     "number": 65
   },
   {
-    "id": "nhl:4781548",
-    "name": "Erik Portillo",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Philadelphia Flyers",
-    "teamAbbr": "PHI",
-    "position": "G",
-    "number": 30
-  },
-  {
     "id": "nhl:3069352",
     "name": "Esa Lindell",
     "conference": "West",
@@ -3168,6 +3148,16 @@
     "teamAbbr": "WSH",
     "position": "LW",
     "number": 62
+  },
+  {
+    "id": "nhl:4697784",
+    "name": "Ilya Solovyov",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Pittsburgh Penguins",
+    "teamAbbr": "PIT",
+    "position": "D",
+    "number": 7
   },
   {
     "id": "nhl:3151981",
@@ -5970,16 +5960,6 @@
     "number": 29
   },
   {
-    "id": "nhl:3067860",
-    "name": "Nathan Walker",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "LW",
-    "number": 26
-  },
-  {
     "id": "nhl:5349",
     "name": "Nazem Kadri",
     "conference": "West",
@@ -6006,6 +5986,16 @@
     "division": "Pacific Division",
     "team": "Vegas Golden Knights",
     "teamAbbr": "VGK",
+    "position": "C",
+    "number": 26
+  },
+  {
+    "id": "nhl:4588746",
+    "name": "Nick Abruzzese",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
     "position": "C",
     "number": 26
   },
@@ -6958,16 +6948,6 @@
     "teamAbbr": "DAL",
     "position": "C",
     "number": 24
-  },
-  {
-    "id": "nhl:4697718",
-    "name": "Rory Kerins",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Calgary Flames",
-    "teamAbbr": "CGY",
-    "position": "C",
-    "number": 6
   },
   {
     "id": "nhl:4392471",
@@ -8278,16 +8258,6 @@
     "teamAbbr": "VGK",
     "position": "D",
     "number": 74
-  },
-  {
-    "id": "nhl:5188415",
-    "name": "Viljami Marjala",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Edmonton Oilers",
-    "teamAbbr": "EDM",
-    "position": "LW",
-    "number": 57
   },
   {
     "id": "nhl:3151137",
