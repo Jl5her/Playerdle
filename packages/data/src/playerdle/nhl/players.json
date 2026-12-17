@@ -960,16 +960,6 @@
     "number": 59
   },
   {
-    "id": "nhl:5229158",
-    "name": "Ben Steeves",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "LW",
-    "number": 68
-  },
-  {
     "id": "nhl:5216877",
     "name": "Berkly Catton",
     "conference": "West",
@@ -1178,6 +1168,16 @@
     "teamAbbr": "VGK",
     "position": "D",
     "number": 3
+  },
+  {
+    "id": "nhl:4392769",
+    "name": "Brayden Pachal",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Calgary Flames",
+    "teamAbbr": "CGY",
+    "position": "D",
+    "number": 94
   },
   {
     "id": "nhl:3151187",
@@ -2708,16 +2708,6 @@
     "teamAbbr": "CHI",
     "position": "D",
     "number": 38
-  },
-  {
-    "id": "nhl:4697691",
-    "name": "Ethan Edwards",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "D",
-    "number": 73
   },
   {
     "id": "nhl:4996093",
@@ -5360,6 +5350,16 @@
     "number": 27
   },
   {
+    "id": "nhl:5275521",
+    "name": "Matt DiMarsico",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Colorado Avalanche",
+    "teamAbbr": "COL",
+    "position": "C",
+    "number": 14
+  },
+  {
     "id": "nhl:5161",
     "name": "Matt Duchene",
     "conference": "West",
@@ -7850,6 +7850,16 @@
     "number": 77
   },
   {
+    "id": "nhl:5103595",
+    "name": "Topias Vilen",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New Jersey Devils",
+    "teamAbbr": "NJ",
+    "position": "D",
+    "number": 38
+  },
+  {
     "id": "nhl:3900169",
     "name": "Travis Konecny",
     "conference": "East",
@@ -8172,10 +8182,10 @@
   {
     "id": "nhl:5188334",
     "name": "Victor Mancini",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Vancouver Canucks",
-    "teamAbbr": "VAN",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "New York Rangers",
+    "teamAbbr": "NYR",
     "position": "D",
     "number": 90
   },
@@ -8218,16 +8228,6 @@
     "teamAbbr": "DET",
     "position": "LW",
     "number": 33
-  },
-  {
-    "id": "nhl:5302588",
-    "name": "Viliam Kmec",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Vegas Golden Knights",
-    "teamAbbr": "VGK",
-    "position": "D",
-    "number": 74
   },
   {
     "id": "nhl:3151137",
@@ -8282,10 +8282,10 @@
   {
     "id": "nhl:4874915",
     "name": "Vincent Iorio",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New York Rangers",
-    "teamAbbr": "NYR",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Vancouver Canucks",
+    "teamAbbr": "VAN",
     "position": "D",
     "number": 6
   },
