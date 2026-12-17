@@ -4775,11 +4775,12 @@
     "id": "nfl:4367775",
     "name": "Colby Sorsdal",
     "conference": "NFC",
-    "division": "NFC South",
-    "team": "New Orleans Saints",
-    "teamAbbr": "NO",
+    "division": "NFC North",
+    "team": "Detroit Lions",
+    "teamAbbr": "DET",
     "position": "OT",
-    "number": 67
+    "number": 67,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4567224",
@@ -5791,16 +5792,6 @@
     "teamAbbr": "NE",
     "position": "DT",
     "number": 99
-  },
-  {
-    "id": "nfl:2983509",
-    "name": "Dare Ogunbowale",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Houston Texans",
-    "teamAbbr": "HOU",
-    "position": "RB",
-    "number": 23
   },
   {
     "id": "nfl:4401805",
@@ -13405,6 +13396,16 @@
     "teamAbbr": "MIN",
     "position": "TE",
     "number": 84
+  },
+  {
+    "id": "nfl:5094042",
+    "name": "Josh Pitsenberger",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Houston Texans",
+    "teamAbbr": "HOU",
+    "position": "RB",
+    "number": 31
   },
   {
     "id": "nfl:4258198",
