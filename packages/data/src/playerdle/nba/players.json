@@ -3,11 +3,12 @@
     "id": "nba:3064290",
     "name": "Aaron Gordon",
     "conference": "West",
-    "division": "Northwest",
-    "team": "Denver Nuggets",
-    "teamAbbr": "DEN",
+    "division": "Pacific",
+    "team": "LA Clippers",
+    "teamAbbr": "LAC",
     "position": "F",
-    "number": 32
+    "number": 32,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4396909",
@@ -1258,7 +1259,8 @@
     "team": "Phoenix Suns",
     "teamAbbr": "PHX",
     "position": "G",
-    "number": 5
+    "number": 5,
+    "numberBackfilled": true
   },
   {
     "id": "nba:3978",
@@ -1314,11 +1316,12 @@
     "id": "nba:3936099",
     "name": "Derrick Jones Jr.",
     "conference": "West",
-    "division": "Pacific",
-    "team": "LA Clippers",
-    "teamAbbr": "LAC",
+    "division": "Northwest",
+    "team": "Denver Nuggets",
+    "teamAbbr": "DEN",
     "position": "F",
-    "number": 5
+    "number": 5,
+    "numberBackfilled": true
   },
   {
     "id": "nba:3078576",
@@ -3194,11 +3197,12 @@
     "id": "nba:2991139",
     "name": "Kris Dunn",
     "conference": "West",
-    "division": "Pacific",
-    "team": "LA Clippers",
-    "teamAbbr": "LAC",
+    "division": "Northwest",
+    "team": "Denver Nuggets",
+    "teamAbbr": "DEN",
     "position": "G",
-    "number": 8
+    "number": 8,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4594326",
@@ -4384,11 +4388,12 @@
     "id": "nba:4066648",
     "name": "Rui Hachimura",
     "conference": "West",
-    "division": "Pacific",
-    "team": "LA Clippers",
-    "teamAbbr": "LAC",
+    "division": "Northwest",
+    "team": "Denver Nuggets",
+    "teamAbbr": "DEN",
     "position": "F",
-    "number": 28
+    "number": 28,
+    "numberBackfilled": true
   },
   {
     "id": "nba:5107157",
@@ -5224,11 +5229,12 @@
     "id": "nba:4431690",
     "name": "Zeke Nnaji",
     "conference": "West",
-    "division": "Northwest",
-    "team": "Denver Nuggets",
-    "teamAbbr": "DEN",
+    "division": "Pacific",
+    "team": "LA Clippers",
+    "teamAbbr": "LAC",
     "position": "F",
-    "number": 22
+    "number": 22,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4433137",
