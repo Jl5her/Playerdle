@@ -137,7 +137,7 @@
     "ovr": 74,
     "spd": 89,
     "awr": 74,
-    "str": 80
+    "str": 79
   },
   {
     "id": "nfl:3052587",
@@ -190,9 +190,9 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 24,
-    "ovr": 84,
+    "ovr": 86,
     "spd": 93,
-    "awr": 84,
+    "awr": 87,
     "str": 75
   },
   {
@@ -330,9 +330,9 @@
     "teamAbbr": "CAR",
     "position": "QB",
     "number": 9,
-    "ovr": 84,
+    "ovr": 85,
     "spd": 87,
-    "awr": 85,
+    "awr": 86,
     "str": 54
   },
   {
@@ -358,10 +358,24 @@
     "teamAbbr": "HOU",
     "position": "QB",
     "number": 7,
-    "ovr": 90,
+    "ovr": 89,
     "spd": 82,
     "awr": 87,
     "str": 61
+  },
+  {
+    "id": "nfl:4243331",
+    "name": "Cade Otton",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Tampa Bay Buccaneers",
+    "teamAbbr": "TB",
+    "position": "TE",
+    "number": 88,
+    "ovr": 76,
+    "spd": 81,
+    "awr": 81,
+    "str": 77
   },
   {
     "id": "nfl:4431611",
@@ -484,7 +498,7 @@
     "teamAbbr": "NO",
     "position": "WR",
     "number": 12,
-    "ovr": 90,
+    "ovr": 91,
     "spd": 93,
     "awr": 92,
     "str": 59
@@ -554,7 +568,7 @@
     "teamAbbr": "CAR",
     "position": "RB",
     "number": 30,
-    "ovr": 91,
+    "ovr": 92,
     "spd": 91,
     "awr": 96,
     "str": 75
@@ -680,7 +694,7 @@
     "teamAbbr": "HOU",
     "position": "TE",
     "number": 86,
-    "ovr": 88,
+    "ovr": 87,
     "spd": 84,
     "awr": 95,
     "str": 76
@@ -1005,7 +1019,7 @@
     "number": 10,
     "ovr": 80,
     "spd": 89,
-    "awr": 83,
+    "awr": 82,
     "str": 79
   },
   {
@@ -1073,7 +1087,7 @@
     "teamAbbr": "NYJ",
     "position": "QB",
     "number": 7,
-    "ovr": 77,
+    "ovr": 76,
     "spd": 84,
     "awr": 77,
     "str": 58
@@ -1115,7 +1129,7 @@
     "teamAbbr": "CLE",
     "position": "TE",
     "number": 44,
-    "ovr": 82,
+    "ovr": 83,
     "spd": 84,
     "awr": 87,
     "str": 75
@@ -1129,10 +1143,24 @@
     "teamAbbr": "NE",
     "position": "TE",
     "number": 85,
-    "ovr": 84,
+    "ovr": 85,
     "spd": 85,
-    "awr": 86,
+    "awr": 89,
     "str": 75
+  },
+  {
+    "id": "nfl:4372561",
+    "name": "Isaac Guerendo",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "San Francisco 49ers",
+    "teamAbbr": "SF",
+    "position": "RB",
+    "number": 31,
+    "ovr": 72,
+    "spd": 92,
+    "awr": 72,
+    "str": 71
   },
   {
     "id": "nfl:4361050",
@@ -1143,9 +1171,9 @@
     "teamAbbr": "NYG",
     "position": "TE",
     "number": 9,
-    "ovr": 85,
+    "ovr": 88,
     "spd": 87,
-    "awr": 89,
+    "awr": 94,
     "str": 66
   },
   {
@@ -1227,7 +1255,7 @@
     "teamAbbr": "WSH",
     "position": "RB",
     "number": 22,
-    "ovr": 80,
+    "ovr": 81,
     "spd": 92,
     "awr": 83,
     "str": 67
@@ -1303,20 +1331,6 @@
     "str": 62
   },
   {
-    "id": "nfl:4722893",
-    "name": "Jaleel McLaughlin",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Los Angeles Chargers",
-    "teamAbbr": "LAC",
-    "position": "RB",
-    "number": 42,
-    "ovr": 73,
-    "spd": 92,
-    "awr": 73,
-    "str": 66
-  },
-  {
     "id": "nfl:4695883",
     "name": "Jalen Coker",
     "conference": "NFC",
@@ -1325,7 +1339,7 @@
     "teamAbbr": "CAR",
     "position": "WR",
     "number": 18,
-    "ovr": 80,
+    "ovr": 81,
     "spd": 91,
     "awr": 85,
     "str": 63
@@ -1367,9 +1381,9 @@
     "teamAbbr": "BUF",
     "position": "RB",
     "number": 4,
-    "ovr": 92,
+    "ovr": 93,
     "spd": 93,
-    "awr": 91,
+    "awr": 94,
     "str": 67
   },
   {
@@ -1591,9 +1605,9 @@
     "teamAbbr": "IND",
     "position": "RB",
     "number": 28,
-    "ovr": 93,
+    "ovr": 91,
     "spd": 94,
-    "awr": 94,
+    "awr": 91,
     "str": 82
   },
   {
@@ -1633,9 +1647,9 @@
     "teamAbbr": "GB",
     "position": "QB",
     "number": 10,
-    "ovr": 89,
+    "ovr": 90,
     "spd": 85,
-    "awr": 86,
+    "awr": 88,
     "str": 62
   },
   {
@@ -1661,9 +1675,9 @@
     "teamAbbr": "BUF",
     "position": "QB",
     "number": 17,
-    "ovr": 96,
+    "ovr": 97,
     "spd": 89,
-    "awr": 96,
+    "awr": 97,
     "str": 81
   },
   {
@@ -1677,7 +1691,7 @@
     "number": 12,
     "ovr": 81,
     "spd": 90,
-    "awr": 82,
+    "awr": 81,
     "str": 51
   },
   {
@@ -1717,9 +1731,9 @@
     "teamAbbr": "LAC",
     "position": "QB",
     "number": 10,
-    "ovr": 76,
+    "ovr": 77,
     "spd": 88,
-    "awr": 63,
+    "awr": 70,
     "str": 71
   },
   {
@@ -1759,10 +1773,10 @@
     "teamAbbr": "SF",
     "position": "RB",
     "number": 26,
-    "ovr": 75,
+    "ovr": 76,
     "spd": 91,
-    "awr": 78,
-    "str": 79
+    "awr": 79,
+    "str": 80
   },
   {
     "id": "nfl:4819231",
@@ -1801,9 +1815,9 @@
     "teamAbbr": "CLE",
     "position": "WR",
     "number": 1,
-    "ovr": 79,
+    "ovr": 80,
     "spd": 91,
-    "awr": 77,
+    "awr": 78,
     "str": 70
   },
   {
@@ -1861,20 +1875,6 @@
     "spd": 89,
     "awr": 83,
     "str": 70
-  },
-  {
-    "id": "nfl:5083315",
-    "name": "Kenyon Sadiq",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New York Jets",
-    "teamAbbr": "NYJ",
-    "position": "TE",
-    "number": 16,
-    "ovr": 76,
-    "spd": 91,
-    "awr": 66,
-    "str": 76
   },
   {
     "id": "nfl:4635008",
@@ -1959,20 +1959,6 @@
     "spd": 90,
     "awr": 77,
     "str": 71
-  },
-  {
-    "id": "nfl:3917315",
-    "name": "Kyler Murray",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Minnesota Vikings",
-    "teamAbbr": "MIN",
-    "position": "QB",
-    "number": 1,
-    "ovr": 74,
-    "spd": 92,
-    "awr": 47,
-    "str": 59
   },
   {
     "id": "nfl:4430737",
@@ -2095,9 +2081,9 @@
     "teamAbbr": "NYG",
     "position": "WR",
     "number": 1,
-    "ovr": 88,
+    "ovr": 87,
     "spd": 96,
-    "awr": 88,
+    "awr": 85,
     "str": 66
   },
   {
@@ -2123,7 +2109,7 @@
     "teamAbbr": "BAL",
     "position": "TE",
     "number": 89,
-    "ovr": 86,
+    "ovr": 84,
     "spd": 87,
     "awr": 85,
     "str": 81
@@ -2165,7 +2151,7 @@
     "teamAbbr": "GB",
     "position": "WR",
     "number": 0,
-    "ovr": 84,
+    "ovr": 85,
     "spd": 95,
     "awr": 89,
     "str": 61
@@ -2221,7 +2207,7 @@
     "teamAbbr": "PIT",
     "position": "WR",
     "number": 11,
-    "ovr": 81,
+    "ovr": 80,
     "spd": 88,
     "awr": 83,
     "str": 71
@@ -2249,7 +2235,7 @@
     "teamAbbr": "SF",
     "position": "WR",
     "number": 5,
-    "ovr": 91,
+    "ovr": 90,
     "spd": 88,
     "awr": 96,
     "str": 78
@@ -2361,9 +2347,9 @@
     "teamAbbr": "KC",
     "position": "QB",
     "number": 15,
-    "ovr": 95,
+    "ovr": 94,
     "spd": 85,
-    "awr": 98,
+    "awr": 96,
     "str": 70
   },
   {
@@ -2515,9 +2501,9 @@
     "teamAbbr": "PIT",
     "position": "RB",
     "number": 13,
-    "ovr": 81,
+    "ovr": 80,
     "spd": 89,
-    "awr": 79,
+    "awr": 77,
     "str": 75
   },
   {
@@ -2633,6 +2619,20 @@
     "str": 81
   },
   {
+    "id": "nfl:4432762",
+    "name": "Shedeur Sanders",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
+    "position": "QB",
+    "number": 2,
+    "ovr": 74,
+    "spd": 81,
+    "awr": 68,
+    "str": 65
+  },
+  {
     "id": "nfl:2976212",
     "name": "Stefon Diggs",
     "conference": "NFC",
@@ -2641,7 +2641,7 @@
     "teamAbbr": "WSH",
     "position": "WR",
     "number": 3,
-    "ovr": 85,
+    "ovr": 84,
     "spd": 88,
     "awr": 83,
     "str": 62
@@ -2725,7 +2725,7 @@
     "teamAbbr": "CAR",
     "position": "WR",
     "number": 4,
-    "ovr": 87,
+    "ovr": 88,
     "spd": 89,
     "awr": 89,
     "str": 76
@@ -2811,7 +2811,7 @@
     "number": 16,
     "ovr": 87,
     "spd": 89,
-    "awr": 84,
+    "awr": 85,
     "str": 69
   },
   {
@@ -2851,7 +2851,7 @@
     "teamAbbr": "GB",
     "position": "TE",
     "number": 85,
-    "ovr": 87,
+    "ovr": 86,
     "spd": 88,
     "awr": 96,
     "str": 76
@@ -2991,9 +2991,9 @@
     "teamAbbr": "SEA",
     "position": "RB",
     "number": 26,
-    "ovr": 83,
+    "ovr": 84,
     "spd": 88,
-    "awr": 82,
+    "awr": 84,
     "str": 79
   },
   {
