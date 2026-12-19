@@ -1420,6 +1420,16 @@
     "number": 63
   },
   {
+    "id": "nfl:4242229",
+    "name": "Austin Deculus",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Houston Texans",
+    "teamAbbr": "HOU",
+    "position": "OT",
+    "number": 73
+  },
+  {
     "id": "nfl:3068267",
     "name": "Austin Ekeler",
     "conference": "NFC",
@@ -1690,16 +1700,6 @@
     "number": 70
   },
   {
-    "id": "nfl:4431210",
-    "name": "Beaux Collins",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Atlanta Falcons",
-    "teamAbbr": "ATL",
-    "position": "WR",
-    "number": 88
-  },
-  {
     "id": "nfl:4567175",
     "name": "Beaux Limmer",
     "conference": "NFC",
@@ -1958,16 +1958,6 @@
     "teamAbbr": "TB",
     "position": "G",
     "number": 75
-  },
-  {
-    "id": "nfl:5151810",
-    "name": "Bishop Fitzgerald",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Pittsburgh Steelers",
-    "teamAbbr": "PIT",
-    "position": "S",
-    "number": 39
   },
   {
     "id": "nfl:4429111",
@@ -17346,6 +17336,16 @@
     "number": 0
   },
   {
+    "id": "nfl:4571597",
+    "name": "Matthew Hayball",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Atlanta Falcons",
+    "teamAbbr": "ATL",
+    "position": "P",
+    "number": 39
+  },
+  {
     "id": "nfl:12483",
     "name": "Matthew Stafford",
     "conference": "NFC",
@@ -17574,6 +17574,16 @@
     "teamAbbr": "TEN",
     "position": "CB",
     "number": 21
+  },
+  {
+    "id": "nfl:3123052",
+    "name": "Michael Badgley",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Pittsburgh Steelers",
+    "teamAbbr": "PIT",
+    "position": "PK",
+    "number": 32
   },
   {
     "id": "nfl:4034704",
@@ -21754,6 +21764,16 @@
     "teamAbbr": "GB",
     "position": "TE",
     "number": 84
+  },
+  {
+    "id": "nfl:4696736",
+    "name": "Tanner Brown",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "New Orleans Saints",
+    "teamAbbr": "NO",
+    "position": "PK",
+    "number": 46
   },
   {
     "id": "nfl:3050481",
