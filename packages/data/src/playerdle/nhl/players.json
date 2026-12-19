@@ -350,16 +350,6 @@
     "number": 7
   },
   {
-    "id": "nhl:4419815",
-    "name": "Alex Steeves",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Boston Bruins",
-    "teamAbbr": "BOS",
-    "position": "C",
-    "number": 21
-  },
-  {
     "id": "nhl:3114766",
     "name": "Alex Tuch",
     "conference": "East",
@@ -1448,6 +1438,16 @@
     "teamAbbr": "VAN",
     "position": "D",
     "number": 51
+  },
+  {
+    "id": "nhl:5216932",
+    "name": "Carter George",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Los Angeles Kings",
+    "teamAbbr": "LA",
+    "position": "G",
+    "number": 40
   },
   {
     "id": "nhl:4064582",
@@ -2760,6 +2760,16 @@
     "number": 71
   },
   {
+    "id": "nhl:4874738",
+    "name": "Fabian Lysell",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Colorado Avalanche",
+    "teamAbbr": "COL",
+    "position": "RW",
+    "number": 23
+  },
+  {
     "id": "nhl:4587837",
     "name": "Fabian Zetterlund",
     "conference": "East",
@@ -2980,16 +2990,6 @@
     "number": 8
   },
   {
-    "id": "nhl:3942352",
-    "name": "Glenn Gawdin",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New York Rangers",
-    "teamAbbr": "NYR",
-    "position": "C",
-    "number": 15
-  },
-  {
     "id": "nhl:5310523",
     "name": "Gregor Biber",
     "conference": "West",
@@ -3068,6 +3068,16 @@
     "teamAbbr": "PIT",
     "position": "C",
     "number": 22
+  },
+  {
+    "id": "nhl:4233705",
+    "name": "Henri Jokiharju",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
+    "position": "D",
+    "number": 20
   },
   {
     "id": "nhl:4997138",
@@ -4362,12 +4372,13 @@
   {
     "id": "nhl:4063605",
     "name": "Justin Brazeau",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Pittsburgh Penguins",
-    "teamAbbr": "PIT",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Edmonton Oilers",
+    "teamAbbr": "EDM",
     "position": "RW",
-    "number": 16
+    "number": 16,
+    "numberBackfilled": true
   },
   {
     "id": "nhl:4894355",
@@ -5950,6 +5961,16 @@
     "number": 29
   },
   {
+    "id": "nhl:3067860",
+    "name": "Nathan Walker",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "St. Louis Blues",
+    "teamAbbr": "STL",
+    "position": "LW",
+    "number": 26
+  },
+  {
     "id": "nhl:5349",
     "name": "Nazem Kadri",
     "conference": "West",
@@ -5988,16 +6009,6 @@
     "teamAbbr": "WPG",
     "position": "C",
     "number": 72
-  },
-  {
-    "id": "nhl:4781550",
-    "name": "Nick Blankenburg",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Toronto Maple Leafs",
-    "teamAbbr": "TOR",
-    "position": "D",
-    "number": 3
   },
   {
     "id": "nhl:2563027",
@@ -6478,16 +6489,6 @@
     "teamAbbr": "NYI",
     "position": "LW",
     "number": 81
-  },
-  {
-    "id": "nhl:5149239",
-    "name": "Oscar Fisker Molgaard",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Seattle Kraken",
-    "teamAbbr": "SEA",
-    "position": "C",
-    "number": 78
   },
   {
     "id": "nhl:4894398",
