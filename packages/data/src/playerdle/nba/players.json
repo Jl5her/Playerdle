@@ -808,8 +808,7 @@
     "team": "Los Angeles Lakers",
     "teamAbbr": "LAL",
     "position": "C",
-    "number": 20,
-    "numberBackfilled": true
+    "number": 20
   },
   {
     "id": "nba:5061568",
@@ -1320,8 +1319,7 @@
     "team": "Denver Nuggets",
     "teamAbbr": "DEN",
     "position": "F",
-    "number": 5,
-    "numberBackfilled": true
+    "number": 24
   },
   {
     "id": "nba:3078576",
@@ -3201,8 +3199,7 @@
     "team": "Denver Nuggets",
     "teamAbbr": "DEN",
     "position": "G",
-    "number": 8,
-    "numberBackfilled": true
+    "number": 22
   },
   {
     "id": "nba:4594326",
@@ -4045,16 +4042,6 @@
     "number": 17
   },
   {
-    "id": "nba:4593049",
-    "name": "Orlando Robinson",
-    "conference": "East",
-    "division": "Central",
-    "team": "Chicago Bulls",
-    "teamAbbr": "CHI",
-    "position": "C",
-    "number": 0
-  },
-  {
     "id": "nba:4432827",
     "name": "Oscar Tshiebwe",
     "conference": "West",
@@ -4265,6 +4252,16 @@
     "number": 41
   },
   {
+    "id": "nba:4684443",
+    "name": "Rafael Castro",
+    "conference": "East",
+    "division": "Southeast",
+    "team": "Atlanta Hawks",
+    "teamAbbr": "ATL",
+    "position": "F",
+    "number": 30
+  },
+  {
     "id": "nba:5105977",
     "name": "Rasheer Fleming",
     "conference": "West",
@@ -4392,8 +4389,7 @@
     "team": "Denver Nuggets",
     "teamAbbr": "DEN",
     "position": "F",
-    "number": 28,
-    "numberBackfilled": true
+    "number": 8
   },
   {
     "id": "nba:5107157",
