@@ -3541,6 +3541,16 @@
     "number": 49
   },
   {
+    "id": "nfl:4243923",
+    "name": "Cameron Sample",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Indianapolis Colts",
+    "teamAbbr": "IND",
+    "position": "DE",
+    "number": 69
+  },
+  {
     "id": "nfl:4361510",
     "name": "Cameron Thomas",
     "conference": "NFC",
@@ -3579,16 +3589,6 @@
     "teamAbbr": "BAL",
     "position": "LB",
     "number": 48
-  },
-  {
-    "id": "nfl:3051911",
-    "name": "Carl Lawson",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Indianapolis Colts",
-    "teamAbbr": "IND",
-    "position": "DE",
-    "number": 96
   },
   {
     "id": "nfl:4248425",
@@ -5690,6 +5690,16 @@
     "teamAbbr": "MIA",
     "position": "PK",
     "number": 38
+  },
+  {
+    "id": "nfl:3052059",
+    "name": "Daniel Ekuale",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Washington Commanders",
+    "teamAbbr": "WSH",
+    "position": "DT",
+    "number": 93
   },
   {
     "id": "nfl:4360964",
@@ -8784,16 +8794,6 @@
     "number": 96
   },
   {
-    "id": "nfl:4877203",
-    "name": "Gage Larvadain",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Baltimore Ravens",
-    "teamAbbr": "BAL",
-    "position": "WR",
-    "number": 82
-  },
-  {
     "id": "nfl:4038524",
     "name": "Gardner Minshew II",
     "conference": "NFC",
@@ -8832,16 +8832,6 @@
     "teamAbbr": "CHI",
     "position": "C",
     "number": 67
-  },
-  {
-    "id": "nfl:4431252",
-    "name": "Garrett Dellinger",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Tennessee Titans",
-    "teamAbbr": "TEN",
-    "position": "G",
-    "number": 71
   },
   {
     "id": "nfl:4684542",
@@ -10783,6 +10773,16 @@
     "teamAbbr": "JAX",
     "position": "WR",
     "number": 3
+  },
+  {
+    "id": "nfl:4722893",
+    "name": "Jaleel McLaughlin",
+    "conference": "AFC",
+    "division": "AFC West",
+    "team": "Los Angeles Chargers",
+    "teamAbbr": "LAC",
+    "position": "RB",
+    "number": 42
   },
   {
     "id": "nfl:4692835",
@@ -15052,8 +15052,7 @@
     "team": "Minnesota Vikings",
     "teamAbbr": "MIN",
     "position": "DE",
-    "number": 59,
-    "numberBackfilled": true
+    "number": 57
   },
   {
     "id": "nfl:4372758",
@@ -17044,6 +17043,16 @@
     "teamAbbr": "GB",
     "position": "RB",
     "number": 32
+  },
+  {
+    "id": "nfl:4248899",
+    "name": "Marte Mapu",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Pittsburgh Steelers",
+    "teamAbbr": "PIT",
+    "position": "LB",
+    "number": 48
   },
   {
     "id": "nfl:4429568",
@@ -20186,16 +20195,6 @@
     "number": 37
   },
   {
-    "id": "nfl:4243371",
-    "name": "Riley Patterson",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Baltimore Ravens",
-    "teamAbbr": "BAL",
-    "position": "PK",
-    "number": 35
-  },
-  {
     "id": "nfl:4613029",
     "name": "Riley Wilson",
     "conference": "NFC",
@@ -21006,6 +21005,16 @@
     "number": 37
   },
   {
+    "id": "nfl:4036275",
+    "name": "Sean McKeon",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Indianapolis Colts",
+    "teamAbbr": "IND",
+    "position": "TE",
+    "number": 49
+  },
+  {
     "id": "nfl:3932886",
     "name": "Sean Murphy-Bunting",
     "conference": "AFC",
@@ -21094,16 +21103,6 @@
     "teamAbbr": "IND",
     "position": "RB",
     "number": 20
-  },
-  {
-    "id": "nfl:4429187",
-    "name": "Seth McLaughlin",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Detroit Lions",
-    "teamAbbr": "DET",
-    "position": "C",
-    "number": 65
   },
   {
     "id": "nfl:4714379",
