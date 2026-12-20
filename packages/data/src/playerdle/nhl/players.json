@@ -630,16 +630,6 @@
     "number": 41
   },
   {
-    "id": "nhl:3042283",
-    "name": "Anton Blidh",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New York Rangers",
-    "teamAbbr": "NYR",
-    "position": "LW",
-    "number": 25
-  },
-  {
     "id": "nhl:3036851",
     "name": "Anton Forsberg",
     "conference": "West",
@@ -958,6 +948,16 @@
     "teamAbbr": "SEA",
     "position": "C",
     "number": 27
+  },
+  {
+    "id": "nhl:5291958",
+    "name": "Bill Zonnon",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Pittsburgh Penguins",
+    "teamAbbr": "PIT",
+    "position": "LW",
+    "number": 23
   },
   {
     "id": "nhl:2563026",
@@ -2760,16 +2760,6 @@
     "number": 71
   },
   {
-    "id": "nhl:4874738",
-    "name": "Fabian Lysell",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Colorado Avalanche",
-    "teamAbbr": "COL",
-    "position": "RW",
-    "number": 23
-  },
-  {
     "id": "nhl:4587837",
     "name": "Fabian Zetterlund",
     "conference": "East",
@@ -3158,16 +3148,6 @@
     "teamAbbr": "WSH",
     "position": "LW",
     "number": 62
-  },
-  {
-    "id": "nhl:4697784",
-    "name": "Ilya Solovyov",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Pittsburgh Penguins",
-    "teamAbbr": "PIT",
-    "position": "D",
-    "number": 7
   },
   {
     "id": "nhl:3151981",
@@ -3608,6 +3588,16 @@
     "teamAbbr": "WSH",
     "position": "D",
     "number": 6
+  },
+  {
+    "id": "nhl:4565247",
+    "name": "Jakob Pelletier",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "LW",
+    "number": 11
   },
   {
     "id": "nhl:4697686",
@@ -4377,8 +4367,7 @@
     "team": "Edmonton Oilers",
     "teamAbbr": "EDM",
     "position": "RW",
-    "number": 16,
-    "numberBackfilled": true
+    "number": 15
   },
   {
     "id": "nhl:4894355",
@@ -4729,16 +4718,6 @@
     "teamAbbr": "NYI",
     "position": "C",
     "number": 21
-  },
-  {
-    "id": "nhl:4697787",
-    "name": "Landon Slaggert",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Chicago Blackhawks",
-    "teamAbbr": "CHI",
-    "position": "LW",
-    "number": 84
   },
   {
     "id": "nhl:5080230",
@@ -6009,6 +5988,16 @@
     "teamAbbr": "WPG",
     "position": "C",
     "number": 72
+  },
+  {
+    "id": "nhl:4781550",
+    "name": "Nick Blankenburg",
+    "conference": "East",
+    "division": "Metropolitan Division",
+    "team": "Pittsburgh Penguins",
+    "teamAbbr": "PIT",
+    "position": "D",
+    "number": 3
   },
   {
     "id": "nhl:2563027",
@@ -7669,16 +7658,6 @@
     "teamAbbr": "BOS",
     "position": "LW",
     "number": 84
-  },
-  {
-    "id": "nhl:4392137",
-    "name": "Tanner Laczynski",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Vegas Golden Knights",
-    "teamAbbr": "VGK",
-    "position": "C",
-    "number": 28
   },
   {
     "id": "nhl:5428",
