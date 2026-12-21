@@ -7,8 +7,7 @@
     "team": "LA Clippers",
     "teamAbbr": "LAC",
     "position": "F",
-    "number": 32,
-    "numberBackfilled": true
+    "number": 32
   },
   {
     "id": "nba:4396909",
@@ -463,12 +462,12 @@
   {
     "id": "nba:4683935",
     "name": "Blake Wesley",
-    "conference": "West",
-    "division": "Pacific",
-    "team": "LA Clippers",
-    "teamAbbr": "LAC",
+    "conference": "East",
+    "division": "Central",
+    "team": "Indiana Pacers",
+    "teamAbbr": "IND",
     "position": "G",
-    "number": 20
+    "number": 8
   },
   {
     "id": "nba:3064482",
@@ -1258,8 +1257,7 @@
     "team": "Phoenix Suns",
     "teamAbbr": "PHX",
     "position": "G",
-    "number": 5,
-    "numberBackfilled": true
+    "number": 5
   },
   {
     "id": "nba:3978",
@@ -4992,6 +4990,16 @@
     "number": 55
   },
   {
+    "id": "nba:4279143",
+    "name": "Tyreke Key",
+    "conference": "East",
+    "division": "Atlantic",
+    "team": "Toronto Raptors",
+    "teamAbbr": "TOR",
+    "position": "G",
+    "number": 11
+  },
+  {
     "id": "nba:4396993",
     "name": "Tyrese Haliburton",
     "conference": "East",
@@ -5229,8 +5237,7 @@
     "team": "LA Clippers",
     "teamAbbr": "LAC",
     "position": "F",
-    "number": 22,
-    "numberBackfilled": true
+    "number": 22
   },
   {
     "id": "nba:4433137",
