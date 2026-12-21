@@ -6912,6 +6912,16 @@
     "number": 48
   },
   {
+    "id": "nfl:4039050",
+    "name": "Devin Duvernay",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Baltimore Ravens",
+    "teamAbbr": "BAL",
+    "position": "WR",
+    "number": 81
+  },
+  {
     "id": "nfl:4243256",
     "name": "Devin Lloyd",
     "conference": "NFC",
@@ -6934,13 +6944,12 @@
   {
     "id": "nfl:4040761",
     "name": "Devin Singletary",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Kansas City Chiefs",
-    "teamAbbr": "KC",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "New York Giants",
+    "teamAbbr": "NYG",
     "position": "RB",
-    "number": 26,
-    "numberBackfilled": true
+    "number": 26
   },
   {
     "id": "nfl:4035434",
@@ -8352,16 +8361,6 @@
     "teamAbbr": "CIN",
     "position": "TE",
     "number": 83
-  },
-  {
-    "id": "nfl:4373320",
-    "name": "Erick Hallett II",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Tennessee Titans",
-    "teamAbbr": "TEN",
-    "position": "S",
-    "number": 41
   },
   {
     "id": "nfl:4890074",
@@ -16785,6 +16784,16 @@
     "number": 58
   },
   {
+    "id": "nfl:4045299",
+    "name": "Marcelino McCrary-Ball",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New York Jets",
+    "teamAbbr": "NYJ",
+    "position": "LB",
+    "number": 41
+  },
+  {
     "id": "nfl:4875079",
     "name": "Marcellas Dial Jr.",
     "conference": "AFC",
@@ -17343,16 +17352,6 @@
     "teamAbbr": "GB",
     "position": "WR",
     "number": 0
-  },
-  {
-    "id": "nfl:4571597",
-    "name": "Matthew Hayball",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Atlanta Falcons",
-    "teamAbbr": "ATL",
-    "position": "P",
-    "number": 39
   },
   {
     "id": "nfl:12483",
