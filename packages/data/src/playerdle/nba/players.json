@@ -7,7 +7,8 @@
     "team": "LA Clippers",
     "teamAbbr": "LAC",
     "position": "F",
-    "number": 32
+    "number": 32,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4396909",
@@ -1257,7 +1258,8 @@
     "team": "Phoenix Suns",
     "teamAbbr": "PHX",
     "position": "G",
-    "number": 5
+    "number": 5,
+    "numberBackfilled": true
   },
   {
     "id": "nba:3978",
@@ -1638,6 +1640,16 @@
     "teamAbbr": "HOU",
     "position": "G",
     "number": 5
+  },
+  {
+    "id": "nba:3137259",
+    "name": "Gabe Vincent",
+    "conference": "West",
+    "division": "Pacific",
+    "team": "Sacramento Kings",
+    "teamAbbr": "SAC",
+    "position": "G",
+    "number": 10
   },
   {
     "id": "nba:3134903",
