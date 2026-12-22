@@ -1360,16 +1360,6 @@
     "number": 82
   },
   {
-    "id": "nhl:4220707",
-    "name": "Calle Rosen",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "D",
-    "number": 43
-  },
-  {
     "id": "nhl:5149210",
     "name": "Calum Ritchie",
     "conference": "East",
@@ -2310,6 +2300,16 @@
     "number": 9
   },
   {
+    "id": "nhl:5149847",
+    "name": "Domenic DiVincentiis",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Winnipeg Jets",
+    "teamAbbr": "WPG",
+    "position": "G",
+    "number": 50
+  },
+  {
     "id": "nhl:2562605",
     "name": "Dougie Hamilton",
     "conference": "East",
@@ -2628,6 +2628,16 @@
     "teamAbbr": "DET",
     "position": "C",
     "number": 58
+  },
+  {
+    "id": "nhl:3042057",
+    "name": "Eric Comrie",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "San Jose Sharks",
+    "teamAbbr": "SJ",
+    "position": "G",
+    "number": 1
   },
   {
     "id": "nhl:4319879",
@@ -4180,6 +4190,16 @@
     "number": 12
   },
   {
+    "id": "nhl:4419724",
+    "name": "Jordan Harris",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Boston Bruins",
+    "teamAbbr": "BOS",
+    "position": "D",
+    "number": 43
+  },
+  {
     "id": "nhl:4062251",
     "name": "Jordan Kyrou",
     "conference": "East",
@@ -5060,16 +5080,6 @@
     "number": 71
   },
   {
-    "id": "nhl:4565260",
-    "name": "Mads Sogaard",
-    "conference": "East",
-    "division": "Atlantic Division",
-    "team": "Tampa Bay Lightning",
-    "teamAbbr": "TB",
-    "position": "G",
-    "number": 30
-  },
-  {
     "id": "nhl:4697442",
     "name": "Marat Khusnutdinov",
     "conference": "East",
@@ -5408,6 +5418,16 @@
     "teamAbbr": "EDM",
     "position": "C",
     "number": 22
+  },
+  {
+    "id": "nhl:3069614",
+    "name": "Matt Tomkins",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Edmonton Oilers",
+    "teamAbbr": "EDM",
+    "position": "G",
+    "number": 90
   },
   {
     "id": "nhl:4697719",
@@ -8038,6 +8058,16 @@
     "teamAbbr": "SJ",
     "position": "C",
     "number": 73
+  },
+  {
+    "id": "nhl:4587904",
+    "name": "Tyler Tucker",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "St. Louis Blues",
+    "teamAbbr": "STL",
+    "position": "D",
+    "number": 75
   },
   {
     "id": "nhl:4697648",
