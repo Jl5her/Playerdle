@@ -8,9 +8,9 @@
     "teamAbbr": "NE",
     "position": "WR",
     "number": 1,
-    "ovr": 86,
+    "ovr": 85,
     "spd": 91,
-    "awr": 86,
+    "awr": 87,
     "str": 79
   },
   {
@@ -24,7 +24,7 @@
     "number": 33,
     "ovr": 82,
     "spd": 88,
-    "awr": 88,
+    "awr": 89,
     "str": 71
   },
   {
@@ -40,6 +40,20 @@
     "spd": 94,
     "awr": 82,
     "str": 51
+  },
+  {
+    "id": "nfl:4239934",
+    "name": "AJ Dillon",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "RB",
+    "number": 34,
+    "ovr": 74,
+    "spd": 87,
+    "awr": 73,
+    "str": 85
   },
   {
     "id": "nfl:4360078",
@@ -126,6 +140,20 @@
     "str": 80
   },
   {
+    "id": "nfl:4569682",
+    "name": "Audric Estime",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "New Orleans Saints",
+    "teamAbbr": "NO",
+    "position": "RB",
+    "number": 30,
+    "ovr": 73,
+    "spd": 87,
+    "awr": 81,
+    "str": 75
+  },
+  {
     "id": "nfl:3068267",
     "name": "Austin Ekeler",
     "conference": "NFC",
@@ -190,9 +218,9 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 24,
-    "ovr": 86,
+    "ovr": 88,
     "spd": 93,
-    "awr": 87,
+    "awr": 91,
     "str": 75
   },
   {
@@ -218,9 +246,9 @@
     "teamAbbr": "NYJ",
     "position": "RB",
     "number": 0,
-    "ovr": 82,
+    "ovr": 83,
     "spd": 88,
-    "awr": 85,
+    "awr": 84,
     "str": 79
   },
   {
@@ -262,7 +290,7 @@
     "number": 85,
     "ovr": 80,
     "spd": 83,
-    "awr": 79,
+    "awr": 80,
     "str": 77
   },
   {
@@ -302,7 +330,7 @@
     "teamAbbr": "LV",
     "position": "TE",
     "number": 89,
-    "ovr": 96,
+    "ovr": 97,
     "spd": 90,
     "awr": 98,
     "str": 75
@@ -332,7 +360,7 @@
     "number": 9,
     "ovr": 85,
     "spd": 87,
-    "awr": 86,
+    "awr": 87,
     "str": 54
   },
   {
@@ -346,7 +374,7 @@
     "number": 7,
     "ovr": 90,
     "spd": 89,
-    "awr": 92,
+    "awr": 93,
     "str": 65
   },
   {
@@ -358,9 +386,9 @@
     "teamAbbr": "HOU",
     "position": "QB",
     "number": 7,
-    "ovr": 89,
+    "ovr": 88,
     "spd": 82,
-    "awr": 87,
+    "awr": 86,
     "str": 61
   },
   {
@@ -374,7 +402,7 @@
     "number": 88,
     "ovr": 76,
     "spd": 81,
-    "awr": 81,
+    "awr": 82,
     "str": 77
   },
   {
@@ -400,9 +428,9 @@
     "teamAbbr": "TEN",
     "position": "WR",
     "number": 0,
-    "ovr": 78,
+    "ovr": 77,
     "spd": 92,
-    "awr": 78,
+    "awr": 77,
     "str": 59
   },
   {
@@ -428,9 +456,9 @@
     "teamAbbr": "TEN",
     "position": "QB",
     "number": 1,
-    "ovr": 77,
+    "ovr": 79,
     "spd": 82,
-    "awr": 72,
+    "awr": 76,
     "str": 66
   },
   {
@@ -442,7 +470,7 @@
     "teamAbbr": "TEN",
     "position": "WR",
     "number": 14,
-    "ovr": 81,
+    "ovr": 82,
     "spd": 91,
     "awr": 84,
     "str": 68
@@ -556,7 +584,7 @@
     "number": 9,
     "ovr": 88,
     "spd": 96,
-    "awr": 88,
+    "awr": 89,
     "str": 65
   },
   {
@@ -568,7 +596,7 @@
     "teamAbbr": "CAR",
     "position": "RB",
     "number": 30,
-    "ovr": 92,
+    "ovr": 94,
     "spd": 91,
     "awr": 96,
     "str": 75
@@ -598,7 +626,7 @@
     "number": 84,
     "ovr": 82,
     "spd": 86,
-    "awr": 82,
+    "awr": 81,
     "str": 78
   },
   {
@@ -610,9 +638,9 @@
     "teamAbbr": "SEA",
     "position": "WR",
     "number": 10,
-    "ovr": 82,
+    "ovr": 81,
     "spd": 87,
-    "awr": 83,
+    "awr": 82,
     "str": 66
   },
   {
@@ -652,9 +680,9 @@
     "teamAbbr": "DAL",
     "position": "QB",
     "number": 4,
-    "ovr": 91,
+    "ovr": 90,
     "spd": 84,
-    "awr": 94,
+    "awr": 93,
     "str": 75
   },
   {
@@ -752,7 +780,7 @@
     "number": 32,
     "ovr": 81,
     "spd": 87,
-    "awr": 89,
+    "awr": 90,
     "str": 77
   },
   {
@@ -767,20 +795,6 @@
     "ovr": 77,
     "spd": 86,
     "awr": 70,
-    "str": 72
-  },
-  {
-    "id": "nfl:3930086",
-    "name": "Dawson Knox",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "Buffalo Bills",
-    "teamAbbr": "BUF",
-    "position": "TE",
-    "number": 88,
-    "ovr": 76,
-    "spd": 86,
-    "awr": 76,
     "str": 72
   },
   {
@@ -808,7 +822,7 @@
     "number": 19,
     "ovr": 80,
     "spd": 91,
-    "awr": 92,
+    "awr": 91,
     "str": 80
   },
   {
@@ -834,7 +848,7 @@
     "teamAbbr": "BAL",
     "position": "RB",
     "number": 22,
-    "ovr": 94,
+    "ovr": 92,
     "spd": 93,
     "awr": 95,
     "str": 87
@@ -962,7 +976,7 @@
     "number": 10,
     "ovr": 86,
     "spd": 89,
-    "awr": 83,
+    "awr": 82,
     "str": 62
   },
   {
@@ -974,9 +988,9 @@
     "teamAbbr": "CLE",
     "position": "RB",
     "number": 22,
-    "ovr": 75,
+    "ovr": 76,
     "spd": 92,
-    "awr": 67,
+    "awr": 71,
     "str": 65
   },
   {
@@ -1086,9 +1100,9 @@
     "teamAbbr": "NYJ",
     "position": "QB",
     "number": 7,
-    "ovr": 76,
+    "ovr": 77,
     "spd": 84,
-    "awr": 77,
+    "awr": 80,
     "str": 58
   },
   {
@@ -1114,9 +1128,9 @@
     "teamAbbr": "DAL",
     "position": "WR",
     "number": 3,
-    "ovr": 87,
+    "ovr": 88,
     "spd": 91,
-    "awr": 86,
+    "awr": 88,
     "str": 61
   },
   {
@@ -1128,7 +1142,7 @@
     "teamAbbr": "CLE",
     "position": "TE",
     "number": 44,
-    "ovr": 83,
+    "ovr": 84,
     "spd": 84,
     "awr": 87,
     "str": 75
@@ -1146,20 +1160,6 @@
     "spd": 85,
     "awr": 89,
     "str": 75
-  },
-  {
-    "id": "nfl:4372561",
-    "name": "Isaac Guerendo",
-    "conference": "NFC",
-    "division": "NFC West",
-    "team": "San Francisco 49ers",
-    "teamAbbr": "SF",
-    "position": "RB",
-    "number": 31,
-    "ovr": 72,
-    "spd": 92,
-    "awr": 72,
-    "str": 71
   },
   {
     "id": "nfl:4361050",
@@ -1282,9 +1282,9 @@
     "teamAbbr": "ATL",
     "position": "WR",
     "number": 4,
-    "ovr": 77,
+    "ovr": 78,
     "spd": 92,
-    "awr": 82,
+    "awr": 84,
     "str": 61
   },
   {
@@ -1338,9 +1338,9 @@
     "teamAbbr": "CAR",
     "position": "WR",
     "number": 18,
-    "ovr": 81,
+    "ovr": 82,
     "spd": 91,
-    "awr": 85,
+    "awr": 87,
     "str": 63
   },
   {
@@ -1352,9 +1352,9 @@
     "teamAbbr": "PHI",
     "position": "QB",
     "number": 1,
-    "ovr": 80,
+    "ovr": 81,
     "spd": 88,
-    "awr": 81,
+    "awr": 84,
     "str": 76
   },
   {
@@ -1396,7 +1396,7 @@
     "number": 1,
     "ovr": 86,
     "spd": 98,
-    "awr": 87,
+    "awr": 88,
     "str": 63
   },
   {
@@ -1408,7 +1408,7 @@
     "teamAbbr": "DET",
     "position": "QB",
     "number": 16,
-    "ovr": 88,
+    "ovr": 89,
     "spd": 74,
     "awr": 89,
     "str": 64
@@ -1506,9 +1506,9 @@
     "teamAbbr": "DEN",
     "position": "WR",
     "number": 17,
-    "ovr": 84,
+    "ovr": 83,
     "spd": 96,
-    "awr": 88,
+    "awr": 84,
     "str": 57
   },
   {
@@ -1522,7 +1522,7 @@
     "number": 30,
     "ovr": 87,
     "spd": 90,
-    "awr": 91,
+    "awr": 88,
     "str": 75
   },
   {
@@ -1562,9 +1562,9 @@
     "teamAbbr": "CIN",
     "position": "QB",
     "number": 9,
-    "ovr": 98,
+    "ovr": 97,
     "spd": 83,
-    "awr": 99,
+    "awr": 97,
     "str": 68
   },
   {
@@ -1606,7 +1606,7 @@
     "number": 28,
     "ovr": 91,
     "spd": 94,
-    "awr": 91,
+    "awr": 92,
     "str": 82
   },
   {
@@ -1646,9 +1646,9 @@
     "teamAbbr": "GB",
     "position": "QB",
     "number": 10,
-    "ovr": 90,
+    "ovr": 91,
     "spd": 85,
-    "awr": 88,
+    "awr": 90,
     "str": 62
   },
   {
@@ -1674,9 +1674,9 @@
     "teamAbbr": "BUF",
     "position": "QB",
     "number": 17,
-    "ovr": 97,
+    "ovr": 98,
     "spd": 89,
-    "awr": 97,
+    "awr": 98,
     "str": 81
   },
   {
@@ -1702,9 +1702,9 @@
     "teamAbbr": "GB",
     "position": "RB",
     "number": 8,
-    "ovr": 85,
+    "ovr": 86,
     "spd": 90,
-    "awr": 84,
+    "awr": 85,
     "str": 83
   },
   {
@@ -1758,7 +1758,7 @@
     "teamAbbr": "NO",
     "position": "TE",
     "number": 83,
-    "ovr": 80,
+    "ovr": 81,
     "spd": 86,
     "awr": 88,
     "str": 69
@@ -1844,7 +1844,7 @@
     "number": 3,
     "ovr": 81,
     "spd": 88,
-    "awr": 87,
+    "awr": 88,
     "str": 72
   },
   {
@@ -1876,6 +1876,20 @@
     "str": 70
   },
   {
+    "id": "nfl:5083315",
+    "name": "Kenyon Sadiq",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New York Jets",
+    "teamAbbr": "NYJ",
+    "position": "TE",
+    "number": 16,
+    "ovr": 76,
+    "spd": 91,
+    "awr": 66,
+    "str": 76
+  },
+  {
     "id": "nfl:4635008",
     "name": "Keon Coleman",
     "conference": "AFC",
@@ -1898,7 +1912,7 @@
     "teamAbbr": "BUF",
     "position": "WR",
     "number": 10,
-    "ovr": 83,
+    "ovr": 84,
     "spd": 90,
     "awr": 91,
     "str": 63
@@ -1926,9 +1940,9 @@
     "teamAbbr": "MIN",
     "position": "QB",
     "number": 8,
-    "ovr": 81,
+    "ovr": 80,
     "spd": 69,
-    "awr": 90,
+    "awr": 88,
     "str": 52
   },
   {
@@ -1956,7 +1970,7 @@
     "number": 8,
     "ovr": 79,
     "spd": 90,
-    "awr": 77,
+    "awr": 76,
     "str": 71
   },
   {
@@ -1968,9 +1982,9 @@
     "teamAbbr": "LAR",
     "position": "RB",
     "number": 23,
-    "ovr": 88,
+    "ovr": 85,
     "spd": 88,
-    "awr": 90,
+    "awr": 87,
     "str": 83
   },
   {
@@ -2108,24 +2122,10 @@
     "teamAbbr": "BAL",
     "position": "TE",
     "number": 89,
-    "ovr": 84,
+    "ovr": 83,
     "spd": 87,
     "awr": 85,
     "str": 81
-  },
-  {
-    "id": "nfl:4429023",
-    "name": "MarShawn Lloyd",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Green Bay Packers",
-    "teamAbbr": "GB",
-    "position": "RB",
-    "number": 32,
-    "ovr": 73,
-    "spd": 90,
-    "awr": 75,
-    "str": 73
   },
   {
     "id": "nfl:4686472",
@@ -2222,7 +2222,7 @@
     "number": 14,
     "ovr": 83,
     "spd": 89,
-    "awr": 91,
+    "awr": 90,
     "str": 72
   },
   {
@@ -2248,9 +2248,9 @@
     "teamAbbr": "CIN",
     "position": "TE",
     "number": 88,
-    "ovr": 81,
+    "ovr": 80,
     "spd": 84,
-    "awr": 83,
+    "awr": 79,
     "str": 76
   },
   {
@@ -2262,9 +2262,9 @@
     "teamAbbr": "LV",
     "position": "RB",
     "number": 4,
-    "ovr": 73,
+    "ovr": 74,
     "spd": 94,
-    "awr": 76,
+    "awr": 77,
     "str": 73
   },
   {
@@ -2276,9 +2276,9 @@
     "teamAbbr": "HOU",
     "position": "WR",
     "number": 12,
-    "ovr": 89,
+    "ovr": 88,
     "spd": 93,
-    "awr": 89,
+    "awr": 86,
     "str": 67
   },
   {
@@ -2474,7 +2474,7 @@
     "number": 38,
     "ovr": 84,
     "spd": 88,
-    "awr": 92,
+    "awr": 91,
     "str": 82
   },
   {
@@ -2528,7 +2528,7 @@
     "teamAbbr": "CHI",
     "position": "WR",
     "number": 15,
-    "ovr": 85,
+    "ovr": 86,
     "spd": 91,
     "awr": 90,
     "str": 65
@@ -2710,9 +2710,9 @@
     "teamAbbr": "WSH",
     "position": "WR",
     "number": 17,
-    "ovr": 88,
+    "ovr": 87,
     "spd": 95,
-    "awr": 90,
+    "awr": 89,
     "str": 67
   },
   {
@@ -2724,9 +2724,9 @@
     "teamAbbr": "CAR",
     "position": "WR",
     "number": 4,
-    "ovr": 88,
+    "ovr": 89,
     "spd": 89,
-    "awr": 89,
+    "awr": 92,
     "str": 76
   },
   {
@@ -2908,7 +2908,7 @@
     "number": 6,
     "ovr": 79,
     "spd": 87,
-    "awr": 76,
+    "awr": 77,
     "str": 56
   },
   {
@@ -2922,7 +2922,7 @@
     "number": 84,
     "ovr": 81,
     "spd": 84,
-    "awr": 80,
+    "awr": 79,
     "str": 80
   },
   {
@@ -2948,9 +2948,9 @@
     "teamAbbr": "TEN",
     "position": "WR",
     "number": 4,
-    "ovr": 82,
+    "ovr": 81,
     "spd": 91,
-    "awr": 78,
+    "awr": 76,
     "str": 61
   },
   {

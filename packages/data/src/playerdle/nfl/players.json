@@ -402,10 +402,10 @@
   {
     "id": "nfl:5164879",
     "name": "Alan Herron",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "New Orleans Saints",
-    "teamAbbr": "NO",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "Miami Dolphins",
+    "teamAbbr": "MIA",
     "position": "OT",
     "number": 70
   },
@@ -3051,6 +3051,16 @@
     "number": 26
   },
   {
+    "id": "nfl:4700676",
+    "name": "C.J. Ravenell",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Indianapolis Colts",
+    "teamAbbr": "IND",
+    "position": "DE",
+    "number": 99
+  },
+  {
     "id": "nfl:4432577",
     "name": "C.J. Stroud",
     "conference": "AFC",
@@ -3349,6 +3359,16 @@
     "teamAbbr": "IND",
     "position": "S",
     "number": 0
+  },
+  {
+    "id": "nfl:4034496",
+    "name": "Cam Gill",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Baltimore Ravens",
+    "teamAbbr": "BAL",
+    "position": "LB",
+    "number": 42
   },
   {
     "id": "nfl:4700712",
@@ -6364,12 +6384,12 @@
   {
     "id": "nfl:2974348",
     "name": "Dean Lowry",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "New York Giants",
-    "teamAbbr": "NYG",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Pittsburgh Steelers",
+    "teamAbbr": "PIT",
     "position": "DE",
-    "number": 75
+    "number": 78
   },
   {
     "id": "nfl:4875613",
@@ -6380,16 +6400,6 @@
     "teamAbbr": "TB",
     "position": "WR",
     "number": 8
-  },
-  {
-    "id": "nfl:2580216",
-    "name": "DeAndre Carter",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Detroit Lions",
-    "teamAbbr": "DET",
-    "position": "WR",
-    "number": 86
   },
   {
     "id": "nfl:4690171",
@@ -8262,6 +8272,16 @@
     "number": 95
   },
   {
+    "id": "nfl:4050971",
+    "name": "Eric Johnson II",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Atlanta Falcons",
+    "teamAbbr": "ATL",
+    "position": "DT",
+    "number": 74
+  },
+  {
     "id": "nfl:2510863",
     "name": "Eric Kendricks",
     "conference": "NFC",
@@ -9672,6 +9692,16 @@
     "number": 51
   },
   {
+    "id": "nfl:4367699",
+    "name": "Isaiah Johnson",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
+    "position": "CB",
+    "number": 38
+  },
+  {
     "id": "nfl:4574551",
     "name": "Isaiah Land",
     "conference": "NFC",
@@ -9902,6 +9932,16 @@
     "number": 20
   },
   {
+    "id": "nfl:4567416",
+    "name": "Ja'Markis Weston",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Carolina Panthers",
+    "teamAbbr": "CAR",
+    "position": "LB",
+    "number": 47
+  },
+  {
     "id": "nfl:4362628",
     "name": "Ja'Marr Chase",
     "conference": "AFC",
@@ -10129,8 +10169,7 @@
     "team": "Tampa Bay Buccaneers",
     "teamAbbr": "TB",
     "position": "LB",
-    "number": 54,
-    "numberBackfilled": true
+    "number": 58
   },
   {
     "id": "nfl:4372576",
@@ -10171,6 +10210,16 @@
     "teamAbbr": "ATL",
     "position": "QB",
     "number": 18
+  },
+  {
+    "id": "nfl:4361100",
+    "name": "Jack Westover",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "New England Patriots",
+    "teamAbbr": "NE",
+    "position": "TE",
+    "number": 37
   },
   {
     "id": "nfl:5081785",
@@ -11734,6 +11783,16 @@
     "number": 49
   },
   {
+    "id": "nfl:4259647",
+    "name": "Jay Tufele",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Indianapolis Colts",
+    "teamAbbr": "IND",
+    "position": "DT",
+    "number": 66
+  },
+  {
     "id": "nfl:4568007",
     "name": "Jay Ward",
     "conference": "NFC",
@@ -11751,8 +11810,7 @@
     "team": "Cleveland Browns",
     "teamAbbr": "CLE",
     "position": "DT",
-    "number": 62,
-    "numberBackfilled": true
+    "number": 62
   },
   {
     "id": "nfl:4362847",
@@ -12132,8 +12190,7 @@
     "team": "Baltimore Ravens",
     "teamAbbr": "BAL",
     "position": "LB",
-    "number": 56,
-    "numberBackfilled": true
+    "number": 53
   },
   {
     "id": "nfl:4258599",
@@ -12664,6 +12721,16 @@
     "teamAbbr": "HOU",
     "position": "LB",
     "number": 59
+  },
+  {
+    "id": "nfl:4379401",
+    "name": "John FitzPatrick",
+    "conference": "AFC",
+    "division": "AFC West",
+    "team": "Kansas City Chiefs",
+    "teamAbbr": "KC",
+    "position": "TE",
+    "number": 82
   },
   {
     "id": "nfl:3120464",
@@ -15858,12 +15925,12 @@
   {
     "id": "nfl:4566198",
     "name": "Lake McRee",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Pittsburgh Steelers",
-    "teamAbbr": "PIT",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
     "position": "TE",
-    "number": 81
+    "number": 45
   },
   {
     "id": "nfl:2512477",
@@ -17044,16 +17111,6 @@
     "teamAbbr": "SF",
     "position": "S",
     "number": 36
-  },
-  {
-    "id": "nfl:3051738",
-    "name": "Marquez Valdes-Scantling",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Dallas Cowboys",
-    "teamAbbr": "DAL",
-    "position": "WR",
-    "number": 85
   },
   {
     "id": "nfl:4429023",
@@ -24464,8 +24521,7 @@
     "team": "Dallas Cowboys",
     "teamAbbr": "DAL",
     "position": "DT",
-    "number": 93,
-    "numberBackfilled": true
+    "number": 98
   },
   {
     "id": "nfl:3915282",
@@ -24766,6 +24822,16 @@
     "teamAbbr": "CLE",
     "position": "G",
     "number": 77
+  },
+  {
+    "id": "nfl:4427826",
+    "name": "Zion Logue",
+    "conference": "AFC",
+    "division": "AFC South",
+    "team": "Indianapolis Colts",
+    "teamAbbr": "IND",
+    "position": "DT",
+    "number": 96
   },
   {
     "id": "nfl:4709014",
