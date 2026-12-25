@@ -7,8 +7,7 @@
     "team": "LA Clippers",
     "teamAbbr": "LAC",
     "position": "F",
-    "number": 32,
-    "numberBackfilled": true
+    "number": 32
   },
   {
     "id": "nba:4396909",
@@ -1258,8 +1257,7 @@
     "team": "Phoenix Suns",
     "teamAbbr": "PHX",
     "position": "G",
-    "number": 5,
-    "numberBackfilled": true
+    "number": 4
   },
   {
     "id": "nba:3978",
@@ -3610,6 +3608,16 @@
     "teamAbbr": "CLE",
     "position": "G",
     "number": 15
+  },
+  {
+    "id": "nba:4432185",
+    "name": "Micah Peavy",
+    "conference": "West",
+    "division": "Northwest",
+    "team": "Oklahoma City Thunder",
+    "teamAbbr": "OKC",
+    "position": "G",
+    "number": 16
   },
   {
     "id": "nba:4066399",
