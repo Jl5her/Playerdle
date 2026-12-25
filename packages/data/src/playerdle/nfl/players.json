@@ -8518,7 +8518,7 @@
     "division": "AFC South",
     "team": "Houston Texans",
     "teamAbbr": "HOU",
-    "position": "G",
+    "position": "C",
     "number": 63
   },
   {
@@ -12353,16 +12353,6 @@
     "number": 3
   },
   {
-    "id": "nfl:3863182",
-    "name": "Jerry Tillery",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Indianapolis Colts",
-    "teamAbbr": "IND",
-    "position": "DT",
-    "number": 94
-  },
-  {
     "id": "nfl:4360637",
     "name": "Jeshaun Jones",
     "conference": "NFC",
@@ -13001,16 +12991,6 @@
     "teamAbbr": "DAL",
     "position": "DT",
     "number": 90
-  },
-  {
-    "id": "nfl:4259762",
-    "name": "Jonathan Ford",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Green Bay Packers",
-    "teamAbbr": "GB",
-    "position": "DT",
-    "number": 96
   },
   {
     "id": "nfl:3916409",
@@ -16023,6 +16003,16 @@
     "number": 96
   },
   {
+    "id": "nfl:15797",
+    "name": "Lane Johnson",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
+    "position": "OT",
+    "number": 65
+  },
+  {
     "id": "nfl:3051889",
     "name": "Laquon Treadwell",
     "conference": "AFC",
@@ -16191,6 +16181,16 @@
     "teamAbbr": "HOU",
     "position": "WR",
     "number": 82
+  },
+  {
+    "id": "nfl:4368056",
+    "name": "Liam Anderson",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "Miami Dolphins",
+    "teamAbbr": "MIA",
+    "position": "LB",
+    "number": 50
   },
   {
     "id": "nfl:3915528",
@@ -21972,6 +21972,16 @@
     "teamAbbr": "TEN",
     "position": "LB",
     "number": 48
+  },
+  {
+    "id": "nfl:4334405",
+    "name": "Tavierre Thomas",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "New York Giants",
+    "teamAbbr": "NYG",
+    "position": "S",
+    "number": 37
   },
   {
     "id": "nfl:4690179",
