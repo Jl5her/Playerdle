@@ -120,12 +120,12 @@
     "teamAbbr": "DET",
     "position": "WR",
     "number": 14,
-    "gp": 14,
-    "fppg": 15.4,
+    "gp": 15,
+    "fppg": 15.2,
     "tgtPerGame": 9.4,
-    "recPerGame": 6.9,
-    "ydsPerGame": 81,
-    "tdPerGame": 0.64
+    "recPerGame": 6.7,
+    "ydsPerGame": 82.5,
+    "tdPerGame": 0.6
   },
   {
     "id": "nfl:4368003",
@@ -136,11 +136,11 @@
     "teamAbbr": "CIN",
     "position": "WR",
     "number": 80,
-    "gp": 6,
-    "fppg": 2.9,
-    "tgtPerGame": 2.5,
-    "recPerGame": 1.5,
-    "ydsPerGame": 21.2,
+    "gp": 7,
+    "fppg": 2.5,
+    "tgtPerGame": 2.1,
+    "recPerGame": 1.3,
+    "ydsPerGame": 18.1,
     "tdPerGame": 0
   },
   {
@@ -152,12 +152,12 @@
     "teamAbbr": "KC",
     "position": "WR",
     "number": 85,
-    "gp": 10,
-    "fppg": 1.5,
-    "tgtPerGame": 0.7,
+    "gp": 11,
+    "fppg": 1.4,
+    "tgtPerGame": 0.6,
     "recPerGame": 0.4,
-    "ydsPerGame": 7.2,
-    "tdPerGame": 0.1
+    "ydsPerGame": 6.5,
+    "tdPerGame": 0.09
   },
   {
     "id": "nfl:4429684",
@@ -184,11 +184,11 @@
     "teamAbbr": "CAR",
     "position": "RB",
     "number": 34,
-    "gp": 12,
-    "fppg": 0.7,
+    "gp": 13,
+    "fppg": 0.6,
     "tgtPerGame": 0,
     "recPerGame": 0,
-    "ydsPerGame": 1.9,
+    "ydsPerGame": 1.8,
     "tdPerGame": 0.08
   },
   {
@@ -480,6 +480,22 @@
     "tdPerGame": 0.33
   },
   {
+    "id": "nfl:16731",
+    "name": "Brandin Cooks",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "San Francisco 49ers",
+    "teamAbbr": "SF",
+    "position": "WR",
+    "number": 84,
+    "gp": 6,
+    "fppg": 2.4,
+    "tgtPerGame": 1.7,
+    "recPerGame": 0.8,
+    "ydsPerGame": 9.7,
+    "tdPerGame": 0.17
+  },
+  {
     "id": "nfl:4360290",
     "name": "Brayden Willis",
     "conference": "NFC",
@@ -632,11 +648,11 @@
     "teamAbbr": "DET",
     "position": "TE",
     "number": 89,
-    "gp": 14,
+    "gp": 15,
     "fppg": 1,
     "tgtPerGame": 0.9,
     "recPerGame": 0.7,
-    "ydsPerGame": 6.1,
+    "ydsPerGame": 5.9,
     "tdPerGame": 0
   },
   {
@@ -776,12 +792,12 @@
     "teamAbbr": "NYG",
     "position": "RB",
     "number": 44,
-    "gp": 12,
-    "fppg": 10.5,
+    "gp": 13,
+    "fppg": 10,
     "tgtPerGame": 2.2,
     "recPerGame": 1.7,
-    "ydsPerGame": 75.1,
-    "tdPerGame": 0.42
+    "ydsPerGame": 71.1,
+    "tdPerGame": 0.38
   },
   {
     "id": "nfl:4808759",
@@ -808,7 +824,7 @@
     "teamAbbr": "NE",
     "position": "TE",
     "number": 36,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0,
     "tgtPerGame": 0,
     "recPerGame": 0,
@@ -845,6 +861,22 @@
     "tgtPerGame": 0.1,
     "recPerGame": 0.1,
     "ydsPerGame": 2.1,
+    "tdPerGame": 0
+  },
+  {
+    "id": "nfl:4369863",
+    "name": "Cedric Tillman",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "New Orleans Saints",
+    "teamAbbr": "NO",
+    "position": "WR",
+    "number": 13,
+    "gp": 6,
+    "fppg": 0.1,
+    "tgtPerGame": 0.2,
+    "recPerGame": 0.2,
+    "ydsPerGame": 0.3,
     "tdPerGame": 0
   },
   {
@@ -1032,11 +1064,11 @@
     "teamAbbr": "NYG",
     "position": "TE",
     "number": 85,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.1,
     "tgtPerGame": 0.1,
     "recPerGame": 0.1,
-    "ydsPerGame": 1,
+    "ydsPerGame": 0.9,
     "tdPerGame": 0
   },
   {
@@ -1496,7 +1528,7 @@
     "teamAbbr": "TEN",
     "position": "TE",
     "number": 88,
-    "gp": 13,
+    "gp": 14,
     "fppg": 0,
     "tgtPerGame": 0,
     "recPerGame": 0,
@@ -1576,11 +1608,11 @@
     "teamAbbr": "BUF",
     "position": "TE",
     "number": 88,
-    "gp": 14,
-    "fppg": 2.1,
-    "tgtPerGame": 2.1,
-    "recPerGame": 1.4,
-    "ydsPerGame": 10.2,
+    "gp": 15,
+    "fppg": 2,
+    "tgtPerGame": 2,
+    "recPerGame": 1.3,
+    "ydsPerGame": 9.5,
     "tdPerGame": 0.07
   },
   {
@@ -1768,12 +1800,12 @@
     "teamAbbr": "NYG",
     "position": "RB",
     "number": 26,
-    "gp": 11,
-    "fppg": 4.6,
-    "tgtPerGame": 1.5,
-    "recPerGame": 1.2,
-    "ydsPerGame": 23.7,
-    "tdPerGame": 0.27
+    "gp": 12,
+    "fppg": 4.3,
+    "tgtPerGame": 1.3,
+    "recPerGame": 1.1,
+    "ydsPerGame": 22.6,
+    "tdPerGame": 0.25
   },
   {
     "id": "nfl:4241478",
@@ -1992,12 +2024,12 @@
     "teamAbbr": "NE",
     "position": "TE",
     "number": 82,
-    "gp": 13,
-    "fppg": 6.2,
-    "tgtPerGame": 3.1,
-    "recPerGame": 1.9,
-    "ydsPerGame": 33.5,
-    "tdPerGame": 0.31
+    "gp": 14,
+    "fppg": 5.7,
+    "tgtPerGame": 2.9,
+    "recPerGame": 1.8,
+    "ydsPerGame": 31.1,
+    "tdPerGame": 0.29
   },
   {
     "id": "nfl:4431574",
@@ -2056,11 +2088,11 @@
     "teamAbbr": "ARI",
     "position": "TE",
     "number": 84,
-    "gp": 14,
-    "fppg": 2.5,
-    "tgtPerGame": 1.8,
-    "recPerGame": 1.4,
-    "ydsPerGame": 13.5,
+    "gp": 15,
+    "fppg": 2.3,
+    "tgtPerGame": 1.7,
+    "recPerGame": 1.3,
+    "ydsPerGame": 12.6,
     "tdPerGame": 0.07
   },
   {
@@ -2152,11 +2184,11 @@
     "teamAbbr": "SEA",
     "position": "TE",
     "number": 81,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.8,
     "tgtPerGame": 0.6,
-    "recPerGame": 0.4,
-    "ydsPerGame": 2.3,
+    "recPerGame": 0.3,
+    "ydsPerGame": 2.1,
     "tdPerGame": 0.07
   },
   {
@@ -2472,11 +2504,11 @@
     "teamAbbr": "ARI",
     "position": "TE",
     "number": 89,
-    "gp": 9,
-    "fppg": 0.8,
-    "tgtPerGame": 0.7,
-    "recPerGame": 0.6,
-    "ydsPerGame": 4.8,
+    "gp": 10,
+    "fppg": 0.7,
+    "tgtPerGame": 0.6,
+    "recPerGame": 0.5,
+    "ydsPerGame": 4.3,
     "tdPerGame": 0
   },
   {
@@ -2536,11 +2568,11 @@
     "teamAbbr": "NYJ",
     "position": "RB",
     "number": 32,
-    "gp": 14,
-    "fppg": 1,
+    "gp": 15,
+    "fppg": 0.9,
     "tgtPerGame": 0.4,
-    "recPerGame": 0.4,
-    "ydsPerGame": 8,
+    "recPerGame": 0.3,
+    "ydsPerGame": 7.5,
     "tdPerGame": 0
   },
   {
@@ -2552,12 +2584,12 @@
     "teamAbbr": "NYG",
     "position": "TE",
     "number": 9,
-    "gp": 14,
-    "fppg": 12.2,
-    "tgtPerGame": 8.1,
-    "recPerGame": 5.2,
-    "ydsPerGame": 55.9,
-    "tdPerGame": 0.64
+    "gp": 15,
+    "fppg": 12.7,
+    "tgtPerGame": 8.3,
+    "recPerGame": 5.3,
+    "ydsPerGame": 58.6,
+    "tdPerGame": 0.67
   },
   {
     "id": "nfl:4569371",
@@ -2648,12 +2680,12 @@
     "teamAbbr": "LV",
     "position": "WR",
     "number": 18,
-    "gp": 9,
-    "fppg": 4.7,
-    "tgtPerGame": 3,
-    "recPerGame": 2.1,
-    "ydsPerGame": 23.6,
-    "tdPerGame": 0.22
+    "gp": 10,
+    "fppg": 4.3,
+    "tgtPerGame": 2.7,
+    "recPerGame": 1.9,
+    "ydsPerGame": 21.2,
+    "tdPerGame": 0.2
   },
   {
     "id": "nfl:5085189",
@@ -2680,11 +2712,11 @@
     "teamAbbr": "BUF",
     "position": "TE",
     "number": 85,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.2,
     "tgtPerGame": 0.4,
     "recPerGame": 0.1,
-    "ydsPerGame": 1.1,
+    "ydsPerGame": 1,
     "tdPerGame": 0
   },
   {
@@ -2712,11 +2744,11 @@
     "teamAbbr": "DET",
     "position": "RB",
     "number": 25,
-    "gp": 13,
+    "gp": 14,
     "fppg": 0.2,
     "tgtPerGame": 0.1,
     "recPerGame": 0.1,
-    "ydsPerGame": 1.3,
+    "ydsPerGame": 1.4,
     "tdPerGame": 0
   },
   {
@@ -2792,12 +2824,12 @@
     "teamAbbr": "DET",
     "position": "RB",
     "number": 0,
-    "gp": 13,
-    "fppg": 27.2,
-    "tgtPerGame": 5.5,
-    "recPerGame": 4.5,
-    "ydsPerGame": 156.2,
-    "tdPerGame": 1.62
+    "gp": 14,
+    "fppg": 26.9,
+    "tgtPerGame": 5.6,
+    "recPerGame": 4.4,
+    "ydsPerGame": 152.5,
+    "tdPerGame": 1.64
   },
   {
     "id": "nfl:4431196",
@@ -2808,11 +2840,11 @@
     "teamAbbr": "KC",
     "position": "TE",
     "number": 88,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.4,
     "tgtPerGame": 0.5,
     "recPerGame": 0.3,
-    "ydsPerGame": 2.7,
+    "ydsPerGame": 2.5,
     "tdPerGame": 0
   },
   {
@@ -2896,6 +2928,22 @@
     "tdPerGame": 0.36
   },
   {
+    "id": "nfl:4430834",
+    "name": "Jalen McMillan",
+    "conference": "NFC",
+    "division": "NFC South",
+    "team": "Tampa Bay Buccaneers",
+    "teamAbbr": "TB",
+    "position": "WR",
+    "number": 11,
+    "gp": 6,
+    "fppg": 2.2,
+    "tgtPerGame": 2.3,
+    "recPerGame": 0.8,
+    "ydsPerGame": 7.8,
+    "tdPerGame": 0.17
+  },
+  {
     "id": "nfl:4382466",
     "name": "Jalen Nailor",
     "conference": "AFC",
@@ -2936,12 +2984,12 @@
     "teamAbbr": "MIA",
     "position": "WR",
     "number": 1,
-    "gp": 10,
-    "fppg": 2.8,
-    "tgtPerGame": 1.7,
-    "recPerGame": 0.9,
-    "ydsPerGame": 17.4,
-    "tdPerGame": 0.1
+    "gp": 11,
+    "fppg": 2.5,
+    "tgtPerGame": 1.5,
+    "recPerGame": 0.8,
+    "ydsPerGame": 15.8,
+    "tdPerGame": 0.09
   },
   {
     "id": "nfl:4692590",
@@ -2952,11 +3000,11 @@
     "teamAbbr": "NYG",
     "position": "WR",
     "number": 81,
-    "gp": 8,
-    "fppg": 0.1,
-    "tgtPerGame": 0.5,
-    "recPerGame": 0.1,
-    "ydsPerGame": 0.5,
+    "gp": 9,
+    "fppg": 0.7,
+    "tgtPerGame": 0.7,
+    "recPerGame": 0.3,
+    "ydsPerGame": 5.4,
     "tdPerGame": 0
   },
   {
@@ -3000,12 +3048,12 @@
     "teamAbbr": "DET",
     "position": "WR",
     "number": 1,
-    "gp": 14,
+    "gp": 15,
     "fppg": 12.1,
     "tgtPerGame": 6.1,
-    "recPerGame": 3.9,
-    "ydsPerGame": 66.9,
-    "tdPerGame": 0.57
+    "recPerGame": 4.1,
+    "ydsPerGame": 69.1,
+    "tdPerGame": 0.53
   },
   {
     "id": "nfl:4361579",
@@ -3112,12 +3160,12 @@
     "teamAbbr": "HOU",
     "position": "WR",
     "number": 13,
-    "gp": 7,
-    "fppg": 8.2,
-    "tgtPerGame": 3.3,
-    "recPerGame": 2.7,
-    "ydsPerGame": 51,
-    "tdPerGame": 0.29
+    "gp": 8,
+    "fppg": 7.2,
+    "tgtPerGame": 2.9,
+    "recPerGame": 2.4,
+    "ydsPerGame": 44.6,
+    "tdPerGame": 0.25
   },
   {
     "id": "nfl:4241410",
@@ -3160,11 +3208,11 @@
     "teamAbbr": "NYJ",
     "position": "TE",
     "number": 89,
-    "gp": 14,
-    "fppg": 1.5,
-    "tgtPerGame": 0.9,
-    "recPerGame": 0.8,
-    "ydsPerGame": 7,
+    "gp": 15,
+    "fppg": 1.4,
+    "tgtPerGame": 0.8,
+    "recPerGame": 0.7,
+    "ydsPerGame": 6.5,
     "tdPerGame": 0.07
   },
   {
@@ -3208,11 +3256,11 @@
     "teamAbbr": "WSH",
     "position": "TE",
     "number": 87,
-    "gp": 14,
-    "fppg": 0.9,
+    "gp": 15,
+    "fppg": 0.8,
     "tgtPerGame": 0.5,
     "recPerGame": 0.4,
-    "ydsPerGame": 2.3,
+    "ydsPerGame": 2.1,
     "tdPerGame": 0.07
   },
   {
@@ -3240,11 +3288,11 @@
     "teamAbbr": "PHI",
     "position": "TE",
     "number": 83,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.4,
-    "tgtPerGame": 0.6,
+    "tgtPerGame": 0.5,
     "recPerGame": 0.4,
-    "ydsPerGame": 1.9,
+    "ydsPerGame": 1.8,
     "tdPerGame": 0
   },
   {
@@ -3688,12 +3736,12 @@
     "teamAbbr": "HOU",
     "position": "WR",
     "number": 14,
-    "gp": 10,
-    "fppg": 6.4,
-    "tgtPerGame": 3.1,
-    "recPerGame": 2.1,
-    "ydsPerGame": 35.9,
-    "tdPerGame": 0.3
+    "gp": 11,
+    "fppg": 5.9,
+    "tgtPerGame": 2.8,
+    "recPerGame": 1.9,
+    "ydsPerGame": 32.6,
+    "tdPerGame": 0.27
   },
   {
     "id": "nfl:4685246",
@@ -3960,12 +4008,12 @@
     "teamAbbr": "LAC",
     "position": "RB",
     "number": 28,
-    "gp": 11,
-    "fppg": 4.8,
-    "tgtPerGame": 2.3,
-    "recPerGame": 1.5,
-    "ydsPerGame": 29.5,
-    "tdPerGame": 0.18
+    "gp": 12,
+    "fppg": 4.4,
+    "tgtPerGame": 2.1,
+    "recPerGame": 1.4,
+    "ydsPerGame": 27.1,
+    "tdPerGame": 0.17
   },
   {
     "id": "nfl:4034779",
@@ -3976,7 +4024,7 @@
     "teamAbbr": "TB",
     "position": "TE",
     "number": 41,
-    "gp": 13,
+    "gp": 14,
     "fppg": 0,
     "tgtPerGame": 0,
     "recPerGame": 0,
@@ -4056,7 +4104,7 @@
     "teamAbbr": "TEN",
     "position": "TE",
     "number": 86,
-    "gp": 8,
+    "gp": 9,
     "fppg": 0,
     "tgtPerGame": 0.1,
     "recPerGame": 0,
@@ -4232,12 +4280,12 @@
     "teamAbbr": "NE",
     "position": "WR",
     "number": 13,
-    "gp": 10,
-    "fppg": 7.2,
-    "tgtPerGame": 5.6,
-    "recPerGame": 3.8,
-    "ydsPerGame": 41.3,
-    "tdPerGame": 0.2
+    "gp": 11,
+    "fppg": 6.6,
+    "tgtPerGame": 5.1,
+    "recPerGame": 3.5,
+    "ydsPerGame": 37.5,
+    "tdPerGame": 0.18
   },
   {
     "id": "nfl:4870795",
@@ -4280,12 +4328,12 @@
     "teamAbbr": "NYG",
     "position": "WR",
     "number": 88,
-    "gp": 14,
-    "fppg": 5.9,
+    "gp": 15,
+    "fppg": 5.6,
     "tgtPerGame": 4.7,
-    "recPerGame": 2.2,
-    "ydsPerGame": 38.9,
-    "tdPerGame": 0.14
+    "recPerGame": 2.1,
+    "ydsPerGame": 36.9,
+    "tdPerGame": 0.13
   },
   {
     "id": "nfl:5150247",
@@ -4296,9 +4344,9 @@
     "teamAbbr": "LV",
     "position": "WR",
     "number": 19,
-    "gp": 9,
-    "fppg": 0.2,
-    "tgtPerGame": 1,
+    "gp": 10,
+    "fppg": 0.1,
+    "tgtPerGame": 0.9,
     "recPerGame": 0.2,
     "ydsPerGame": 0.4,
     "tdPerGame": 0
@@ -4312,7 +4360,7 @@
     "teamAbbr": "NYJ",
     "position": "WR",
     "number": 84,
-    "gp": 12,
+    "gp": 13,
     "fppg": 0,
     "tgtPerGame": 0,
     "recPerGame": 0,
@@ -4328,12 +4376,12 @@
     "teamAbbr": "NYG",
     "position": "WR",
     "number": 1,
-    "gp": 14,
-    "fppg": 11.8,
-    "tgtPerGame": 9,
-    "recPerGame": 6,
-    "ydsPerGame": 72.2,
-    "tdPerGame": 0.29
+    "gp": 15,
+    "fppg": 11.3,
+    "tgtPerGame": 8.9,
+    "recPerGame": 5.8,
+    "ydsPerGame": 69.8,
+    "tdPerGame": 0.27
   },
   {
     "id": "nfl:4569603",
@@ -4632,12 +4680,12 @@
     "teamAbbr": "CAR",
     "position": "TE",
     "number": 84,
-    "gp": 14,
-    "fppg": 3.7,
-    "tgtPerGame": 2.1,
-    "recPerGame": 1.9,
-    "ydsPerGame": 19,
-    "tdPerGame": 0.14
+    "gp": 15,
+    "fppg": 3.4,
+    "tgtPerGame": 2,
+    "recPerGame": 1.7,
+    "ydsPerGame": 17.7,
+    "tdPerGame": 0.13
   },
   {
     "id": "nfl:2998565",
@@ -4680,12 +4728,12 @@
     "teamAbbr": "DEN",
     "position": "TE",
     "number": 45,
-    "gp": 14,
-    "fppg": 2.1,
-    "tgtPerGame": 1,
+    "gp": 15,
+    "fppg": 2,
+    "tgtPerGame": 0.9,
     "recPerGame": 0.7,
-    "ydsPerGame": 4.9,
-    "tdPerGame": 0.21
+    "ydsPerGame": 4.6,
+    "tdPerGame": 0.2
   },
   {
     "id": "nfl:4686248",
@@ -4712,11 +4760,11 @@
     "teamAbbr": "TEN",
     "position": "RB",
     "number": 32,
-    "gp": 9,
+    "gp": 10,
     "fppg": 0.3,
     "tgtPerGame": 0.1,
     "recPerGame": 0.1,
-    "ydsPerGame": 2.7,
+    "ydsPerGame": 2.4,
     "tdPerGame": 0
   },
   {
@@ -4728,7 +4776,7 @@
     "teamAbbr": "SEA",
     "position": "TE",
     "number": 89,
-    "gp": 11,
+    "gp": 12,
     "fppg": 0.1,
     "tgtPerGame": 0.2,
     "recPerGame": 0.1,
@@ -5000,7 +5048,7 @@
     "teamAbbr": "TB",
     "position": "TE",
     "number": 87,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.2,
     "tgtPerGame": 0.3,
     "recPerGame": 0.2,
@@ -5016,11 +5064,11 @@
     "teamAbbr": "IND",
     "position": "TE",
     "number": 49,
-    "gp": 7,
+    "gp": 8,
     "fppg": 0.2,
     "tgtPerGame": 0.1,
     "recPerGame": 0.1,
-    "ydsPerGame": 1,
+    "ydsPerGame": 0.9,
     "tdPerGame": 0
   },
   {
@@ -5400,12 +5448,12 @@
     "teamAbbr": "DET",
     "position": "TE",
     "number": 87,
-    "gp": 14,
-    "fppg": 7.8,
-    "tgtPerGame": 5.9,
-    "recPerGame": 3.9,
-    "ydsPerGame": 41.9,
-    "tdPerGame": 0.29
+    "gp": 15,
+    "fppg": 7.6,
+    "tgtPerGame": 5.8,
+    "recPerGame": 3.8,
+    "ydsPerGame": 40.8,
+    "tdPerGame": 0.27
   },
   {
     "id": "nfl:4685504",
@@ -5544,10 +5592,10 @@
     "teamAbbr": "DET",
     "position": "RB",
     "number": 33,
-    "gp": 13,
-    "fppg": 3.3,
-    "tgtPerGame": 1.2,
-    "recPerGame": 1.1,
+    "gp": 14,
+    "fppg": 3.4,
+    "tgtPerGame": 1.4,
+    "recPerGame": 1.2,
     "ydsPerGame": 27.9,
     "tdPerGame": 0
   },
@@ -5680,6 +5728,22 @@
     "tdPerGame": 0.13
   },
   {
+    "id": "nfl:4683308",
+    "name": "Tanner Arkin",
+    "conference": "NFC",
+    "division": "NFC North",
+    "team": "Green Bay Packers",
+    "teamAbbr": "GB",
+    "position": "TE",
+    "number": 84,
+    "gp": 6,
+    "fppg": 0,
+    "tgtPerGame": 0,
+    "recPerGame": 0,
+    "ydsPerGame": 0,
+    "tdPerGame": 0
+  },
+  {
     "id": "nfl:4917427",
     "name": "Tanner Koziol",
     "conference": "AFC",
@@ -5688,11 +5752,11 @@
     "teamAbbr": "JAX",
     "position": "TE",
     "number": 88,
-    "gp": 12,
-    "fppg": 0.7,
-    "tgtPerGame": 0.6,
+    "gp": 13,
+    "fppg": 0.6,
+    "tgtPerGame": 0.5,
     "recPerGame": 0.5,
-    "ydsPerGame": 4.1,
+    "ydsPerGame": 3.8,
     "tdPerGame": 0
   },
   {
@@ -5704,11 +5768,11 @@
     "teamAbbr": "DET",
     "position": "WR",
     "number": 17,
-    "gp": 14,
+    "gp": 15,
     "fppg": 0.2,
     "tgtPerGame": 0.1,
     "recPerGame": 0.1,
-    "ydsPerGame": 1.5,
+    "ydsPerGame": 1.4,
     "tdPerGame": 0
   },
   {
@@ -5800,12 +5864,12 @@
     "teamAbbr": "NYG",
     "position": "TE",
     "number": 84,
-    "gp": 9,
-    "fppg": 1.9,
-    "tgtPerGame": 1.4,
-    "recPerGame": 0.7,
-    "ydsPerGame": 8.7,
-    "tdPerGame": 0.11
+    "gp": 10,
+    "fppg": 1.7,
+    "tgtPerGame": 1.3,
+    "recPerGame": 0.6,
+    "ydsPerGame": 7.8,
+    "tdPerGame": 0.1
   },
   {
     "id": "nfl:4590292",
@@ -5864,12 +5928,12 @@
     "teamAbbr": "SEA",
     "position": "WR",
     "number": 15,
-    "gp": 13,
-    "fppg": 2,
-    "tgtPerGame": 1.5,
+    "gp": 14,
+    "fppg": 1.8,
+    "tgtPerGame": 1.4,
     "recPerGame": 0.8,
-    "ydsPerGame": 9.5,
-    "tdPerGame": 0.08
+    "ydsPerGame": 8.9,
+    "tdPerGame": 0.07
   },
   {
     "id": "nfl:4239996",
@@ -6184,11 +6248,11 @@
     "teamAbbr": "DET",
     "position": "TE",
     "number": 83,
-    "gp": 12,
-    "fppg": 0.8,
-    "tgtPerGame": 0.6,
+    "gp": 13,
+    "fppg": 0.7,
+    "tgtPerGame": 0.5,
     "recPerGame": 0.5,
-    "ydsPerGame": 5.3,
+    "ydsPerGame": 4.9,
     "tdPerGame": 0
   },
   {
@@ -6264,12 +6328,12 @@
     "teamAbbr": "NYG",
     "position": "RB",
     "number": 29,
-    "gp": 9,
+    "gp": 10,
     "fppg": 4.9,
-    "tgtPerGame": 1,
-    "recPerGame": 0.8,
-    "ydsPerGame": 20.2,
-    "tdPerGame": 0.44
+    "tgtPerGame": 1.2,
+    "recPerGame": 0.9,
+    "ydsPerGame": 23,
+    "tdPerGame": 0.4
   },
   {
     "id": "nfl:3930066",
@@ -6280,12 +6344,12 @@
     "teamAbbr": "WSH",
     "position": "WR",
     "number": 12,
-    "gp": 9,
-    "fppg": 2,
-    "tgtPerGame": 1.7,
-    "recPerGame": 0.8,
-    "ydsPerGame": 9.9,
-    "tdPerGame": 0.11
+    "gp": 10,
+    "fppg": 1.8,
+    "tgtPerGame": 1.5,
+    "recPerGame": 0.7,
+    "ydsPerGame": 8.9,
+    "tdPerGame": 0.1
   },
   {
     "id": "nfl:4035693",
@@ -6328,11 +6392,11 @@
     "teamAbbr": "MIA",
     "position": "TE",
     "number": 89,
-    "gp": 14,
-    "fppg": 0.8,
-    "tgtPerGame": 1.1,
-    "recPerGame": 0.6,
-    "ydsPerGame": 4.9,
+    "gp": 15,
+    "fppg": 0.7,
+    "tgtPerGame": 1,
+    "recPerGame": 0.5,
+    "ydsPerGame": 4.5,
     "tdPerGame": 0
   },
   {
@@ -6366,6 +6430,22 @@
     "recPerGame": 2.1,
     "ydsPerGame": 54.4,
     "tdPerGame": 0.14
+  },
+  {
+    "id": "nfl:4427278",
+    "name": "Xavier Gipson",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "New York Giants",
+    "teamAbbr": "NYG",
+    "position": "WR",
+    "number": 80,
+    "gp": 6,
+    "fppg": 3.9,
+    "tgtPerGame": 0.7,
+    "recPerGame": 0.7,
+    "ydsPerGame": 15.2,
+    "tdPerGame": 0.17
   },
   {
     "id": "nfl:4686422",
@@ -6456,11 +6536,11 @@
     "teamAbbr": "PHI",
     "position": "TE",
     "number": 86,
-    "gp": 8,
-    "fppg": 1.4,
-    "tgtPerGame": 2,
-    "recPerGame": 1.3,
-    "ydsPerGame": 8,
+    "gp": 9,
+    "fppg": 1.3,
+    "tgtPerGame": 1.8,
+    "recPerGame": 1.1,
+    "ydsPerGame": 7.1,
     "tdPerGame": 0
   },
   {
