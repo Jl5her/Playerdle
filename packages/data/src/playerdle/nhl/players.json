@@ -1240,16 +1240,6 @@
     "number": 5
   },
   {
-    "id": "nhl:4874733",
-    "name": "Brennan Othmann",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Calgary Flames",
-    "teamAbbr": "CGY",
-    "position": "LW",
-    "number": 78
-  },
-  {
     "id": "nhl:2300",
     "name": "Brent Burns",
     "conference": "West",
@@ -1447,7 +1437,7 @@
     "team": "Los Angeles Kings",
     "teamAbbr": "LA",
     "position": "G",
-    "number": 40
+    "number": 70
   },
   {
     "id": "nhl:4064582",
@@ -2328,6 +2318,16 @@
     "teamAbbr": "WPG",
     "position": "G",
     "number": 50
+  },
+  {
+    "id": "nhl:4997033",
+    "name": "Dominic James",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "C",
+    "number": 17
   },
   {
     "id": "nhl:2562605",
@@ -3610,6 +3610,16 @@
     "number": 6
   },
   {
+    "id": "nhl:4565247",
+    "name": "Jakob Pelletier",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
+    "position": "LW",
+    "number": 11
+  },
+  {
     "id": "nhl:4697686",
     "name": "Jakub Dobes",
     "conference": "East",
@@ -4330,16 +4340,6 @@
     "number": 9
   },
   {
-    "id": "nhl:5342673",
-    "name": "Joshua Kotai",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New York Islanders",
-    "teamAbbr": "NYI",
-    "position": "G",
-    "number": 60
-  },
-  {
     "id": "nhl:4063504",
     "name": "Joshua Mahura",
     "conference": "West",
@@ -4660,6 +4660,16 @@
     "number": 97
   },
   {
+    "id": "nhl:5188566",
+    "name": "Kirill Kirsanov",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Los Angeles Kings",
+    "teamAbbr": "LA",
+    "position": "D",
+    "number": 78
+  },
+  {
     "id": "nhl:5188544",
     "name": "Kirill Kudryavtsev",
     "conference": "West",
@@ -4698,16 +4708,6 @@
     "teamAbbr": "PIT",
     "position": "D",
     "number": 58
-  },
-  {
-    "id": "nhl:3042255",
-    "name": "Kyle Burroughs",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Dallas Stars",
-    "teamAbbr": "DAL",
-    "position": "D",
-    "number": 28
   },
   {
     "id": "nhl:3939716",
@@ -5560,6 +5560,16 @@
     "number": 25
   },
   {
+    "id": "nhl:3042085",
+    "name": "Mattias Janmark",
+    "conference": "West",
+    "division": "Pacific Division",
+    "team": "Edmonton Oilers",
+    "teamAbbr": "EDM",
+    "position": "C",
+    "number": 13
+  },
+  {
     "id": "nhl:4378656",
     "name": "Mattias Samuelsson",
     "conference": "East",
@@ -5980,16 +5990,6 @@
     "number": 29
   },
   {
-    "id": "nhl:3067860",
-    "name": "Nathan Walker",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "St. Louis Blues",
-    "teamAbbr": "STL",
-    "position": "LW",
-    "number": 26
-  },
-  {
     "id": "nhl:5349",
     "name": "Nazem Kadri",
     "conference": "West",
@@ -6016,6 +6016,16 @@
     "division": "Pacific Division",
     "team": "Vegas Golden Knights",
     "teamAbbr": "VGK",
+    "position": "C",
+    "number": 26
+  },
+  {
+    "id": "nhl:4588746",
+    "name": "Nick Abruzzese",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Tampa Bay Lightning",
+    "teamAbbr": "TB",
     "position": "C",
     "number": 26
   },
@@ -6337,7 +6347,7 @@
     "team": "Nashville Predators",
     "teamAbbr": "NSH",
     "position": "RW",
-    "number": 62
+    "number": 28
   },
   {
     "id": "nhl:4419682",
@@ -6928,16 +6938,6 @@
     "teamAbbr": "OTT",
     "position": "C",
     "number": 71
-  },
-  {
-    "id": "nhl:5080224",
-    "name": "Rieger Lorenz",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Minnesota Wild",
-    "teamAbbr": "MIN",
-    "position": "LW",
-    "number": 61
   },
   {
     "id": "nhl:4233637",
@@ -7878,16 +7878,6 @@
     "teamAbbr": "NYI",
     "position": "D",
     "number": 77
-  },
-  {
-    "id": "nhl:5103595",
-    "name": "Topias Vilen",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "New Jersey Devils",
-    "teamAbbr": "NJ",
-    "position": "D",
-    "number": 38
   },
   {
     "id": "nhl:3900169",
