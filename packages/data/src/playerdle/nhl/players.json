@@ -40,6 +40,16 @@
     "number": 84
   },
   {
+    "id": "nhl:5188450",
+    "name": "Adam Engstrom",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Montreal Canadiens",
+    "teamAbbr": "MTL",
+    "position": "D",
+    "number": 42
+  },
+  {
     "id": "nhl:5136617",
     "name": "Adam Fantilli",
     "conference": "East",
@@ -507,7 +517,7 @@
     "team": "Calgary Flames",
     "teamAbbr": "CGY",
     "position": "D",
-    "number": 24
+    "number": 8
   },
   {
     "id": "nhl:4352683",
@@ -1560,16 +1570,6 @@
     "number": 73
   },
   {
-    "id": "nhl:5302544",
-    "name": "Chase Pietila",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Pittsburgh Penguins",
-    "teamAbbr": "PIT",
-    "position": "D",
-    "number": 44
-  },
-  {
     "id": "nhl:4588170",
     "name": "Chase Wouters",
     "conference": "West",
@@ -1688,6 +1688,16 @@
     "teamAbbr": "WPG",
     "position": "LW",
     "number": 45
+  },
+  {
+    "id": "nhl:5104221",
+    "name": "Cole O'Hara",
+    "conference": "West",
+    "division": "Central Division",
+    "team": "Nashville Predators",
+    "teamAbbr": "NSH",
+    "position": "RW",
+    "number": 19
   },
   {
     "id": "nhl:4697392",
@@ -2100,16 +2110,6 @@
     "number": 43
   },
   {
-    "id": "nhl:4378695",
-    "name": "David Gustafsson",
-    "conference": "East",
-    "division": "Metropolitan Division",
-    "team": "Pittsburgh Penguins",
-    "teamAbbr": "PIT",
-    "position": "C",
-    "number": 13
-  },
-  {
     "id": "nhl:5080147",
     "name": "David Jiricek",
     "conference": "East",
@@ -2310,16 +2310,6 @@
     "number": 9
   },
   {
-    "id": "nhl:5149847",
-    "name": "Domenic DiVincentiis",
-    "conference": "West",
-    "division": "Central Division",
-    "team": "Winnipeg Jets",
-    "teamAbbr": "WPG",
-    "position": "G",
-    "number": 50
-  },
-  {
     "id": "nhl:4997033",
     "name": "Dominic James",
     "conference": "East",
@@ -2468,6 +2458,16 @@
     "teamAbbr": "DAL",
     "position": "RW",
     "number": 46
+  },
+  {
+    "id": "nhl:5080208",
+    "name": "Dylan James",
+    "conference": "East",
+    "division": "Atlantic Division",
+    "team": "Detroit Red Wings",
+    "teamAbbr": "DET",
+    "position": "RW",
+    "number": 70
   },
   {
     "id": "nhl:3114755",
@@ -3617,7 +3617,7 @@
     "team": "Tampa Bay Lightning",
     "teamAbbr": "TB",
     "position": "LW",
-    "number": 11
+    "number": 22
   },
   {
     "id": "nhl:4697686",
@@ -5550,16 +5550,6 @@
     "number": 14
   },
   {
-    "id": "nhl:5080215",
-    "name": "Mattias Havelid",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "San Jose Sharks",
-    "teamAbbr": "SJ",
-    "position": "D",
-    "number": 25
-  },
-  {
     "id": "nhl:3042085",
     "name": "Mattias Janmark",
     "conference": "West",
@@ -5638,16 +5628,6 @@
     "teamAbbr": "TB",
     "position": "D",
     "number": 24
-  },
-  {
-    "id": "nhl:4024980",
-    "name": "Max Jones",
-    "conference": "West",
-    "division": "Pacific Division",
-    "team": "Edmonton Oilers",
-    "teamAbbr": "EDM",
-    "position": "LW",
-    "number": 46
   },
   {
     "id": "nhl:4996099",
@@ -6027,7 +6007,7 @@
     "team": "Tampa Bay Lightning",
     "teamAbbr": "TB",
     "position": "C",
-    "number": 26
+    "number": 80
   },
   {
     "id": "nhl:5828",
