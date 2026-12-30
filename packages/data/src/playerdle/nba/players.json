@@ -282,12 +282,13 @@
   {
     "id": "nba:6583",
     "name": "Anthony Davis",
-    "conference": "East",
-    "division": "Southeast",
-    "team": "Washington Wizards",
-    "teamAbbr": "WSH",
+    "conference": "West",
+    "division": "Pacific",
+    "team": "Golden State Warriors",
+    "teamAbbr": "GS",
     "position": "F",
-    "number": 23
+    "number": 23,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4594268",
@@ -1452,22 +1453,13 @@
   {
     "id": "nba:6589",
     "name": "Draymond Green",
-    "conference": "West",
-    "division": "Pacific",
-    "team": "Golden State Warriors",
-    "teamAbbr": "GS",
-    "position": "F",
-    "number": 23
-  },
-  {
-    "id": "nba:4397689",
-    "name": "Drew Peterson",
     "conference": "East",
-    "division": "Central",
-    "team": "Chicago Bulls",
-    "teamAbbr": "CHI",
-    "position": "F",
-    "number": 13
+    "division": "Southeast",
+    "team": "Washington Wizards",
+    "teamAbbr": "WSH",
+    "position": "PF",
+    "number": 23,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4431695",
@@ -3160,16 +3152,6 @@
     "number": 24
   },
   {
-    "id": "nba:4683736",
-    "name": "Kobe Bufkin",
-    "conference": "West",
-    "division": "Northwest",
-    "team": "Utah Jazz",
-    "teamAbbr": "UTAH",
-    "position": "G",
-    "number": 0
-  },
-  {
     "id": "nba:4702352",
     "name": "Kobe Sanders",
     "conference": "West",
@@ -3212,12 +3194,13 @@
   {
     "id": "nba:3102531",
     "name": "Kristaps Porzingis",
-    "conference": "West",
-    "division": "Pacific",
-    "team": "Golden State Warriors",
-    "teamAbbr": "GS",
+    "conference": "East",
+    "division": "Southeast",
+    "team": "Washington Wizards",
+    "teamAbbr": "WSH",
     "position": "C",
-    "number": 7
+    "number": 7,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4684269",
@@ -3742,12 +3725,13 @@
   {
     "id": "nba:4432171",
     "name": "Moses Moody",
-    "conference": "West",
-    "division": "Pacific",
-    "team": "Golden State Warriors",
-    "teamAbbr": "GS",
+    "conference": "East",
+    "division": "Southeast",
+    "team": "Washington Wizards",
+    "teamAbbr": "WSH",
     "position": "G",
-    "number": 4
+    "number": 4,
+    "numberBackfilled": true
   },
   {
     "id": "nba:4712863",
