@@ -3581,16 +3581,6 @@
     "number": 49
   },
   {
-    "id": "nfl:4243923",
-    "name": "Cameron Sample",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Indianapolis Colts",
-    "teamAbbr": "IND",
-    "position": "DE",
-    "number": 69
-  },
-  {
     "id": "nfl:4361510",
     "name": "Cameron Thomas",
     "conference": "NFC",
@@ -4429,6 +4419,16 @@
     "teamAbbr": "NO",
     "position": "LB",
     "number": 58
+  },
+  {
+    "id": "nfl:4367835",
+    "name": "Chris Smith",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
+    "position": "DT",
+    "number": 65
   },
   {
     "id": "nfl:4259606",
@@ -5370,6 +5370,16 @@
     "teamAbbr": "CHI",
     "position": "LB",
     "number": 48
+  },
+  {
+    "id": "nfl:4362082",
+    "name": "D'Shawn Jamison",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Pittsburgh Steelers",
+    "teamAbbr": "PIT",
+    "position": "CB",
+    "number": 38
   },
   {
     "id": "nfl:3126352",
@@ -7782,16 +7792,6 @@
     "number": 45
   },
   {
-    "id": "nfl:4242292",
-    "name": "Earnest Brown IV",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Chicago Bears",
-    "teamAbbr": "CHI",
-    "position": "DE",
-    "number": 99
-  },
-  {
     "id": "nfl:4696488",
     "name": "Easton Kilty",
     "conference": "AFC",
@@ -8120,6 +8120,16 @@
     "teamAbbr": "MIN",
     "position": "DE",
     "number": 99
+  },
+  {
+    "id": "nfl:4240826",
+    "name": "Elliott Brown",
+    "conference": "NFC",
+    "division": "NFC West",
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "position": "LB",
+    "number": 41
   },
   {
     "id": "nfl:4688366",
@@ -11844,12 +11854,13 @@
   {
     "id": "nfl:4383391",
     "name": "Jayden Price",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "New Orleans Saints",
-    "teamAbbr": "NO",
+    "conference": "AFC",
+    "division": "AFC East",
+    "team": "Miami Dolphins",
+    "teamAbbr": "MIA",
     "position": "CB",
-    "number": 38
+    "number": 38,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4362249",
@@ -12312,16 +12323,6 @@
     "number": 28
   },
   {
-    "id": "nfl:4372019",
-    "name": "Jerome Ford",
-    "conference": "NFC",
-    "division": "NFC West",
-    "team": "Arizona Cardinals",
-    "teamAbbr": "ARI",
-    "position": "RB",
-    "number": 34
-  },
-  {
     "id": "nfl:4570084",
     "name": "Jerrick Reed II",
     "conference": "NFC",
@@ -12450,6 +12451,16 @@
     "teamAbbr": "JAX",
     "position": "OT",
     "number": 62
+  },
+  {
+    "id": "nfl:4695800",
+    "name": "JJ Galbreath",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Pittsburgh Steelers",
+    "teamAbbr": "PIT",
+    "position": "TE",
+    "number": 45
   },
   {
     "id": "nfl:11759",
@@ -13974,12 +13985,13 @@
   {
     "id": "nfl:4431212",
     "name": "Junior Colson",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Los Angeles Chargers",
-    "teamAbbr": "LAC",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
     "position": "LB",
-    "number": 25
+    "number": 25,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4695607",
@@ -14090,6 +14102,16 @@
     "teamAbbr": "LV",
     "position": "G",
     "number": 77
+  },
+  {
+    "id": "nfl:3931399",
+    "name": "Justin Reid",
+    "conference": "AFC",
+    "division": "AFC West",
+    "team": "Kansas City Chiefs",
+    "teamAbbr": "KC",
+    "position": "S",
+    "number": 20
   },
   {
     "id": "nfl:4361426",
@@ -15389,16 +15411,6 @@
     "team": "Los Angeles Chargers",
     "teamAbbr": "LAC",
     "position": "RB",
-    "number": 28
-  },
-  {
-    "id": "nfl:4036651",
-    "name": "Kindle Vildor",
-    "conference": "AFC",
-    "division": "AFC East",
-    "team": "New England Patriots",
-    "teamAbbr": "NE",
-    "position": "CB",
     "number": 28
   },
   {
@@ -16742,16 +16754,6 @@
     "number": 54
   },
   {
-    "id": "nfl:4689334",
-    "name": "Malik Heath",
-    "conference": "NFC",
-    "division": "NFC East",
-    "team": "Washington Commanders",
-    "teamAbbr": "WSH",
-    "position": "WR",
-    "number": 84
-  },
-  {
     "id": "nfl:4259547",
     "name": "Malik Herring",
     "conference": "AFC",
@@ -17632,16 +17634,6 @@
     "number": 21
   },
   {
-    "id": "nfl:3123052",
-    "name": "Michael Badgley",
-    "conference": "AFC",
-    "division": "AFC North",
-    "team": "Pittsburgh Steelers",
-    "teamAbbr": "PIT",
-    "position": "PK",
-    "number": 32
-  },
-  {
     "id": "nfl:4034704",
     "name": "Michael Bandy",
     "conference": "AFC",
@@ -17765,11 +17757,12 @@
     "id": "nfl:4040622",
     "name": "Michael Jordan",
     "conference": "AFC",
-    "division": "AFC North",
-    "team": "Baltimore Ravens",
-    "teamAbbr": "BAL",
+    "division": "AFC South",
+    "team": "Jacksonville Jaguars",
+    "teamAbbr": "JAX",
     "position": "G",
-    "number": 67
+    "number": 67,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4362010",
@@ -18160,16 +18153,6 @@
     "teamAbbr": "IND",
     "position": "TE",
     "number": 81
-  },
-  {
-    "id": "nfl:4567403",
-    "name": "Mohamoud Diabate",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Green Bay Packers",
-    "teamAbbr": "GB",
-    "position": "LB",
-    "number": 48
   },
   {
     "id": "nfl:4432731",
