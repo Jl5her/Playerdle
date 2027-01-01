@@ -687,7 +687,7 @@
     "team": "Baltimore Ravens",
     "teamAbbr": "BAL",
     "position": "CB",
-    "number": 25
+    "number": 28
   },
   {
     "id": "nfl:4878878",
@@ -2941,6 +2941,16 @@
     "number": 9
   },
   {
+    "id": "nfl:2576702",
+    "name": "Bud Dupree",
+    "conference": "AFC",
+    "division": "AFC North",
+    "team": "Cincinnati Bengals",
+    "teamAbbr": "CIN",
+    "position": "LB",
+    "number": 48
+  },
+  {
     "id": "nfl:3127287",
     "name": "Budda Baker",
     "conference": "NFC",
@@ -3709,16 +3719,6 @@
     "teamAbbr": "BAL",
     "position": "OT",
     "number": 76
-  },
-  {
-    "id": "nfl:2573079",
-    "name": "Carson Wentz",
-    "conference": "NFC",
-    "division": "NFC North",
-    "team": "Minnesota Vikings",
-    "teamAbbr": "MIN",
-    "position": "QB",
-    "number": 11
   },
   {
     "id": "nfl:4362260",
@@ -8205,11 +8205,12 @@
     "id": "nfl:4685381",
     "name": "Emmanuel Henderson Jr.",
     "conference": "NFC",
-    "division": "NFC West",
-    "team": "Seattle Seahawks",
-    "teamAbbr": "SEA",
+    "division": "NFC East",
+    "team": "Philadelphia Eagles",
+    "teamAbbr": "PHI",
     "position": "WR",
-    "number": 84
+    "number": 84,
+    "numberBackfilled": true
   },
   {
     "id": "nfl:4837186",
@@ -11342,16 +11343,6 @@
     "number": 70
   },
   {
-    "id": "nfl:5081394",
-    "name": "James Pearce Jr.",
-    "conference": "NFC",
-    "division": "NFC South",
-    "team": "Atlanta Falcons",
-    "teamAbbr": "ATL",
-    "position": "LB",
-    "number": 27
-  },
-  {
     "id": "nfl:4259252",
     "name": "James Pierre",
     "conference": "NFC",
@@ -14301,16 +14292,6 @@
     "team": "San Francisco 49ers",
     "teamAbbr": "SF",
     "position": "RB",
-    "number": 26
-  },
-  {
-    "id": "nfl:4360502",
-    "name": "Kaevon Merriweather",
-    "conference": "AFC",
-    "division": "AFC South",
-    "team": "Jacksonville Jaguars",
-    "teamAbbr": "JAX",
-    "position": "S",
     "number": 26
   },
   {
@@ -21706,7 +21687,7 @@
   },
   {
     "id": "nfl:4575483",
-    "name": "T.J. Tampa",
+    "name": "T.J. Tampa Jr.",
     "conference": "AFC",
     "division": "AFC North",
     "team": "Baltimore Ravens",
@@ -22003,16 +21984,6 @@
     "teamAbbr": "CAR",
     "position": "OT",
     "number": 72
-  },
-  {
-    "id": "nfl:4039007",
-    "name": "Taylor Rapp",
-    "conference": "AFC",
-    "division": "AFC West",
-    "team": "Denver Broncos",
-    "teamAbbr": "DEN",
-    "position": "S",
-    "number": 30
   },
   {
     "id": "nfl:4427348",
@@ -24653,6 +24624,16 @@
     "teamAbbr": "PHI",
     "position": "LB",
     "number": 53
+  },
+  {
+    "id": "nfl:4361417",
+    "name": "Zack Kuntz",
+    "conference": "NFC",
+    "division": "NFC East",
+    "team": "Dallas Cowboys",
+    "teamAbbr": "DAL",
+    "position": "TE",
+    "number": 47
   },
   {
     "id": "nfl:4362234",
